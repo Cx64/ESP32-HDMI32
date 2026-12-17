@@ -1,0 +1,523 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "4a8643a9-9dac-5159-bea4-9b23292c44d2")
+	(paper "A3")
+	(title_block
+		(title "ESP32-HDMI32 (V1) - Top Hierarchy")
+		(date "2026-12-17")
+		(rev "V1.0")
+		(company "ESP32-HDMI32")
+	)
+	(lib_symbols)
+	(text "ESP32-HDMI32 (V1) - LilyGO TTGO VGA32 v1.4 Compatible HDMI Board"
+		(exclude_from_sim no)
+		(at 30.48 22.86 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "105bb94b-bfdb-5984-8e40-9b6913f882c9")
+	)
+	(sheet
+		(at 35.56 45.72)
+		(size 66.04 38.1)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "6434834c-c374-5b8c-9620-58c32cc7ee25")
+		(property "Sheetname" "Power_USB"
+			(at 35.56 45.0088 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power_USB.kicad_sch"
+			(at 35.56 84.4042 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "UART_RXD0" output
+			(at 101.6 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "9b5165d0-c672-503a-958d-8842165387df")
+		)
+		(pin "UART_TXD0" input
+			(at 101.6 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "3defebc1-68a1-572f-9940-eec63130d181")
+		)
+		(pin "ESP_EN" output
+			(at 101.6 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "ae199d2a-3c75-5a77-aebf-533c2f3f2bab")
+		)
+		(pin "ESP_IO0" output
+			(at 101.6 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "26e2acc2-8f94-5b76-b41c-9e1621ac448f")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 139.7 45.72)
+		(size 76.2 55.88)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "d060c80e-4417-5168-bd32-2f139565e215")
+		(property "Sheetname" "ESP32_SD_PS2"
+			(at 139.7 45.0088 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ESP32_SD_PS2.kicad_sch"
+			(at 139.7 102.1842 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "UART_RXD0" input
+			(at 139.7 53.34 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "10f10c04-25a4-5223-b6e8-2a6059c25861")
+		)
+		(pin "UART_TXD0" output
+			(at 139.7 58.42 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "68b1c7c0-f485-5daa-827f-daacf19c380c")
+		)
+		(pin "ESP_EN" input
+			(at 139.7 63.5 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "9d79a9b3-d623-52ce-b631-b0eff9e399c2")
+		)
+		(pin "ESP_IO0" input
+			(at 139.7 68.58 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "43552cbe-0eac-549b-8ab8-9e167863d6cf")
+		)
+		(pin "VGA_R0" output
+			(at 215.9 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "561dce2b-bb47-53d1-b37c-f202eeb8cdf5")
+		)
+		(pin "VGA_R1" output
+			(at 215.9 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "4a42a7fe-2bf4-57a6-93de-96f0644cea4a")
+		)
+		(pin "VGA_G0" output
+			(at 215.9 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "21d797c2-160a-5e0a-b46b-1b3ea7f068f5")
+		)
+		(pin "VGA_G1" output
+			(at 215.9 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "baf22bde-9c00-5b1e-9d92-ceb36d34fe3b")
+		)
+		(pin "VGA_B0" output
+			(at 215.9 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "1fff7f79-1c47-56ab-a874-c162441b187d")
+		)
+		(pin "VGA_B1" output
+			(at 215.9 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "51e31caf-5354-5fbd-ad27-a709de5071ba")
+		)
+		(pin "VGA_HSYNC" output
+			(at 215.9 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "ff3ad8c8-e786-5da1-816f-47343bf382b7")
+		)
+		(pin "VGA_VSYNC" output
+			(at 215.9 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "a96db240-8d73-5722-94d4-5e91ef8a9a34")
+		)
+		(pin "AUDIO_OUT" output
+			(at 215.9 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "7c19fc27-60e4-5ad5-8615-ce4275375b9d")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 254 45.72)
+		(size 76.2 55.88)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f6d99753-52e8-5cac-8529-2781b6fa47a8")
+		(property "Sheetname" "Video_Audio_HDMI"
+			(at 254 45.0088 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Video_Audio_HDMI.kicad_sch"
+			(at 254 102.1842 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "VGA_R0" input
+			(at 254 50.8 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "9cc24a85-3a7c-5d7b-afa9-8691641edd40")
+		)
+		(pin "VGA_R1" input
+			(at 254 55.88 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "624b38d6-74a1-545c-bb5c-1f1aaf9dcad5")
+		)
+		(pin "VGA_G0" input
+			(at 254 60.96 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "f07eb1fa-6fd1-59ce-96c6-f5508d83f36a")
+		)
+		(pin "VGA_G1" input
+			(at 254 66.04 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "1b2e18e3-5bda-58d3-a838-f53437145022")
+		)
+		(pin "VGA_B0" input
+			(at 254 71.12 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "e8e6b1e0-edeb-5eee-b981-940ed9d4e844")
+		)
+		(pin "VGA_B1" input
+			(at 254 76.2 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "175ab876-a156-556b-b09a-2069beaf6e92")
+		)
+		(pin "VGA_HSYNC" input
+			(at 254 81.28 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "0458a69c-eb16-5249-bb41-c146941d87b9")
+		)
+		(pin "VGA_VSYNC" input
+			(at 254 86.36 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "4ce44e4c-dfae-5d7f-812f-a9930abc76df")
+		)
+		(pin "AUDIO_OUT" input
+			(at 254 91.44 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(uuid "bd1b3abe-a717-50bb-88a5-71c69941aa06")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2"
+					(page "4")
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 101.6 53.34)
+			(xy 139.7 53.34)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "213305c6-8e39-5b02-a24a-3d74085fca69")
+	)
+	(wire
+		(pts
+			(xy 101.6 58.42)
+			(xy 139.7 58.42)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "b766b49e-8b0b-58a4-8217-4772e9b230ce")
+	)
+	(wire
+		(pts
+			(xy 101.6 63.5)
+			(xy 139.7 63.5)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "bc651144-fcf8-5566-a04a-2a6db582547b")
+	)
+	(wire
+		(pts
+			(xy 101.6 68.58)
+			(xy 139.7 68.58)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "358453a3-a106-5986-8cc4-7f381daf49c9")
+	)
+	(wire
+		(pts
+			(xy 215.9 50.8)
+			(xy 254 50.8)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "6b1d5e03-0c44-530f-8753-ce85c70212ea")
+	)
+	(wire
+		(pts
+			(xy 215.9 55.88)
+			(xy 254 55.88)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "c946310c-aa10-5381-a753-880ce9c12f8a")
+	)
+	(wire
+		(pts
+			(xy 215.9 60.96)
+			(xy 254 60.96)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "0987344c-7033-5f1a-b418-c7ef733b6c56")
+	)
+	(wire
+		(pts
+			(xy 215.9 66.04)
+			(xy 254 66.04)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "8ceac4ff-f44d-51cc-a651-00c060913a27")
+	)
+	(wire
+		(pts
+			(xy 215.9 71.12)
+			(xy 254 71.12)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "ecd27e73-9896-5d9a-ba2f-c6bf1ba04199")
+	)
+	(wire
+		(pts
+			(xy 215.9 76.2)
+			(xy 254 76.2)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "21ded678-bb4f-58d6-a1ff-ea98b5cd704d")
+	)
+	(wire
+		(pts
+			(xy 215.9 81.28)
+			(xy 254 81.28)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "fb5a1c70-5341-587f-bd2e-25abcd6bb9dd")
+	)
+	(wire
+		(pts
+			(xy 215.9 86.36)
+			(xy 254 86.36)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "24fb97e5-dbc5-52ac-8976-618f53929fca")
+	)
+	(wire
+		(pts
+			(xy 215.9 91.44)
+			(xy 254 91.44)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "0dd2f8ca-e8ed-5eec-9999-799e6f4190b3")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

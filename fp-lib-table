@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "v1_hdmi")(type "KiCad")(uri "${KIPRJMOD}/libs/v1_hdmi.pretty")(options "")(descr "LCSC/EasyEDA footprints for ESP32-HDMI32 V1"))
+)

@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "v1_hdmi")(type "KiCad")(uri "${KIPRJMOD}/libs/v1_hdmi.kicad_sym")(options "")(descr "LCSC/EasyEDA symbols for ESP32-HDMI32 V1"))
+)

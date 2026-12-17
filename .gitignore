@@ -1,0 +1,7 @@
+.venv/
+*-backups/
+*.kicad_prl
+fp-info-cache
+__pycache__/
+*.bak
+.easyeda_cache/
