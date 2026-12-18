@@ -3,7 +3,7 @@ import subprocess
 import os
 from pathlib import Path
 
-RAILS = ["+5V_SYS", "+5V_PS2", "+5V_HDMI", "+3V3_DIG", "+3V3_ANA", "+1V8_ANA"]
+RAILS = ["+5V_SYS", "+5V_HDMI", "+3V3_DIG", "+3V3_ANA", "+1V8_ANA"]
 
 
 def make_power_symbol(rail: str) -> str:
@@ -178,31 +178,32 @@ def remove_symbol_block(text: str, name: str) -> str:
     return text
 
 
-def patch_tf15x15_passive(text: str) -> str:
-    m = re.search(r'^[ \t]*\(symbol "TF-15×15"', text, re.MULTILINE)
-    if not m:
-        raise RuntimeError("TF-15×15 symbol not found in library")
-    start = m.start()
-    depth = 0
-    i = start
-    in_str = False
-    end = start
-    while i < len(text):
-        ch = text[i]
-        if ch == '"' and (i == 0 or text[i - 1] != '\\'):
-            in_str = not in_str
-        elif not in_str:
-            if ch == '(':
-                depth += 1
-            elif ch == ')':
-                depth -= 1
-                if depth == 0:
-                    end = i + 1
-                    break
-        i += 1
-    block = text[start:end]
-    block_patched = block.replace("(pin input line", "(pin passive line")
-    return text[:start] + block_patched + text[end:]
+def patch_symbol_inputs_to_passive(text: str, sym_names: tuple[str, ...]) -> str:
+    for sym_name in sym_names:
+        m = re.search(rf'^[ \t]*\(symbol "{re.escape(sym_name)}"', text, re.MULTILINE)
+        if not m:
+            raise RuntimeError(f"{sym_name} symbol not found in library")
+        start = m.start()
+        depth = 0
+        i = start
+        in_str = False
+        end = start
+        while i < len(text):
+            ch = text[i]
+            if ch == '"' and (i == 0 or text[i - 1] != '\\'):
+                in_str = not in_str
+            elif not in_str:
+                if ch == '(':
+                    depth += 1
+                elif ch == ')':
+                    depth -= 1
+                    if depth == 0:
+                        end = i + 1
+                        break
+            i += 1
+        block = text[start:end]
+        text = text[:start] + block.replace("(pin input line", "(pin passive line") + text[end:]
+    return text
 
 
 def main() -> None:
@@ -218,8 +219,8 @@ def main() -> None:
 
     text = sym_path.read_text(encoding="utf-8")
     text = text.replace("(pin unspecified line", "(pin passive line")
-    text = patch_tf15x15_passive(text)
-    for rail in RAILS:
+    text = patch_symbol_inputs_to_passive(text, ("TF-15×15", "AF180QT1.0", "USBLC6-2SC6"))
+    for rail in RAILS + ["+5V_PS2"]:
         text = remove_symbol_block(text, rail)
 
     last_paren = text.rfind(")")
@@ -274,6 +275,19 @@ def patch_footprints(pretty_dir: Path) -> None:
     txt = hdmi.read_text(encoding="utf-8")
     txt = txt.replace("\t(attr smd)", "\t(attr through_hole)")
     hdmi.write_text(txt, encoding="utf-8")
+
+    # 4. USB-A-SMD_AF180QT1.0: pure SMD connector + 2 NPTH plastic alignment pegs
+    usba = pretty_dir / "USB-A-SMD_AF180QT1.0.kicad_mod"
+    txt = usba.read_text(encoding="utf-8")
+    txt = txt.replace(
+        '(pad "" thru_hole circle (at -2.50 3.05) (size 1.30 1.30) (drill 1.30) (layers *.Cu *.Mask))',
+        '(pad "" np_thru_hole circle (at -2.50 3.05) (size 1.30 1.30) (drill 1.30) (layers *.Cu *.Mask))',
+    )
+    txt = txt.replace(
+        '(pad "" thru_hole circle (at 2.50 3.05) (size 1.30 1.30) (drill 1.30) (layers *.Cu *.Mask))',
+        '(pad "" np_thru_hole circle (at 2.50 3.05) (size 1.30 1.30) (drill 1.30) (layers *.Cu *.Mask))',
+    )
+    usba.write_text(txt, encoding="utf-8")
     print("Patched footprints in libs/v1_hdmi.pretty successfully.")
 
 

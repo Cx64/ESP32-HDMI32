@@ -29,7 +29,7 @@ REQUIRED_LAYERS = [
     "Edge_Cuts",
 ]
 EXCLUDED_MECH_REFS = {"H1", "H2", "H3", "H4"}
-DNP_REFS = {"J3", "J4"}
+DNP_REFS: set[str] = {"J6"}
 
 
 def expand_designators(spec: str) -> list[str]:
@@ -230,7 +230,7 @@ def main() -> None:
         only_cpl = sorted(cpl_refs - bom_refs)
         raise RuntimeError(f"BOM/CPL mismatch! only_bom={only_bom}, only_cpl={only_cpl}")
 
-    print(f"VERIFIED: BOM and CPL match 1:1 across {len(bom_refs)} assembled parts (DNP J3/J4 and H1..H4 excluded).")
+    print(f"VERIFIED: BOM and CPL match 1:1 across {len(bom_refs)} assembled top-side SMD parts (H1..H4, J6 DNP excluded).")
 
 
 if __name__ == "__main__":

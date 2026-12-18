@@ -2,17 +2,17 @@
 	(version "E")
 	(design
 		(source "/home/user/Projects/ESP32-HDMI32/ESP32-HDMI32.kicad_sch")
-		(date "2026-12-17T23:13:14")
+		(date "2026-12-18T12:39:49")
 		(tool "Eeschema 10.0.9")
 		(sheet
 			(number "1")
 			(name "/")
 			(tstamps "/")
 			(title_block
-				(title "ESP32-HDMI32 (V1) - Top Hierarchy")
+				(title "ESP32-HDMI32 (V2) - Top Hierarchy")
 				(company "ESP32-HDMI32")
-				(rev "V1.0")
-				(date "2026-12-17")
+				(rev "V2.0")
+				(date "2026-12-18")
 				(source "ESP32-HDMI32.kicad_sch")
 				(comment
 					(number "1")
@@ -57,10 +57,10 @@
 			(name "/Power_USB/")
 			(tstamps "/6434834c-c374-5b8c-9620-58c32cc7ee25/")
 			(title_block
-				(title "ESP32-HDMI32 (V1) - Power, USB-C, CH340K & Auto-Reset")
+				(title "ESP32-HDMI32 (V2) - Power, USB-C, CH340K & Auto-Reset")
 				(company "ESP32-HDMI32")
-				(rev "V1.0")
-				(date "2026-12-17")
+				(rev "V2.0")
+				(date "2026-12-18")
 				(source "Power_USB.kicad_sch")
 				(comment
 					(number "1")
@@ -105,10 +105,10 @@
 			(name "/ESP32_SD_PS2/")
 			(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
 			(title_block
-				(title "ESP32-HDMI32 (V1) - ESP32-WROVER-E, MicroSD & 2x PS/2")
+				(title "ESP32-HDMI32 (V2) - ESP32-WROVER-E, MicroSD & Dual USB-A Host (CH559L HIDman)")
 				(company "ESP32-HDMI32")
-				(rev "V1.0")
-				(date "2026-12-17")
+				(rev "V2.0")
+				(date "2026-12-18")
 				(source "ESP32_SD_PS2.kicad_sch")
 				(comment
 					(number "1")
@@ -153,10 +153,10 @@
 			(name "/Video_Audio_HDMI/")
 			(tstamps "/f6d99753-52e8-5cac-8529-2781b6fa47a8/")
 			(title_block
-				(title "ESP32-HDMI32 (V1) - RGB DAC, Audio Filter, MS9288C & HDMI")
+				(title "ESP32-HDMI32 (V2) - RGB DAC, Audio Filter, MS9288C & HDMI")
 				(company "ESP32-HDMI32")
-				(rev "V1.0")
-				(date "2026-12-17")
+				(rev "V2.0")
+				(date "2026-12-18")
 				(source "Video_Audio_HDMI.kicad_sch")
 				(comment
 					(number "1")
@@ -1099,126 +1099,6 @@
 			)
 		)
 		(comp
-			(ref "C16")
-			(value "10uF")
-			(footprint "Capacitor_SMD:C_0805_2012Metric")
-			(fields
-				(field
-					(name "LCSC") "C15850")
-				(field
-					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "LCSC")
-				(value "C15850")
-			)
-			(property
-				(name "Sheetname")
-				(value "Power_USB")
-			)
-			(property
-				(name "Sheetfile")
-				(value "Power_USB.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/Power_USB/")
-				(tstamps "/6434834c-c374-5b8c-9620-58c32cc7ee25/")
-			)
-			(tstamps "31212885-d90c-54dd-ab7d-02d0fc1b71a1")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C17")
-			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(fields
-				(field
-					(name "LCSC") "C14663")
-				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "LCSC")
-				(value "C14663")
-			)
-			(property
-				(name "Sheetname")
-				(value "Power_USB")
-			)
-			(property
-				(name "Sheetfile")
-				(value "Power_USB.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/Power_USB/")
-				(tstamps "/6434834c-c374-5b8c-9620-58c32cc7ee25/")
-			)
-			(tstamps "c488099f-681d-59b5-b4dd-06eef6f4d567")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "C18")
 			(value "100nF")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
@@ -1564,66 +1444,6 @@
 				(tstamps "/6434834c-c374-5b8c-9620-58c32cc7ee25/")
 			)
 			(tstamps "d8cfa434-a211-5429-99d7-d80729378bed")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "F2")
-			(value "500mA")
-			(footprint "Fuse:Fuse_1206_3216Metric")
-			(fields
-				(field
-					(name "LCSC") "C69688")
-				(field
-					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "Polyfuse")
-				(description "Resettable fuse, polymeric positive temperature coefficient")
-			)
-			(property
-				(name "LCSC")
-				(value "C69688")
-			)
-			(property
-				(name "Sheetname")
-				(value "Power_USB")
-			)
-			(property
-				(name "Sheetfile")
-				(value "Power_USB.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "resettable fuse PTC PPTC polyfuse polyswitch")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "*polyfuse* *PTC*")
-			)
-			(sheetpath
-				(names "/Power_USB/")
-				(tstamps "/6434834c-c374-5b8c-9620-58c32cc7ee25/")
-			)
-			(tstamps "0ee3f552-2391-5325-ac07-0a6d0f8cab40")
 			(units
 				(unit
 					(name "A")
@@ -3096,6 +2916,682 @@
 			)
 		)
 		(comp
+			(ref "C47")
+			(value "10uF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "LCSC") "C15850")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC")
+				(value "C15850")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_SD_PS2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_SD_PS2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/ESP32_SD_PS2/")
+				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
+			)
+			(tstamps "fed9c92d-7877-5761-910e-c07253597d4e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C48")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "LCSC") "C14663")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_SD_PS2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_SD_PS2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/ESP32_SD_PS2/")
+				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
+			)
+			(tstamps "2e7ab73f-9b36-51fb-bdfd-c24ed240a315")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C49")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "LCSC") "C14663")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_SD_PS2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_SD_PS2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/ESP32_SD_PS2/")
+				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
+			)
+			(tstamps "b53ec430-cabc-5700-9d6f-59af72399ccf")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C50")
+			(value "10uF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "LCSC") "C15850")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC")
+				(value "C15850")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_SD_PS2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_SD_PS2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/ESP32_SD_PS2/")
+				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
+			)
+			(tstamps "0275398e-49b4-51d4-98cb-143226e6e716")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C51")
+			(value "10uF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "LCSC") "C15850")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC")
+				(value "C15850")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_SD_PS2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_SD_PS2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/ESP32_SD_PS2/")
+				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
+			)
+			(tstamps "72b3500b-eb58-5000-8baf-0859624779be")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C52")
+			(value "100uF")
+			(footprint "Capacitor_SMD:C_1206_3216Metric")
+			(fields
+				(field
+					(name "LCSC") "C312983")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC")
+				(value "C312983")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_SD_PS2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_SD_PS2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/ESP32_SD_PS2/")
+				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
+			)
+			(tstamps "d24e5062-ceda-5fad-abfe-2622b773f40d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C53")
+			(value "100uF")
+			(footprint "Capacitor_SMD:C_1206_3216Metric")
+			(fields
+				(field
+					(name "LCSC") "C312983")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC")
+				(value "C312983")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_SD_PS2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_SD_PS2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/ESP32_SD_PS2/")
+				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
+			)
+			(tstamps "25b2e30d-560a-51fc-9a32-9784a69441ea")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C54")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "LCSC") "C14663")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_SD_PS2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_SD_PS2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/ESP32_SD_PS2/")
+				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
+			)
+			(tstamps "794c9e55-d86c-56f4-ab5b-5a206dc2db57")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C55")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "LCSC") "C14663")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_SD_PS2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_SD_PS2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/ESP32_SD_PS2/")
+				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
+			)
+			(tstamps "2ab950e2-333b-559b-baaa-4ef5d362a914")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D5")
+			(value "USBLC6-2SC6")
+			(footprint "v1_hdmi:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL")
+			(datasheet "https://lcsc.com/product-detail/Diodes-ESD_STMicroelectronics_USBLC6-2SC6_USBLC6-2SC6_C7519.html")
+			(fields
+				(field
+					(name "LCSC") "C7519")
+				(field
+					(name "Footprint") "v1_hdmi:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/Diodes-ESD_STMicroelectronics_USBLC6-2SC6_USBLC6-2SC6_C7519.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "v1_hdmi")
+				(part "USBLC6-2SC6")
+				(description "USBLC6-2SC6")
+			)
+			(property
+				(name "LCSC")
+				(value "C7519")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_SD_PS2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_SD_PS2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "ESD Protection Devices")
+			)
+			(sheetpath
+				(names "/ESP32_SD_PS2/")
+				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
+			)
+			(tstamps "e42dd312-29ec-5cb6-bfe8-600a90c7b78c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D6")
+			(value "USBLC6-2SC6")
+			(footprint "v1_hdmi:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL")
+			(datasheet "https://lcsc.com/product-detail/Diodes-ESD_STMicroelectronics_USBLC6-2SC6_USBLC6-2SC6_C7519.html")
+			(fields
+				(field
+					(name "LCSC") "C7519")
+				(field
+					(name "Footprint") "v1_hdmi:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/Diodes-ESD_STMicroelectronics_USBLC6-2SC6_USBLC6-2SC6_C7519.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "v1_hdmi")
+				(part "USBLC6-2SC6")
+				(description "USBLC6-2SC6")
+			)
+			(property
+				(name "LCSC")
+				(value "C7519")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_SD_PS2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_SD_PS2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "ESD Protection Devices")
+			)
+			(sheetpath
+				(names "/ESP32_SD_PS2/")
+				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
+			)
+			(tstamps "1435b847-9f03-5a1b-9e16-6f236da57b01")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
 			(ref "J2")
 			(value "MicroSD_PushPush")
 			(footprint "v1_hdmi:TF-SMD_TF-15-15")
@@ -3186,28 +3682,28 @@
 		)
 		(comp
 			(ref "J3")
-			(value "PS2_KB")
-			(footprint "v1_hdmi:CONN-TH_DIN-603")
-			(datasheet "https://www.lcsc.com/datasheet/C7428703.pdf")
+			(value "USB-A_HOST0")
+			(footprint "v1_hdmi:USB-A-SMD_AF180QT1.0")
+			(datasheet "https://lcsc.com/product-detail/USB-Connectors_SHOU-HAN-AF180QT1-0_C404963.html")
 			(fields
 				(field
-					(name "LCSC") "C7428703")
+					(name "LCSC") "C404963")
 				(field
-					(name "Footprint") "v1_hdmi:CONN-TH_DIN-603")
+					(name "Footprint") "v1_hdmi:USB-A-SMD_AF180QT1.0")
 				(field
-					(name "Datasheet") "https://www.lcsc.com/datasheet/C7428703.pdf")
+					(name "Datasheet") "https://lcsc.com/product-detail/USB-Connectors_SHOU-HAN-AF180QT1-0_C404963.html")
 				(field
 					(name "Description")
 				)
 			)
 			(libsource
 				(lib "v1_hdmi")
-				(part "DIN-603")
+				(part "AF180QT1.0")
 				(description "")
 			)
 			(property
 				(name "LCSC")
-				(value "C7428703")
+				(value "C404963")
 			)
 			(property
 				(name "Sheetname")
@@ -3218,11 +3714,8 @@
 				(value "ESP32_SD_PS2.kicad_sch")
 			)
 			(property
-				(name "dnp")
-			)
-			(property
 				(name "ki_keywords")
-				(value "Circular Connectors & Cable Connectors")
+				(value "USB Connectors")
 			)
 			(sheetpath
 				(names "/ESP32_SD_PS2/")
@@ -3234,6 +3727,12 @@
 					(name "A")
 					(pins
 						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
 							(num "1")
 						)
 						(pin
@@ -3245,6 +3744,56 @@
 						(pin
 							(num "4")
 						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J4")
+			(value "USB-A_HOST1")
+			(footprint "v1_hdmi:USB-A-SMD_AF180QT1.0")
+			(datasheet "https://lcsc.com/product-detail/USB-Connectors_SHOU-HAN-AF180QT1-0_C404963.html")
+			(fields
+				(field
+					(name "LCSC") "C404963")
+				(field
+					(name "Footprint") "v1_hdmi:USB-A-SMD_AF180QT1.0")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/USB-Connectors_SHOU-HAN-AF180QT1-0_C404963.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "v1_hdmi")
+				(part "AF180QT1.0")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C404963")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_SD_PS2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_SD_PS2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "USB Connectors")
+			)
+			(sheetpath
+				(names "/ESP32_SD_PS2/")
+				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
+			)
+			(tstamps "7e453515-e369-5285-94ef-0d77f787bf81")
+			(units
+				(unit
+					(name "A")
+					(pins
 						(pin
 							(num "5")
 						)
@@ -3252,42 +3801,46 @@
 							(num "6")
 						)
 						(pin
-							(num "7")
+							(num "1")
 						)
 						(pin
-							(num "8")
+							(num "2")
 						)
 						(pin
-							(num "9")
+							(num "3")
+						)
+						(pin
+							(num "4")
 						)
 					)
 				)
 			)
 		)
 		(comp
-			(ref "J4")
-			(value "PS2_MS")
-			(footprint "v1_hdmi:CONN-TH_DIN-603")
-			(datasheet "https://www.lcsc.com/datasheet/C7428703.pdf")
+			(ref "J6")
+			(value "J_CH559_PROG")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
 			(fields
 				(field
-					(name "LCSC") "C7428703")
+					(name "LCSC")
+				)
 				(field
-					(name "Footprint") "v1_hdmi:CONN-TH_DIN-603")
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
 				(field
-					(name "Datasheet") "https://www.lcsc.com/datasheet/C7428703.pdf")
+					(name "Datasheet")
+				)
 				(field
 					(name "Description")
 				)
 			)
 			(libsource
-				(lib "v1_hdmi")
-				(part "DIN-603")
-				(description "")
+				(lib "Connector_Generic")
+				(part "Conn_01x03")
+				(description "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
 			)
 			(property
 				(name "LCSC")
-				(value "C7428703")
+				(value "")
 			)
 			(property
 				(name "Sheetname")
@@ -3302,94 +3855,17 @@
 			)
 			(property
 				(name "ki_keywords")
-				(value "Circular Connectors & Cable Connectors")
-			)
-			(sheetpath
-				(names "/ESP32_SD_PS2/")
-				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
-			)
-			(tstamps "7e453515-e369-5285-94ef-0d77f787bf81")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "4")
-						)
-						(pin
-							(num "5")
-						)
-						(pin
-							(num "6")
-						)
-						(pin
-							(num "7")
-						)
-						(pin
-							(num "8")
-						)
-						(pin
-							(num "9")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "Q3")
-			(value "BSS138")
-			(footprint "Package_TO_SOT_SMD:SOT-23")
-			(datasheet "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF")
-			(fields
-				(field
-					(name "LCSC") "C78284")
-				(field
-					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
-				(field
-					(name "Datasheet") "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF")
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Transistor_FET")
-				(part "BSS138")
-				(description "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23")
-			)
-			(property
-				(name "LCSC")
-				(value "C78284")
-			)
-			(property
-				(name "Sheetname")
-				(value "ESP32_SD_PS2")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ESP32_SD_PS2.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "N-Channel MOSFET")
+				(value "connector")
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "SOT?23*")
+				(value "Connector*:*_1x??_*")
 			)
 			(sheetpath
 				(names "/ESP32_SD_PS2/")
 				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
 			)
-			(tstamps "7e0f6acf-0dff-5de2-a3cb-30da03f715e2")
+			(tstamps "30be6f12-7bb8-5081-a5f5-6d9f652003b7")
 			(units
 				(unit
 					(name "A")
@@ -3398,199 +3874,10 @@
 							(num "1")
 						)
 						(pin
-							(num "3")
-						)
-						(pin
 							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "Q4")
-			(value "BSS138")
-			(footprint "Package_TO_SOT_SMD:SOT-23")
-			(datasheet "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF")
-			(fields
-				(field
-					(name "LCSC") "C78284")
-				(field
-					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
-				(field
-					(name "Datasheet") "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF")
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Transistor_FET")
-				(part "BSS138")
-				(description "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23")
-			)
-			(property
-				(name "LCSC")
-				(value "C78284")
-			)
-			(property
-				(name "Sheetname")
-				(value "ESP32_SD_PS2")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ESP32_SD_PS2.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "N-Channel MOSFET")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "SOT?23*")
-			)
-			(sheetpath
-				(names "/ESP32_SD_PS2/")
-				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
-			)
-			(tstamps "4d3eb371-bc0d-5238-aeec-577b52770a2c")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
 						)
 						(pin
 							(num "3")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "Q5")
-			(value "BSS138")
-			(footprint "Package_TO_SOT_SMD:SOT-23")
-			(datasheet "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF")
-			(fields
-				(field
-					(name "LCSC") "C78284")
-				(field
-					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
-				(field
-					(name "Datasheet") "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF")
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Transistor_FET")
-				(part "BSS138")
-				(description "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23")
-			)
-			(property
-				(name "LCSC")
-				(value "C78284")
-			)
-			(property
-				(name "Sheetname")
-				(value "ESP32_SD_PS2")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ESP32_SD_PS2.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "N-Channel MOSFET")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "SOT?23*")
-			)
-			(sheetpath
-				(names "/ESP32_SD_PS2/")
-				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
-			)
-			(tstamps "5d4979aa-b3fc-575a-8f11-b5ad6027e45f")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "Q6")
-			(value "BSS138")
-			(footprint "Package_TO_SOT_SMD:SOT-23")
-			(datasheet "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF")
-			(fields
-				(field
-					(name "LCSC") "C78284")
-				(field
-					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
-				(field
-					(name "Datasheet") "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF")
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Transistor_FET")
-				(part "BSS138")
-				(description "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23")
-			)
-			(property
-				(name "LCSC")
-				(value "C78284")
-			)
-			(property
-				(name "Sheetname")
-				(value "ESP32_SD_PS2")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ESP32_SD_PS2.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "N-Channel MOSFET")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "SOT?23*")
-			)
-			(sheetpath
-				(names "/ESP32_SD_PS2/")
-				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
-			)
-			(tstamps "de3ec519-1f8f-5e25-be5c-40c840aa18c2")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "2")
 						)
 					)
 				)
@@ -4017,12 +4304,12 @@
 			)
 		)
 		(comp
-			(ref "R16")
-			(value "10k")
+			(ref "R39")
+			(value "12k")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "LCSC") "C25804")
+					(name "LCSC") "C22790")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -4039,7 +4326,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C25804")
+				(value "C22790")
 			)
 			(property
 				(name "Sheetname")
@@ -4061,7 +4348,7 @@
 				(names "/ESP32_SD_PS2/")
 				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
 			)
-			(tstamps "0fe894a3-1e32-5071-bd12-d4846c5ebde8")
+			(tstamps "602bf9f0-9e29-5684-85b8-9e086afadd1b")
 			(units
 				(unit
 					(name "A")
@@ -4077,12 +4364,12 @@
 			)
 		)
 		(comp
-			(ref "R17")
-			(value "10k")
+			(ref "R40")
+			(value "12k")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "LCSC") "C25804")
+					(name "LCSC") "C22790")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -4099,7 +4386,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C25804")
+				(value "C22790")
 			)
 			(property
 				(name "Sheetname")
@@ -4121,7 +4408,7 @@
 				(names "/ESP32_SD_PS2/")
 				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
 			)
-			(tstamps "94a0da8f-62f8-58bf-83f3-837276b64748")
+			(tstamps "c40161f6-74eb-5180-b3a5-9c113b986c9a")
 			(units
 				(unit
 					(name "A")
@@ -4137,7 +4424,7 @@
 			)
 		)
 		(comp
-			(ref "R18")
+			(ref "R41")
 			(value "10k")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
@@ -4181,7 +4468,7 @@
 				(names "/ESP32_SD_PS2/")
 				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
 			)
-			(tstamps "09dbb4aa-5f80-5936-996b-5559b00b1357")
+			(tstamps "4076f14b-cefc-5753-860b-8b5d6311f46b")
 			(units
 				(unit
 					(name "A")
@@ -4197,7 +4484,247 @@
 			)
 		)
 		(comp
-			(ref "R19")
+			(ref "R42")
+			(value "1k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "LCSC") "C21190")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C21190")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_SD_PS2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_SD_PS2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/ESP32_SD_PS2/")
+				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
+			)
+			(tstamps "08d47a45-beca-5f61-8809-41e242107855")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R43")
+			(value "1k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "LCSC") "C21190")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C21190")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_SD_PS2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_SD_PS2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/ESP32_SD_PS2/")
+				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
+			)
+			(tstamps "031df14b-2fc1-5514-8f89-3754bf9180e8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R44")
+			(value "1k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "LCSC") "C21190")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C21190")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_SD_PS2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_SD_PS2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/ESP32_SD_PS2/")
+				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
+			)
+			(tstamps "c827fc1e-1622-5fff-af32-45f72f2526a6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R45")
+			(value "1k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "LCSC") "C21190")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C21190")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_SD_PS2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_SD_PS2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/ESP32_SD_PS2/")
+				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
+			)
+			(tstamps "2e7f4692-5b5e-5c2c-94e1-38fde372e214")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R46")
 			(value "10k")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
@@ -4241,7 +4768,7 @@
 				(names "/ESP32_SD_PS2/")
 				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
 			)
-			(tstamps "c4283052-0ab7-5d47-bd6b-977d87ecbc9e")
+			(tstamps "3b3b1815-c3ba-5259-ad50-ad6087a0c009")
 			(units
 				(unit
 					(name "A")
@@ -4251,6 +4778,128 @@
 						)
 						(pin
 							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R47")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "LCSC") "C25804")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C25804")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_SD_PS2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_SD_PS2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/ESP32_SD_PS2/")
+				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
+			)
+			(tstamps "c9df78f1-d54a-54ab-8b35-f37649887b57")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW3")
+			(value "CH559_BOOT")
+			(footprint "v1_hdmi:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5")
+			(datasheet "https://lcsc.com/product-detail/Tactile-Switches_XKB-Enterprise-TS-1187-B-A-A_C318884.html")
+			(fields
+				(field
+					(name "LCSC") "C318884")
+				(field
+					(name "Footprint") "v1_hdmi:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/Tactile-Switches_XKB-Enterprise-TS-1187-B-A-A_C318884.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "v1_hdmi")
+				(part "TS-1187A-B-A-B")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C318884")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_SD_PS2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_SD_PS2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Tactile Switches")
+			)
+			(sheetpath
+				(names "/ESP32_SD_PS2/")
+				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
+			)
+			(tstamps "64173fb0-33c0-5e0d-ad4d-25f10a909568")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
 						)
 					)
 				)
@@ -4414,6 +5063,330 @@
 						)
 						(pin
 							(num "20")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U6")
+			(value "CH559L")
+			(footprint "v1_hdmi:LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL")
+			(datasheet "https://lcsc.com/product-detail/USB_CH559L_C150548.html")
+			(fields
+				(field
+					(name "LCSC") "C150548")
+				(field
+					(name "Footprint") "v1_hdmi:LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/USB_CH559L_C150548.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "v1_hdmi")
+				(part "CH559L")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C150548")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_SD_PS2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_SD_PS2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "WCH")
+			)
+			(sheetpath
+				(names "/ESP32_SD_PS2/")
+				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
+			)
+			(tstamps "dabb010f-400a-51f1-845e-355759a4810a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "48")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "47")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "46")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "45")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "44")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "43")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "42")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "41")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "40")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "25")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U7")
+			(value "SY6280AAC")
+			(footprint "v1_hdmi:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL")
+			(datasheet "https://lcsc.com/product-detail/PMIC-Power-Distribution-Switches_Silergy_SY6280AAC_SY6280AAC_C55136.html")
+			(fields
+				(field
+					(name "LCSC") "C55136")
+				(field
+					(name "Footprint") "v1_hdmi:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/PMIC-Power-Distribution-Switches_Silergy_SY6280AAC_SY6280AAC_C55136.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "v1_hdmi")
+				(part "SY6280AAC")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C55136")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_SD_PS2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_SD_PS2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "PMIC - Power Distribution Switches")
+			)
+			(sheetpath
+				(names "/ESP32_SD_PS2/")
+				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
+			)
+			(tstamps "3b6f671d-d136-5b29-a31a-df88f5698684")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U8")
+			(value "SY6280AAC")
+			(footprint "v1_hdmi:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL")
+			(datasheet "https://lcsc.com/product-detail/PMIC-Power-Distribution-Switches_Silergy_SY6280AAC_SY6280AAC_C55136.html")
+			(fields
+				(field
+					(name "LCSC") "C55136")
+				(field
+					(name "Footprint") "v1_hdmi:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/PMIC-Power-Distribution-Switches_Silergy_SY6280AAC_SY6280AAC_C55136.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "v1_hdmi")
+				(part "SY6280AAC")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C55136")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_SD_PS2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_SD_PS2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "PMIC - Power Distribution Switches")
+			)
+			(sheetpath
+				(names "/ESP32_SD_PS2/")
+				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
+			)
+			(tstamps "e2753b59-acdf-5756-8703-9cce56982286")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
 						)
 					)
 				)
@@ -7418,6 +8391,45 @@
 	(variants)
 	(libparts
 		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x03")
+			(description "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x03")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
 			(lib "Device")
 			(part "C")
 			(description "Unpolarized capacitor")
@@ -7779,39 +8791,57 @@
 			)
 		)
 		(libpart
-			(lib "Transistor_FET")
-			(part "BSS138")
-			(description "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23")
-			(docs "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF")
-			(footprints
-				(fp "SOT?23*")
-			)
+			(lib "v1_hdmi")
+			(part "AF180QT1.0")
+			(docs "https://lcsc.com/product-detail/USB-Connectors_SHOU-HAN-AF180QT1-0_C404963.html")
 			(fields
 				(field
-					(name "Reference") "Q")
+					(name "Reference") "USB")
 				(field
-					(name "Value") "BSS138")
+					(name "Value") "AF180QT1.0")
 				(field
-					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+					(name "Footprint") "v1_hdmi:USB-A-SMD_AF180QT1.0")
 				(field
-					(name "Datasheet") "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF")
+					(name "Datasheet") "https://lcsc.com/product-detail/USB-Connectors_SHOU-HAN-AF180QT1-0_C404963.html")
 				(field
-					(name "Description") "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23")
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "SHOU HAN(首韩)")
+				(field
+					(name "MPN") "AF180QT1.0")
+				(field
+					(name "LCSC Part") "C404963")
 			)
 			(pins
 				(pin
 					(num "1")
-					(name "G")
-					(type "input")
+					(name "VCC")
+					(type "passive")
 				)
 				(pin
 					(num "2")
-					(name "S")
+					(name "D-")
 					(type "passive")
 				)
 				(pin
 					(num "3")
-					(name "D")
+					(name "D+")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "SH1")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "SH2")
 					(type "passive")
 				)
 			)
@@ -7899,71 +8929,266 @@
 		)
 		(libpart
 			(lib "v1_hdmi")
-			(part "DIN-603")
-			(docs "https://www.lcsc.com/datasheet/C7428703.pdf")
+			(part "CH559L")
+			(docs "https://lcsc.com/product-detail/USB_CH559L_C150548.html")
 			(fields
 				(field
 					(name "Reference") "U")
 				(field
-					(name "Value") "DIN-603")
+					(name "Value") "CH559L")
 				(field
-					(name "Footprint") "v1_hdmi:CONN-TH_DIN-603")
+					(name "Footprint") "v1_hdmi:LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL")
 				(field
-					(name "Datasheet") "https://www.lcsc.com/datasheet/C7428703.pdf")
+					(name "Datasheet") "https://lcsc.com/product-detail/USB_CH559L_C150548.html")
 				(field
 					(name "Description")
 				)
 				(field
-					(name "Manufacturer") "HOOYA(皓宇电子)")
+					(name "Manufacturer") "WCH(沁恒)")
 				(field
-					(name "MPN") "DIN-603")
+					(name "MPN") "CH559L")
 				(field
-					(name "LCSC Part") "C7428703")
+					(name "LCSC Part") "C150548")
 			)
 			(pins
 				(pin
 					(num "1")
-					(name "1")
+					(name "P1.6/AIN6/MISO")
 					(type "passive")
 				)
 				(pin
 					(num "2")
-					(name "2")
+					(name "P1.7/AIN7/SCK")
 					(type "passive")
 				)
 				(pin
 					(num "3")
-					(name "3")
+					(name "P5.7/RST")
 					(type "passive")
 				)
 				(pin
 					(num "4")
-					(name "4")
+					(name "P3.0/RXD")
 					(type "passive")
 				)
 				(pin
 					(num "5")
-					(name "5")
+					(name "P4.5/PWM2_/A5")
 					(type "passive")
 				)
 				(pin
 					(num "6")
-					(name "6")
+					(name "P4.4/LED3/TNOW_/TXD1_/A4")
 					(type "passive")
 				)
 				(pin
 					(num "7")
-					(name "7")
+					(name "P3.1/TXD")
 					(type "passive")
 				)
 				(pin
 					(num "8")
-					(name "8")
+					(name "P3.2/LED0/INT0")
 					(type "passive")
 				)
 				(pin
 					(num "9")
-					(name "9")
+					(name "P3.3/LED1/!A15/INT1")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "P3.4/LEDC/XCS0/T0")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "P3.5/DA6/T1")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "P3.6/WR")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "P3.7/RD")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "P4.3/PWM1_/A3")
+					(type "passive")
+				)
+				(pin
+					(num "15")
+					(name "P4.2/PWM3_/CAP3_/A2")
+					(type "passive")
+				)
+				(pin
+					(num "16")
+					(name "P4.6/XI/SCS_")
+					(type "passive")
+				)
+				(pin
+					(num "17")
+					(name "P4.7/XO/SCK_")
+					(type "passive")
+				)
+				(pin
+					(num "18")
+					(name "GND/VSS")
+					(type "passive")
+				)
+				(pin
+					(num "19")
+					(name "P4.1/A1")
+					(type "passive")
+				)
+				(pin
+					(num "20")
+					(name "P4.0/LED2/A0/RXD1_")
+					(type "passive")
+				)
+				(pin
+					(num "21")
+					(name "P2.0/A8")
+					(type "passive")
+				)
+				(pin
+					(num "22")
+					(name "P2.1/MOSI1/A9")
+					(type "passive")
+				)
+				(pin
+					(num "23")
+					(name "P2.2/MISO1/A10")
+					(type "passive")
+				)
+				(pin
+					(num "24")
+					(name "P2.3/SCK1/A11")
+					(type "passive")
+				)
+				(pin
+					(num "25")
+					(name "P2.4/PWM1/A12")
+					(type "passive")
+				)
+				(pin
+					(num "26")
+					(name "P2.5/TNOW/PWM2/A13/T2EX_/CAP2_")
+					(type "passive")
+				)
+				(pin
+					(num "27")
+					(name "P2.6/RXD1/A14")
+					(type "passive")
+				)
+				(pin
+					(num "28")
+					(name "P2.7/TXD1/DA7/A15")
+					(type "passive")
+				)
+				(pin
+					(num "29")
+					(name "P5.5/HP/!A15/XA")
+					(type "passive")
+				)
+				(pin
+					(num "30")
+					(name "P5.4/HM/ALE/XB")
+					(type "passive")
+				)
+				(pin
+					(num "31")
+					(name "P5.1/DP")
+					(type "passive")
+				)
+				(pin
+					(num "32")
+					(name "P5.0/DM")
+					(type "passive")
+				)
+				(pin
+					(num "33")
+					(name "P0.7/AD7/UDCD")
+					(type "passive")
+				)
+				(pin
+					(num "34")
+					(name "P0.6/AD6/URI")
+					(type "passive")
+				)
+				(pin
+					(num "35")
+					(name "P0.5/AD5/UDSR")
+					(type "passive")
+				)
+				(pin
+					(num "36")
+					(name "P0.4/AD4/UCTS")
+					(type "passive")
+				)
+				(pin
+					(num "37")
+					(name "P0.3/AD3/TXD_")
+					(type "passive")
+				)
+				(pin
+					(num "38")
+					(name "P0.2/AD2/RXD_")
+					(type "passive")
+				)
+				(pin
+					(num "39")
+					(name "P0.1/AD1/URTS")
+					(type "passive")
+				)
+				(pin
+					(num "40")
+					(name "P0.0/AD0/UDTR")
+					(type "passive")
+				)
+				(pin
+					(num "41")
+					(name "VIN5")
+					(type "passive")
+				)
+				(pin
+					(num "42")
+					(name "VDD33")
+					(type "passive")
+				)
+				(pin
+					(num "43")
+					(name "P1.0/AIN0/T2/CAP1")
+					(type "passive")
+				)
+				(pin
+					(num "44")
+					(name "P1.1/AIN1/T2EX/CAP2")
+					(type "passive")
+				)
+				(pin
+					(num "45")
+					(name "P1.2/AIN2/PWM3/CAP3")
+					(type "passive")
+				)
+				(pin
+					(num "46")
+					(name "P1.3/AIN3")
+					(type "passive")
+				)
+				(pin
+					(num "47")
+					(name "P1.4/AIN4/SCS")
+					(type "passive")
+				)
+				(pin
+					(num "48")
+					(name "P1.5/AIN5/MOSI")
 					(type "passive")
 				)
 			)
@@ -8679,6 +9904,57 @@
 		)
 		(libpart
 			(lib "v1_hdmi")
+			(part "SY6280AAC")
+			(docs "https://lcsc.com/product-detail/PMIC-Power-Distribution-Switches_Silergy_SY6280AAC_SY6280AAC_C55136.html")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "SY6280AAC")
+				(field
+					(name "Footprint") "v1_hdmi:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/PMIC-Power-Distribution-Switches_Silergy_SY6280AAC_SY6280AAC_C55136.html")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "Silergy(矽力杰)")
+				(field
+					(name "MPN") "SY6280AAC")
+				(field
+					(name "LCSC Part") "C55136")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "OUT")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "ISET")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "EN")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "IN")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "v1_hdmi")
 			(part "TF-15×15")
 			(docs "https://lcsc.com/product-detail/Card-Sockets_TF-15-15_C111196.html")
 			(fields
@@ -8922,6 +10198,62 @@
 		)
 		(libpart
 			(lib "v1_hdmi")
+			(part "USBLC6-2SC6")
+			(description "USBLC6-2SC6")
+			(docs "https://lcsc.com/product-detail/Diodes-ESD_STMicroelectronics_USBLC6-2SC6_USBLC6-2SC6_C7519.html")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "USBLC6-2SC6")
+				(field
+					(name "Footprint") "v1_hdmi:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/Diodes-ESD_STMicroelectronics_USBLC6-2SC6_USBLC6-2SC6_C7519.html")
+				(field
+					(name "Description") "USBLC6-2SC6")
+				(field
+					(name "Manufacturer") "ST(意法半导体)")
+				(field
+					(name "MPN") "USBLC6-2SC6")
+				(field
+					(name "LCSC Part") "C7519")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "6")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "v1_hdmi")
 			(part "X322524576MOB4SC")
 			(description "YSX321SL 24.576MHZ 12PF 10PPM")
 			(docs "https://lcsc.com/product-detail/SMD-Crystals_YSX321SL-24-576MHZ-12PF-10PPM_C70568.html")
@@ -8969,6 +10301,10 @@
 	)
 	(libraries
 		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
 			(logical "Device")
 			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
 		)
@@ -8983,10 +10319,6 @@
 		(library
 			(logical "Transistor_BJT")
 			(uri "${KICAD10_SYMBOL_DIR}/Transistor_BJT.kicad_sym")
-		)
-		(library
-			(logical "Transistor_FET")
-			(uri "${KICAD10_SYMBOL_DIR}/Transistor_FET.kicad_sym")
 		)
 		(library
 			(logical "v1_hdmi")
@@ -9257,30 +10589,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "Q3")
-				(pin "1")
-				(pinfunction "G_1")
-				(pintype "input")
-			)
-			(node
-				(ref "Q4")
-				(pin "1")
-				(pinfunction "G_1")
-				(pintype "input")
-			)
-			(node
-				(ref "Q5")
-				(pin "1")
-				(pinfunction "G_1")
-				(pintype "input")
-			)
-			(node
-				(ref "Q6")
-				(pin "1")
-				(pinfunction "G_1")
-				(pintype "input")
-			)
-			(node
 				(ref "R10")
 				(pin "1")
 				(pintype "passive")
@@ -9429,58 +10737,6 @@
 		)
 		(net
 			(code "6")
-			(name "+5V_PS2")
-			(class "POWER")
-			(node
-				(ref "C16")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C17")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "F2")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "J3")
-				(pin "4")
-				(pinfunction "4_4")
-				(pintype "passive")
-			)
-			(node
-				(ref "J4")
-				(pin "4")
-				(pinfunction "4_4")
-				(pintype "passive")
-			)
-			(node
-				(ref "R16")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R17")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R18")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R19")
-				(pin "1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "7")
 			(name "+5V_SYS")
 			(class "POWER")
 			(node
@@ -9504,6 +10760,26 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C47")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C48")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C50")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C51")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "D1")
 				(pin "1")
 				(pinfunction "K_1")
@@ -9516,7 +10792,12 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "F2")
+				(ref "R46")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R47")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -9526,9 +10807,27 @@
 				(pinfunction "VI_3")
 				(pintype "power_in")
 			)
+			(node
+				(ref "U6")
+				(pin "41")
+				(pinfunction "VIN5_41")
+				(pintype "passive")
+			)
+			(node
+				(ref "U7")
+				(pin "5")
+				(pinfunction "IN_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U8")
+				(pin "5")
+				(pinfunction "IN_5")
+				(pintype "passive")
+			)
 		)
 		(net
-			(code "8")
+			(code "7")
 			(name "/ESP32_SD_PS2/AUDIO_OUT")
 			(class "Default")
 			(node
@@ -9544,7 +10843,120 @@
 			)
 		)
 		(net
+			(code "8")
+			(name "/ESP32_SD_PS2/CH559_BOOT")
+			(class "Default")
+			(node
+				(ref "R41")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW3")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW3")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "16")
+				(pinfunction "P4.6/XI/SCS__16")
+				(pintype "passive")
+			)
+		)
+		(net
 			(code "9")
+			(name "/ESP32_SD_PS2/CH559_KB_CLK")
+			(class "Default")
+			(node
+				(ref "R42")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "35")
+				(pinfunction "P0.5/AD5/UDSR_35")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "/ESP32_SD_PS2/CH559_KB_DATA")
+			(class "Default")
+			(node
+				(ref "R43")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "37")
+				(pinfunction "P0.3/AD3/TXD__37")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "/ESP32_SD_PS2/CH559_MS_CLK")
+			(class "Default")
+			(node
+				(ref "R44")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "13")
+				(pinfunction "P3.7/RD_13")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "/ESP32_SD_PS2/CH559_MS_DATA")
+			(class "Default")
+			(node
+				(ref "R45")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "14")
+				(pinfunction "P4.3/PWM1_/A3_14")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
+			(name "/ESP32_SD_PS2/CH559_V33")
+			(class "Default")
+			(node
+				(ref "C49")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R41")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "42")
+				(pinfunction "VDD33_42")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
 			(name "/ESP32_SD_PS2/ESP_EN")
 			(class "Default")
 			(node
@@ -9583,7 +10995,7 @@
 			)
 		)
 		(net
-			(code "10")
+			(code "15")
 			(name "/ESP32_SD_PS2/ESP_IO0")
 			(class "Default")
 			(node
@@ -9617,17 +11029,16 @@
 			)
 		)
 		(net
-			(code "11")
+			(code "16")
 			(name "/ESP32_SD_PS2/KB_CLK_3V3")
 			(class "Default")
 			(node
-				(ref "Q3")
+				(ref "R12")
 				(pin "2")
-				(pinfunction "S_2")
 				(pintype "passive")
 			)
 			(node
-				(ref "R12")
+				(ref "R42")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -9639,39 +11050,16 @@
 			)
 		)
 		(net
-			(code "12")
-			(name "/ESP32_SD_PS2/KB_CLK_5V")
-			(class "Default")
-			(node
-				(ref "J3")
-				(pin "5")
-				(pinfunction "5_5")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q3")
-				(pin "3")
-				(pinfunction "D_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "R16")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "13")
+			(code "17")
 			(name "/ESP32_SD_PS2/KB_DATA_3V3")
 			(class "Default")
 			(node
-				(ref "Q4")
+				(ref "R13")
 				(pin "2")
-				(pinfunction "S_2")
 				(pintype "passive")
 			)
 			(node
-				(ref "R13")
+				(ref "R43")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -9683,39 +11071,16 @@
 			)
 		)
 		(net
-			(code "14")
-			(name "/ESP32_SD_PS2/KB_DATA_5V")
-			(class "Default")
-			(node
-				(ref "J3")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q4")
-				(pin "3")
-				(pinfunction "D_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "R17")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "15")
+			(code "18")
 			(name "/ESP32_SD_PS2/MS_CLK_3V3")
 			(class "Default")
 			(node
-				(ref "Q5")
+				(ref "R14")
 				(pin "2")
-				(pinfunction "S_2")
 				(pintype "passive")
 			)
 			(node
-				(ref "R14")
+				(ref "R44")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -9727,39 +11092,16 @@
 			)
 		)
 		(net
-			(code "16")
-			(name "/ESP32_SD_PS2/MS_CLK_5V")
-			(class "Default")
-			(node
-				(ref "J4")
-				(pin "5")
-				(pinfunction "5_5")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q5")
-				(pin "3")
-				(pinfunction "D_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "R18")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "17")
+			(code "19")
 			(name "/ESP32_SD_PS2/MS_DATA_3V3")
 			(class "Default")
 			(node
-				(ref "Q6")
+				(ref "R15")
 				(pin "2")
-				(pinfunction "S_2")
 				(pintype "passive")
 			)
 			(node
-				(ref "R15")
+				(ref "R45")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -9771,29 +11113,7 @@
 			)
 		)
 		(net
-			(code "18")
-			(name "/ESP32_SD_PS2/MS_DATA_5V")
-			(class "Default")
-			(node
-				(ref "J4")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q6")
-				(pin "3")
-				(pinfunction "D_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "R19")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "19")
+			(code "20")
 			(name "/ESP32_SD_PS2/SD_CLK")
 			(class "Default")
 			(node
@@ -9815,7 +11135,7 @@
 			)
 		)
 		(net
-			(code "20")
+			(code "21")
 			(name "/ESP32_SD_PS2/SD_CS")
 			(class "Default")
 			(node
@@ -9837,7 +11157,7 @@
 			)
 		)
 		(net
-			(code "21")
+			(code "22")
 			(name "/ESP32_SD_PS2/SD_MISO")
 			(class "Default")
 			(node
@@ -9859,7 +11179,7 @@
 			)
 		)
 		(net
-			(code "22")
+			(code "23")
 			(name "/ESP32_SD_PS2/SD_MOSI")
 			(class "Default")
 			(node
@@ -9876,7 +11196,7 @@
 			)
 		)
 		(net
-			(code "23")
+			(code "24")
 			(name "/ESP32_SD_PS2/UART_RXD0")
 			(class "Default")
 			(node
@@ -9892,7 +11212,7 @@
 			)
 		)
 		(net
-			(code "24")
+			(code "25")
 			(name "/ESP32_SD_PS2/UART_TXD0")
 			(class "Default")
 			(node
@@ -9909,7 +11229,201 @@
 			)
 		)
 		(net
-			(code "25")
+			(code "26")
+			(name "/ESP32_SD_PS2/USB0_DM")
+			(class "Default")
+			(node
+				(ref "D5")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "D5")
+				(pin "4")
+				(pinfunction "4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "2")
+				(pinfunction "D-_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J6")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "32")
+				(pinfunction "P5.0/DM_32")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "27")
+			(name "/ESP32_SD_PS2/USB0_DP")
+			(class "Default")
+			(node
+				(ref "D5")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D5")
+				(pin "6")
+				(pinfunction "6_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "3")
+				(pinfunction "D+_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J6")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "31")
+				(pinfunction "P5.1/DP_31")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "28")
+			(name "/ESP32_SD_PS2/USB1_DM")
+			(class "Default")
+			(node
+				(ref "D6")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "D6")
+				(pin "4")
+				(pinfunction "4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "2")
+				(pinfunction "D-_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "30")
+				(pinfunction "P5.4/HM/ALE/XB_30")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "29")
+			(name "/ESP32_SD_PS2/USB1_DP")
+			(class "Default")
+			(node
+				(ref "D6")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D6")
+				(pin "6")
+				(pinfunction "6_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "3")
+				(pinfunction "D+_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "29")
+				(pinfunction "P5.5/HP/!A15/XA_29")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "30")
+			(name "/ESP32_SD_PS2/VBUS_USB0")
+			(class "Default")
+			(node
+				(ref "C52")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C54")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D5")
+				(pin "5")
+				(pinfunction "5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "VCC_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U7")
+				(pin "1")
+				(pinfunction "OUT_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "31")
+			(name "/ESP32_SD_PS2/VBUS_USB1")
+			(class "Default")
+			(node
+				(ref "C53")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C55")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D6")
+				(pin "5")
+				(pinfunction "5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "1")
+				(pinfunction "VCC_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U8")
+				(pin "1")
+				(pinfunction "OUT_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "32")
 			(name "/ESP32_SD_PS2/VGA_B0")
 			(class "Default")
 			(node
@@ -9925,7 +11439,7 @@
 			)
 		)
 		(net
-			(code "26")
+			(code "33")
 			(name "/ESP32_SD_PS2/VGA_B1")
 			(class "Default")
 			(node
@@ -9941,7 +11455,7 @@
 			)
 		)
 		(net
-			(code "27")
+			(code "34")
 			(name "/ESP32_SD_PS2/VGA_G0")
 			(class "Default")
 			(node
@@ -9957,7 +11471,7 @@
 			)
 		)
 		(net
-			(code "28")
+			(code "35")
 			(name "/ESP32_SD_PS2/VGA_G1")
 			(class "Default")
 			(node
@@ -9973,7 +11487,7 @@
 			)
 		)
 		(net
-			(code "29")
+			(code "36")
 			(name "/ESP32_SD_PS2/VGA_HSYNC")
 			(class "Default")
 			(node
@@ -9989,7 +11503,7 @@
 			)
 		)
 		(net
-			(code "30")
+			(code "37")
 			(name "/ESP32_SD_PS2/VGA_R0")
 			(class "Default")
 			(node
@@ -10005,7 +11519,7 @@
 			)
 		)
 		(net
-			(code "31")
+			(code "38")
 			(name "/ESP32_SD_PS2/VGA_R1")
 			(class "Default")
 			(node
@@ -10021,7 +11535,7 @@
 			)
 		)
 		(net
-			(code "32")
+			(code "39")
 			(name "/ESP32_SD_PS2/VGA_VSYNC")
 			(class "Default")
 			(node
@@ -10037,7 +11551,7 @@
 			)
 		)
 		(net
-			(code "33")
+			(code "40")
 			(name "/Power_USB/USB_DN")
 			(class "Default")
 			(node
@@ -10060,7 +11574,7 @@
 			)
 		)
 		(net
-			(code "34")
+			(code "41")
 			(name "/Power_USB/USB_DP")
 			(class "Default")
 			(node
@@ -10083,7 +11597,7 @@
 			)
 		)
 		(net
-			(code "35")
+			(code "42")
 			(name "/Power_USB/USB_DTR")
 			(class "Default")
 			(node
@@ -10105,7 +11619,7 @@
 			)
 		)
 		(net
-			(code "36")
+			(code "43")
 			(name "/Power_USB/USB_RTS")
 			(class "Default")
 			(node
@@ -10127,7 +11641,7 @@
 			)
 		)
 		(net
-			(code "37")
+			(code "44")
 			(name "/Video_Audio_HDMI/AUD_ALIN")
 			(class "Default")
 			(node
@@ -10143,7 +11657,7 @@
 			)
 		)
 		(net
-			(code "38")
+			(code "45")
 			(name "/Video_Audio_HDMI/AUD_ARIN")
 			(class "Default")
 			(node
@@ -10159,7 +11673,7 @@
 			)
 		)
 		(net
-			(code "39")
+			(code "46")
 			(name "/Video_Audio_HDMI/DAC_BIN")
 			(class "Default")
 			(node
@@ -10175,7 +11689,7 @@
 			)
 		)
 		(net
-			(code "40")
+			(code "47")
 			(name "/Video_Audio_HDMI/DAC_GIN")
 			(class "Default")
 			(node
@@ -10191,7 +11705,7 @@
 			)
 		)
 		(net
-			(code "41")
+			(code "48")
 			(name "/Video_Audio_HDMI/DAC_RIN")
 			(class "Default")
 			(node
@@ -10207,7 +11721,7 @@
 			)
 		)
 		(net
-			(code "42")
+			(code "49")
 			(name "/Video_Audio_HDMI/HDMI_DDC_SCL")
 			(class "Default")
 			(node
@@ -10229,7 +11743,7 @@
 			)
 		)
 		(net
-			(code "43")
+			(code "50")
 			(name "/Video_Audio_HDMI/HDMI_DDC_SDA")
 			(class "Default")
 			(node
@@ -10251,7 +11765,7 @@
 			)
 		)
 		(net
-			(code "44")
+			(code "51")
 			(name "/Video_Audio_HDMI/HDMI_HSIN")
 			(class "Default")
 			(node
@@ -10267,7 +11781,7 @@
 			)
 		)
 		(net
-			(code "45")
+			(code "52")
 			(name "/Video_Audio_HDMI/HDMI_VSIN")
 			(class "Default")
 			(node
@@ -10283,7 +11797,7 @@
 			)
 		)
 		(net
-			(code "46")
+			(code "53")
 			(name "/Video_Audio_HDMI/MS_HPD")
 			(class "Default")
 			(node
@@ -10299,7 +11813,7 @@
 			)
 		)
 		(net
-			(code "47")
+			(code "54")
 			(name "/Video_Audio_HDMI/MS_SCL")
 			(class "Default")
 			(node
@@ -10315,7 +11829,7 @@
 			)
 		)
 		(net
-			(code "48")
+			(code "55")
 			(name "/Video_Audio_HDMI/MS_SDA")
 			(class "Default")
 			(node
@@ -10331,7 +11845,7 @@
 			)
 		)
 		(net
-			(code "49")
+			(code "56")
 			(name "/Video_Audio_HDMI/TMDS_CLK+")
 			(class "Default")
 			(node
@@ -10360,7 +11874,7 @@
 			)
 		)
 		(net
-			(code "50")
+			(code "57")
 			(name "/Video_Audio_HDMI/TMDS_CLK-")
 			(class "Default")
 			(node
@@ -10389,7 +11903,7 @@
 			)
 		)
 		(net
-			(code "51")
+			(code "58")
 			(name "/Video_Audio_HDMI/TMDS_D0+")
 			(class "Default")
 			(node
@@ -10418,7 +11932,7 @@
 			)
 		)
 		(net
-			(code "52")
+			(code "59")
 			(name "/Video_Audio_HDMI/TMDS_D0-")
 			(class "Default")
 			(node
@@ -10447,7 +11961,7 @@
 			)
 		)
 		(net
-			(code "53")
+			(code "60")
 			(name "/Video_Audio_HDMI/TMDS_D1+")
 			(class "Default")
 			(node
@@ -10476,7 +11990,7 @@
 			)
 		)
 		(net
-			(code "54")
+			(code "61")
 			(name "/Video_Audio_HDMI/TMDS_D1-")
 			(class "Default")
 			(node
@@ -10505,7 +12019,7 @@
 			)
 		)
 		(net
-			(code "55")
+			(code "62")
 			(name "/Video_Audio_HDMI/TMDS_D2+")
 			(class "Default")
 			(node
@@ -10534,7 +12048,7 @@
 			)
 		)
 		(net
-			(code "56")
+			(code "63")
 			(name "/Video_Audio_HDMI/TMDS_D2-")
 			(class "Default")
 			(node
@@ -10563,7 +12077,7 @@
 			)
 		)
 		(net
-			(code "57")
+			(code "64")
 			(name "/Video_Audio_HDMI/XTALI")
 			(class "Default")
 			(node
@@ -10585,7 +12099,7 @@
 			)
 		)
 		(net
-			(code "58")
+			(code "65")
 			(name "/Video_Audio_HDMI/XTALO")
 			(class "Default")
 			(node
@@ -10607,7 +12121,7 @@
 			)
 		)
 		(net
-			(code "59")
+			(code "66")
 			(name "GND")
 			(class "POWER")
 			(node
@@ -10642,16 +12156,6 @@
 			)
 			(node
 				(ref "C15")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C16")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C17")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -10791,7 +12295,52 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C47")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C48")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C49")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "C5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C50")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C51")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C52")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C53")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C54")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C55")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -10837,6 +12386,18 @@
 				(ref "D4")
 				(pin "8")
 				(pinfunction "GND_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "D5")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D6")
+				(pin "2")
+				(pinfunction "2_2")
 				(pintype "passive")
 			)
 			(node
@@ -10907,50 +12468,38 @@
 			)
 			(node
 				(ref "J3")
-				(pin "3")
-				(pinfunction "3_3")
+				(pin "4")
+				(pinfunction "GND_4")
 				(pintype "passive")
 			)
 			(node
 				(ref "J3")
-				(pin "7")
-				(pinfunction "7_7")
+				(pin "5")
+				(pinfunction "SH1_5")
 				(pintype "passive")
 			)
 			(node
 				(ref "J3")
-				(pin "8")
-				(pinfunction "8_8")
-				(pintype "passive")
-			)
-			(node
-				(ref "J3")
-				(pin "9")
-				(pinfunction "9_9")
+				(pin "6")
+				(pinfunction "SH2_6")
 				(pintype "passive")
 			)
 			(node
 				(ref "J4")
-				(pin "3")
-				(pinfunction "3_3")
+				(pin "4")
+				(pinfunction "GND_4")
 				(pintype "passive")
 			)
 			(node
 				(ref "J4")
-				(pin "7")
-				(pinfunction "7_7")
+				(pin "5")
+				(pinfunction "SH1_5")
 				(pintype "passive")
 			)
 			(node
 				(ref "J4")
-				(pin "8")
-				(pinfunction "8_8")
-				(pintype "passive")
-			)
-			(node
-				(ref "J4")
-				(pin "9")
-				(pinfunction "9_9")
+				(pin "6")
+				(pinfunction "SH2_6")
 				(pintype "passive")
 			)
 			(node
@@ -11008,6 +12557,12 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "J6")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
 				(ref "LED1")
 				(pin "1")
 				(pinfunction "K_1")
@@ -11049,6 +12604,16 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "R39")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R40")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "SW1")
 				(pin "3")
 				(pinfunction "C_3")
@@ -11068,6 +12633,18 @@
 			)
 			(node
 				(ref "SW2")
+				(pin "4")
+				(pinfunction "D_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW3")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW3")
 				(pin "4")
 				(pinfunction "D_4")
 				(pintype "passive")
@@ -11157,6 +12734,24 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "U6")
+				(pin "18")
+				(pinfunction "GND/VSS_18")
+				(pintype "passive")
+			)
+			(node
+				(ref "U7")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U8")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "passive")
+			)
+			(node
 				(ref "Y1")
 				(pin "2")
 				(pinfunction "GND_2")
@@ -11170,7 +12765,7 @@
 			)
 		)
 		(net
-			(code "60")
+			(code "67")
 			(name "Net-(C25-Pad1)")
 			(class "Default")
 			(node
@@ -11195,7 +12790,7 @@
 			)
 		)
 		(net
-			(code "61")
+			(code "68")
 			(name "Net-(C26-Pad1)")
 			(class "Default")
 			(node
@@ -11220,7 +12815,7 @@
 			)
 		)
 		(net
-			(code "62")
+			(code "69")
 			(name "Net-(C27-Pad1)")
 			(class "Default")
 			(node
@@ -11245,7 +12840,7 @@
 			)
 		)
 		(net
-			(code "63")
+			(code "70")
 			(name "Net-(C28-Pad1)")
 			(class "Default")
 			(node
@@ -11270,7 +12865,7 @@
 			)
 		)
 		(net
-			(code "64")
+			(code "71")
 			(name "Net-(D1-A)")
 			(class "Default")
 			(node
@@ -11286,7 +12881,7 @@
 			)
 		)
 		(net
-			(code "65")
+			(code "72")
 			(name "Net-(J1-CC1)")
 			(class "Default")
 			(node
@@ -11302,7 +12897,7 @@
 			)
 		)
 		(net
-			(code "66")
+			(code "73")
 			(name "Net-(J1-CC2)")
 			(class "Default")
 			(node
@@ -11318,7 +12913,7 @@
 			)
 		)
 		(net
-			(code "67")
+			(code "74")
 			(name "Net-(J5-HotPlugDetect)")
 			(class "Default")
 			(node
@@ -11339,7 +12934,7 @@
 			)
 		)
 		(net
-			(code "68")
+			(code "75")
 			(name "Net-(LED1-A)")
 			(class "Default")
 			(node
@@ -11355,7 +12950,7 @@
 			)
 		)
 		(net
-			(code "69")
+			(code "76")
 			(name "Net-(Q1-B)")
 			(class "Default")
 			(node
@@ -11371,7 +12966,7 @@
 			)
 		)
 		(net
-			(code "70")
+			(code "77")
 			(name "Net-(Q2-B)")
 			(class "Default")
 			(node
@@ -11387,7 +12982,7 @@
 			)
 		)
 		(net
-			(code "71")
+			(code "78")
 			(name "Net-(U3-TXD)")
 			(class "Default")
 			(node
@@ -11403,7 +12998,7 @@
 			)
 		)
 		(net
-			(code "72")
+			(code "79")
 			(name "Net-(U5-SWREF)")
 			(class "Default")
 			(node
@@ -11419,7 +13014,7 @@
 			)
 		)
 		(net
-			(code "73")
+			(code "80")
 			(name "Net-(U5-VREF)")
 			(class "Default")
 			(node
@@ -11435,7 +13030,71 @@
 			)
 		)
 		(net
-			(code "74")
+			(code "81")
+			(name "Net-(U7-EN)")
+			(class "Default")
+			(node
+				(ref "R46")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U7")
+				(pin "4")
+				(pinfunction "EN_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "82")
+			(name "Net-(U7-ISET)")
+			(class "Default")
+			(node
+				(ref "R39")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U7")
+				(pin "3")
+				(pinfunction "ISET_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "83")
+			(name "Net-(U8-EN)")
+			(class "Default")
+			(node
+				(ref "R47")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U8")
+				(pin "4")
+				(pinfunction "EN_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "84")
+			(name "Net-(U8-ISET)")
+			(class "Default")
+			(node
+				(ref "R40")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U8")
+				(pin "3")
+				(pinfunction "ISET_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "85")
 			(name "VBUS")
 			(class "POWER")
 			(node
@@ -11457,7 +13116,7 @@
 			)
 		)
 		(net
-			(code "75")
+			(code "86")
 			(name "unconnected-(J1-SBU1-PadA8)")
 			(class "Default")
 			(node
@@ -11468,7 +13127,7 @@
 			)
 		)
 		(net
-			(code "76")
+			(code "87")
 			(name "unconnected-(J1-SBU2-PadB8)")
 			(class "Default")
 			(node
@@ -11479,7 +13138,7 @@
 			)
 		)
 		(net
-			(code "77")
+			(code "88")
 			(name "unconnected-(J2-CD-Pad9)")
 			(class "Default")
 			(node
@@ -11490,7 +13149,7 @@
 			)
 		)
 		(net
-			(code "78")
+			(code "89")
 			(name "unconnected-(J2-DAT1-Pad8)")
 			(class "Default")
 			(node
@@ -11501,7 +13160,7 @@
 			)
 		)
 		(net
-			(code "79")
+			(code "90")
 			(name "unconnected-(J2-DAT2-Pad1)")
 			(class "Default")
 			(node
@@ -11512,51 +13171,7 @@
 			)
 		)
 		(net
-			(code "80")
-			(name "unconnected-(J3-Pad2)")
-			(class "Default")
-			(node
-				(ref "J3")
-				(pin "2")
-				(pinfunction "2_2")
-				(pintype "passive+no_connect")
-			)
-		)
-		(net
-			(code "81")
-			(name "unconnected-(J3-Pad6)")
-			(class "Default")
-			(node
-				(ref "J3")
-				(pin "6")
-				(pinfunction "6_6")
-				(pintype "passive+no_connect")
-			)
-		)
-		(net
-			(code "82")
-			(name "unconnected-(J4-Pad2)")
-			(class "Default")
-			(node
-				(ref "J4")
-				(pin "2")
-				(pinfunction "2_2")
-				(pintype "passive+no_connect")
-			)
-		)
-		(net
-			(code "83")
-			(name "unconnected-(J4-Pad6)")
-			(class "Default")
-			(node
-				(ref "J4")
-				(pin "6")
-				(pinfunction "6_6")
-				(pintype "passive+no_connect")
-			)
-		)
-		(net
-			(code "84")
+			(code "91")
 			(name "unconnected-(J5-CEC-Pad13)")
 			(class "Default")
 			(node
@@ -11567,7 +13182,7 @@
 			)
 		)
 		(net
-			(code "85")
+			(code "92")
 			(name "unconnected-(J5-Reserved(N.C.)-Pad14)")
 			(class "Default")
 			(node
@@ -11578,7 +13193,7 @@
 			)
 		)
 		(net
-			(code "86")
+			(code "93")
 			(name "unconnected-(U3-~{CTS}-Pad5)")
 			(class "Default")
 			(node
@@ -11589,7 +13204,7 @@
 			)
 		)
 		(net
-			(code "87")
+			(code "94")
 			(name "unconnected-(U4-IO34-Pad6)")
 			(class "Default")
 			(node
@@ -11600,7 +13215,7 @@
 			)
 		)
 		(net
-			(code "88")
+			(code "95")
 			(name "unconnected-(U4-IO35-Pad7)")
 			(class "Default")
 			(node
@@ -11611,7 +13226,7 @@
 			)
 		)
 		(net
-			(code "89")
+			(code "96")
 			(name "unconnected-(U4-NC-Pad17)")
 			(class "Default")
 			(node
@@ -11622,7 +13237,7 @@
 			)
 		)
 		(net
-			(code "90")
+			(code "97")
 			(name "unconnected-(U4-NC-Pad18)")
 			(class "Default")
 			(node
@@ -11633,7 +13248,7 @@
 			)
 		)
 		(net
-			(code "91")
+			(code "98")
 			(name "unconnected-(U4-NC-Pad19)")
 			(class "Default")
 			(node
@@ -11644,7 +13259,7 @@
 			)
 		)
 		(net
-			(code "92")
+			(code "99")
 			(name "unconnected-(U4-NC-Pad20)")
 			(class "Default")
 			(node
@@ -11655,7 +13270,7 @@
 			)
 		)
 		(net
-			(code "93")
+			(code "100")
 			(name "unconnected-(U4-NC-Pad21)")
 			(class "Default")
 			(node
@@ -11666,7 +13281,7 @@
 			)
 		)
 		(net
-			(code "94")
+			(code "101")
 			(name "unconnected-(U4-NC-Pad22)")
 			(class "Default")
 			(node
@@ -11677,7 +13292,7 @@
 			)
 		)
 		(net
-			(code "95")
+			(code "102")
 			(name "unconnected-(U4-NC-Pad27)")
 			(class "Default")
 			(node
@@ -11688,7 +13303,7 @@
 			)
 		)
 		(net
-			(code "96")
+			(code "103")
 			(name "unconnected-(U4-NC-Pad28)")
 			(class "Default")
 			(node
@@ -11699,7 +13314,7 @@
 			)
 		)
 		(net
-			(code "97")
+			(code "104")
 			(name "unconnected-(U4-NC-Pad32)")
 			(class "Default")
 			(node
@@ -11710,7 +13325,7 @@
 			)
 		)
 		(net
-			(code "98")
+			(code "105")
 			(name "unconnected-(U4-SENSOR_VN-Pad5)")
 			(class "Default")
 			(node
@@ -11721,7 +13336,7 @@
 			)
 		)
 		(net
-			(code "99")
+			(code "106")
 			(name "unconnected-(U4-SENSOR_VP-Pad4)")
 			(class "Default")
 			(node
@@ -11732,7 +13347,7 @@
 			)
 		)
 		(net
-			(code "100")
+			(code "107")
 			(name "unconnected-(U5-MCUSEL-Pad4)")
 			(class "Default")
 			(node
@@ -11743,7 +13358,7 @@
 			)
 		)
 		(net
-			(code "101")
+			(code "108")
 			(name "unconnected-(U5-NC-Pad3)")
 			(class "Default")
 			(node
@@ -11754,7 +13369,7 @@
 			)
 		)
 		(net
-			(code "102")
+			(code "109")
 			(name "unconnected-(U5-NC-Pad31)")
 			(class "Default")
 			(node
@@ -11765,13 +13380,409 @@
 			)
 		)
 		(net
-			(code "103")
+			(code "110")
 			(name "unconnected-(U5-NC-Pad32)")
 			(class "Default")
 			(node
 				(ref "U5")
 				(pin "32")
 				(pinfunction "NC_32")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "111")
+			(name "unconnected-(U6-P0.0{slash}AD0{slash}UDTR-Pad40)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "40")
+				(pinfunction "P0.0/AD0/UDTR_40")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "112")
+			(name "unconnected-(U6-P0.1{slash}AD1{slash}URTS-Pad39)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "39")
+				(pinfunction "P0.1/AD1/URTS_39")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "113")
+			(name "unconnected-(U6-P0.2{slash}AD2{slash}RXD_-Pad38)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "38")
+				(pinfunction "P0.2/AD2/RXD__38")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "114")
+			(name "unconnected-(U6-P0.4{slash}AD4{slash}UCTS-Pad36)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "36")
+				(pinfunction "P0.4/AD4/UCTS_36")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "115")
+			(name "unconnected-(U6-P0.6{slash}AD6{slash}URI-Pad34)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "34")
+				(pinfunction "P0.6/AD6/URI_34")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "116")
+			(name "unconnected-(U6-P0.7{slash}AD7{slash}UDCD-Pad33)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "33")
+				(pinfunction "P0.7/AD7/UDCD_33")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "117")
+			(name "unconnected-(U6-P1.0{slash}AIN0{slash}T2{slash}CAP1-Pad43)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "43")
+				(pinfunction "P1.0/AIN0/T2/CAP1_43")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "118")
+			(name "unconnected-(U6-P1.1{slash}AIN1{slash}T2EX{slash}CAP2-Pad44)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "44")
+				(pinfunction "P1.1/AIN1/T2EX/CAP2_44")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "119")
+			(name "unconnected-(U6-P1.2{slash}AIN2{slash}PWM3{slash}CAP3-Pad45)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "45")
+				(pinfunction "P1.2/AIN2/PWM3/CAP3_45")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "120")
+			(name "unconnected-(U6-P1.3{slash}AIN3-Pad46)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "46")
+				(pinfunction "P1.3/AIN3_46")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "121")
+			(name "unconnected-(U6-P1.4{slash}AIN4{slash}SCS-Pad47)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "47")
+				(pinfunction "P1.4/AIN4/SCS_47")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "122")
+			(name "unconnected-(U6-P1.5{slash}AIN5{slash}MOSI-Pad48)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "48")
+				(pinfunction "P1.5/AIN5/MOSI_48")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "123")
+			(name "unconnected-(U6-P1.6{slash}AIN6{slash}MISO-Pad1)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "1")
+				(pinfunction "P1.6/AIN6/MISO_1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "124")
+			(name "unconnected-(U6-P1.7{slash}AIN7{slash}SCK-Pad2)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "2")
+				(pinfunction "P1.7/AIN7/SCK_2")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "125")
+			(name "unconnected-(U6-P2.0{slash}A8-Pad21)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "21")
+				(pinfunction "P2.0/A8_21")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "126")
+			(name "unconnected-(U6-P2.1{slash}MOSI1{slash}A9-Pad22)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "22")
+				(pinfunction "P2.1/MOSI1/A9_22")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "127")
+			(name "unconnected-(U6-P2.2{slash}MISO1{slash}A10-Pad23)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "23")
+				(pinfunction "P2.2/MISO1/A10_23")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "128")
+			(name "unconnected-(U6-P2.3{slash}SCK1{slash}A11-Pad24)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "24")
+				(pinfunction "P2.3/SCK1/A11_24")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "129")
+			(name "unconnected-(U6-P2.4{slash}PWM1{slash}A12-Pad25)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "25")
+				(pinfunction "P2.4/PWM1/A12_25")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "130")
+			(name "unconnected-(U6-P2.5{slash}TNOW{slash}PWM2{slash}A13{slash}T2EX_{slash}CAP2_-Pad26)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "26")
+				(pinfunction "P2.5/TNOW/PWM2/A13/T2EX_/CAP2__26")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "131")
+			(name "unconnected-(U6-P2.6{slash}RXD1{slash}A14-Pad27)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "27")
+				(pinfunction "P2.6/RXD1/A14_27")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "132")
+			(name "unconnected-(U6-P2.7{slash}TXD1{slash}DA7{slash}A15-Pad28)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "28")
+				(pinfunction "P2.7/TXD1/DA7/A15_28")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "133")
+			(name "unconnected-(U6-P3.0{slash}RXD-Pad4)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "4")
+				(pinfunction "P3.0/RXD_4")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "134")
+			(name "unconnected-(U6-P3.1{slash}TXD-Pad7)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "7")
+				(pinfunction "P3.1/TXD_7")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "135")
+			(name "unconnected-(U6-P3.2{slash}LED0{slash}INT0-Pad8)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "8")
+				(pinfunction "P3.2/LED0/INT0_8")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "136")
+			(name "unconnected-(U6-P3.3{slash}LED1{slash}!A15{slash}INT1-Pad9)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "9")
+				(pinfunction "P3.3/LED1/!A15/INT1_9")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "137")
+			(name "unconnected-(U6-P3.4{slash}LEDC{slash}XCS0{slash}T0-Pad10)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "10")
+				(pinfunction "P3.4/LEDC/XCS0/T0_10")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "138")
+			(name "unconnected-(U6-P3.5{slash}DA6{slash}T1-Pad11)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "11")
+				(pinfunction "P3.5/DA6/T1_11")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "139")
+			(name "unconnected-(U6-P3.6{slash}WR-Pad12)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "12")
+				(pinfunction "P3.6/WR_12")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "140")
+			(name "unconnected-(U6-P4.0{slash}LED2{slash}A0{slash}RXD1_-Pad20)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "20")
+				(pinfunction "P4.0/LED2/A0/RXD1__20")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "141")
+			(name "unconnected-(U6-P4.1{slash}A1-Pad19)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "19")
+				(pinfunction "P4.1/A1_19")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "142")
+			(name "unconnected-(U6-P4.2{slash}PWM3_{slash}CAP3_{slash}A2-Pad15)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "15")
+				(pinfunction "P4.2/PWM3_/CAP3_/A2_15")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "143")
+			(name "unconnected-(U6-P4.4{slash}LED3{slash}TNOW_{slash}TXD1_{slash}A4-Pad6)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "6")
+				(pinfunction "P4.4/LED3/TNOW_/TXD1_/A4_6")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "144")
+			(name "unconnected-(U6-P4.5{slash}PWM2_{slash}A5-Pad5)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "5")
+				(pinfunction "P4.5/PWM2_/A5_5")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "145")
+			(name "unconnected-(U6-P4.7{slash}XO{slash}SCK_-Pad17)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "17")
+				(pinfunction "P4.7/XO/SCK__17")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "146")
+			(name "unconnected-(U6-P5.7{slash}RST-Pad3)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "3")
+				(pinfunction "P5.7/RST_3")
 				(pintype "passive+no_connect")
 			)
 		)

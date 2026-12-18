@@ -5,12 +5,199 @@
 	(uuid "d060c80e-4417-5168-bd32-2f139565e215")
 	(paper "A3")
 	(title_block
-		(title "ESP32-HDMI32 (V1) - ESP32-WROVER-E, MicroSD & 2x PS/2")
-		(date "2026-12-17")
-		(rev "V1.0")
+		(title "ESP32-HDMI32 (V2) - ESP32-WROVER-E, MicroSD & Dual USB-A Host (CH559L HIDman)")
+		(date "2026-12-18")
+		(rev "V2.0")
 		(company "ESP32-HDMI32")
 	)
 	(lib_symbols
+		(symbol "Connector_Generic:Conn_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x03"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -308,339 +495,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_FET:BSS138"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "BSS138"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-				(at 5.08 -1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
-				(at 5.08 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "N-Channel MOSFET"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "BSS138_0_1"
-				(polyline
-					(pts
-						(xy 0.254 1.905)
-						(xy 0.254 -1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 0)
-						(xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 2.286)
-						(xy 0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0.508)
-						(xy 0.762 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.27)
-						(xy 0.762 -2.286)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.778)
-						(xy 3.302 -1.778)
-						(xy 3.302 1.778)
-						(xy 0.762 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 0)
-						(xy 2.032 0.381)
-						(xy 2.032 -0.381)
-						(xy 1.016 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 1.651 0)
-					(radius 2.794)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54)
-						(xy 2.54 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 2.54 -1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54)
-						(xy 2.54 0)
-						(xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.921 0.381)
-						(xy 3.683 0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.302 0.381)
-						(xy 2.921 -0.254)
-						(xy 3.683 -0.254)
-						(xy 3.302 0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "BSS138_1_1"
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-			(property "ki_fp_filters" "SOT?23*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -903,7 +757,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "v1_hdmi:+5V_PS2"
+		(symbol "v1_hdmi:+5V_SYS"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -928,7 +782,7 @@
 					)
 				)
 			)
-			(property "Value" "+5V_PS2"
+			(property "Value" "+5V_SYS"
 				(at 0 3.556 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -960,7 +814,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"+5V_PS2\""
+			(property "Description" "Power symbol creates a global label with name \"+5V_SYS\""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -982,7 +836,7 @@
 					)
 				)
 			)
-			(symbol "+5V_PS2_0_1"
+			(symbol "+5V_SYS_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27)
@@ -1023,7 +877,7 @@
 					)
 				)
 			)
-			(symbol "+5V_PS2_1_1"
+			(symbol "+5V_SYS_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
@@ -1045,13 +899,13 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "v1_hdmi:DIN-603"
+		(symbol "v1_hdmi:AF180QT1.0"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
+			(property "Reference" "USB"
 				(at 0 16.51 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1061,7 +915,7 @@
 					)
 				)
 			)
-			(property "Value" "DIN-603"
+			(property "Value" "AF180QT1.0"
 				(at 0 -16.51 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1071,7 +925,7 @@
 					)
 				)
 			)
-			(property "Footprint" "v1_hdmi:CONN-TH_DIN-603"
+			(property "Footprint" "v1_hdmi:USB-A-SMD_AF180QT1.0"
 				(at 0 -19.05 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1082,7 +936,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C7428703.pdf"
+			(property "Datasheet" "https://lcsc.com/product-detail/USB-Connectors_SHOU-HAN-AF180QT1-0_C404963.html"
 				(at 0 -21.59 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1104,7 +958,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "HOOYA(皓宇电子)"
+			(property "Manufacturer" "SHOU HAN(首韩)"
 				(at 0 -24.13 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1115,7 +969,7 @@
 					)
 				)
 			)
-			(property "MPN" "DIN-603"
+			(property "MPN" "AF180QT1.0"
 				(at 0 -26.67 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1126,7 +980,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C7428703"
+			(property "LCSC Part" "C404963"
 				(at 0 -29.21 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1137,7 +991,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Circular Connectors & Cable Connectors"
+			(property "ki_keywords" "USB Connectors"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1148,10 +1002,10 @@
 					)
 				)
 			)
-			(symbol "DIN-603_0_1"
+			(symbol "AF180QT1.0_0_1"
 				(rectangle
-					(start -5.08 8.89)
-					(end 5.08 -8.89)
+					(start -7.62 6.35)
+					(end 1.27 -6.35)
 					(stroke
 						(width 0)
 						(type default)
@@ -1160,21 +1014,10 @@
 						(type background)
 					)
 				)
-				(circle
-					(center -3.81 7.62)
-					(radius 0.38)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 				(pin passive line
-					(at -7.62 6.35 0)
-					(length 2.54)
-					(name "1"
+					(at 6.35 3.81 180)
+					(length 5.08)
+					(name "VCC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1190,9 +1033,9 @@
 					)
 				)
 				(pin passive line
-					(at -7.62 3.81 0)
-					(length 2.54)
-					(name "2"
+					(at 6.35 1.27 180)
+					(length 5.08)
+					(name "D-"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1208,9 +1051,9 @@
 					)
 				)
 				(pin passive line
-					(at -7.62 1.27 0)
-					(length 2.54)
-					(name "3"
+					(at 6.35 -1.27 180)
+					(length 5.08)
+					(name "D+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1226,9 +1069,9 @@
 					)
 				)
 				(pin passive line
-					(at -7.62 -1.27 0)
-					(length 2.54)
-					(name "4"
+					(at 6.35 -3.81 180)
+					(length 5.08)
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1244,9 +1087,9 @@
 					)
 				)
 				(pin passive line
-					(at -7.62 -3.81 0)
-					(length 2.54)
-					(name "5"
+					(at -3.81 11.43 270)
+					(length 5.08)
+					(name "SH1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1262,9 +1105,246 @@
 					)
 				)
 				(pin passive line
-					(at -7.62 -6.35 0)
+					(at -3.81 -11.43 90)
+					(length 5.08)
+					(name "SH2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "v1_hdmi:CH559L"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 57.15 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CH559L"
+				(at 0 -57.15 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "v1_hdmi:LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL"
+				(at 0 -59.69 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/USB_CH559L_C150548.html"
+				(at 0 -62.23 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "WCH(沁恒)"
+				(at 0 -64.77 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CH559L"
+				(at 0 -67.31 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C150548"
+				(at 0 -69.85 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "WCH"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CH559L_0_1"
+				(rectangle
+					(start -69.85 49.53)
+					(end 69.85 -49.53)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center -68.58 48.26)
+					(radius 0.38)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -72.39 13.97 0)
 					(length 2.54)
-					(name "6"
+					(name "P1.6/AIN6/MISO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -72.39 11.43 0)
+					(length 2.54)
+					(name "P1.7/AIN7/SCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -72.39 8.89 0)
+					(length 2.54)
+					(name "P5.7/RST"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -72.39 6.35 0)
+					(length 2.54)
+					(name "P3.0/RXD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -72.39 3.81 0)
+					(length 2.54)
+					(name "P4.5/PWM2_/A5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -72.39 1.27 0)
+					(length 2.54)
+					(name "P4.4/LED3/TNOW_/TXD1_/A4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1280,9 +1360,9 @@
 					)
 				)
 				(pin passive line
-					(at 2.54 11.43 270)
+					(at -72.39 -1.27 0)
 					(length 2.54)
-					(name "7"
+					(name "P3.1/TXD"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1298,9 +1378,9 @@
 					)
 				)
 				(pin passive line
-					(at 2.54 -11.43 90)
+					(at -72.39 -3.81 0)
 					(length 2.54)
-					(name "8"
+					(name "P3.2/LED0/INT0"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1316,9 +1396,9 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 0 180)
+					(at -72.39 -6.35 0)
 					(length 2.54)
-					(name "9"
+					(name "P3.3/LED1/!A15/INT1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1326,6 +1406,708 @@
 						)
 					)
 					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -72.39 -8.89 0)
+					(length 2.54)
+					(name "P3.4/LEDC/XCS0/T0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -72.39 -11.43 0)
+					(length 2.54)
+					(name "P3.5/DA6/T1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -72.39 -13.97 0)
+					(length 2.54)
+					(name "P3.6/WR"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -13.97 -52.07 90)
+					(length 2.54)
+					(name "P3.7/RD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -11.43 -52.07 90)
+					(length 2.54)
+					(name "P4.3/PWM1_/A3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 -52.07 90)
+					(length 2.54)
+					(name "P4.2/PWM3_/CAP3_/A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 -52.07 90)
+					(length 2.54)
+					(name "P4.6/XI/SCS_"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 -52.07 90)
+					(length 2.54)
+					(name "P4.7/XO/SCK_"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -1.27 -52.07 90)
+					(length 2.54)
+					(name "GND/VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.27 -52.07 90)
+					(length 2.54)
+					(name "P4.1/A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 -52.07 90)
+					(length 2.54)
+					(name "P4.0/LED2/A0/RXD1_"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 -52.07 90)
+					(length 2.54)
+					(name "P2.0/A8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 -52.07 90)
+					(length 2.54)
+					(name "P2.1/MOSI1/A9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 11.43 -52.07 90)
+					(length 2.54)
+					(name "P2.2/MISO1/A10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 -52.07 90)
+					(length 2.54)
+					(name "P2.3/SCK1/A11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 72.39 -13.97 180)
+					(length 2.54)
+					(name "P2.4/PWM1/A12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 72.39 -11.43 180)
+					(length 2.54)
+					(name "P2.5/TNOW/PWM2/A13/T2EX_/CAP2_"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 72.39 -8.89 180)
+					(length 2.54)
+					(name "P2.6/RXD1/A14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 72.39 -6.35 180)
+					(length 2.54)
+					(name "P2.7/TXD1/DA7/A15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 72.39 -3.81 180)
+					(length 2.54)
+					(name "P5.5/HP/!A15/XA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 72.39 -1.27 180)
+					(length 2.54)
+					(name "P5.4/HM/ALE/XB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 72.39 1.27 180)
+					(length 2.54)
+					(name "P5.1/DP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 72.39 3.81 180)
+					(length 2.54)
+					(name "P5.0/DM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 72.39 6.35 180)
+					(length 2.54)
+					(name "P0.7/AD7/UDCD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 72.39 8.89 180)
+					(length 2.54)
+					(name "P0.6/AD6/URI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 72.39 11.43 180)
+					(length 2.54)
+					(name "P0.5/AD5/UDSR"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 72.39 13.97 180)
+					(length 2.54)
+					(name "P0.4/AD4/UCTS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 52.07 270)
+					(length 2.54)
+					(name "P0.3/AD3/TXD_"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 11.43 52.07 270)
+					(length 2.54)
+					(name "P0.2/AD2/RXD_"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 52.07 270)
+					(length 2.54)
+					(name "P0.1/AD1/URTS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 52.07 270)
+					(length 2.54)
+					(name "P0.0/AD0/UDTR"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 52.07 270)
+					(length 2.54)
+					(name "VIN5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "41"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.27 52.07 270)
+					(length 2.54)
+					(name "VDD33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "42"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -1.27 52.07 270)
+					(length 2.54)
+					(name "P1.0/AIN0/T2/CAP1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "43"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 52.07 270)
+					(length 2.54)
+					(name "P1.1/AIN1/T2EX/CAP2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "44"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 52.07 270)
+					(length 2.54)
+					(name "P1.2/AIN2/PWM3/CAP3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "45"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 52.07 270)
+					(length 2.54)
+					(name "P1.3/AIN3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "46"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -11.43 52.07 270)
+					(length 2.54)
+					(name "P1.4/AIN4/SCS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "47"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -13.97 52.07 270)
+					(length 2.54)
+					(name "P1.5/AIN5/MOSI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "48"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2156,6 +2938,236 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "v1_hdmi:SY6280AAC"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SY6280AAC"
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "v1_hdmi:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL"
+				(at 0 -16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/PMIC-Power-Distribution-Switches_Silergy_SY6280AAC_SY6280AAC_C55136.html"
+				(at 0 -19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Silergy(矽力杰)"
+				(at 0 -21.59 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "SY6280AAC"
+				(at 0 -24.13 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C55136"
+				(at 0 -26.67 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "PMIC - Power Distribution Switches"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SY6280AAC_0_1"
+				(rectangle
+					(start -5.08 6.35)
+					(end 5.08 -6.35)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center -4.32 -5.08)
+					(radius 0.38)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -4.32 -5.08)
+					(radius 0.38)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -2.54 -8.89 90)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -8.89 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -8.89 90)
+					(length 2.54)
+					(name "ISET"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 8.89 270)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 8.89 270)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "v1_hdmi:TF-15×15"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2509,6 +3521,796 @@
 						)
 					)
 					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "v1_hdmi:TS-1187A-B-A-B"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TS-1187A-B-A-B"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "v1_hdmi:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/Tactile-Switches_XKB-Enterprise-TS-1187-B-A-A_C318884.html"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "XKB Connection(中国星坤)"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "TS-1187A-B-A-B"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C318884"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Tactile Switches"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TS-1187A-B-A-B_0_1"
+				(polyline
+					(pts
+						(xy -2.54 2.54)
+						(xy 2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -5.08)
+						(xy 2.54 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.51 0.76)
+						(xy -1.27 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.76)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0.51)
+					(radius 0.32)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.79)
+					(radius 0.32)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.3)
+						(xy 0 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -5.08 180)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "v1_hdmi:USBLC6-2SC6"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "USBLC6-2SC6"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "v1_hdmi:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/Diodes-ESD_STMicroelectronics_USBLC6-2SC6_USBLC6-2SC6_C7519.html"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "USBLC6-2SC6"
+				(at 0 -30.48 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "ST(意法半导体)"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "USBLC6-2SC6"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C7519"
+				(at 0 -25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "ESD Protection Devices"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "USBLC6-2SC6_0_1"
+				(rectangle
+					(start -11.43 12.7)
+					(end 11.43 -12.7)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -11.43 7.62)
+						(xy 11.43 7.62)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -11.43 0)
+						(xy 11.43 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -11.43 -7.62)
+						(xy 11.43 -7.62)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -8.64 0)
+					(radius 0.25)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -8.64 0)
+						(xy -8.64 5.08)
+						(xy 8.38 5.08)
+						(xy 8.38 -5.08)
+						(xy -8.64 -5.08)
+						(xy -8.64 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -6.1 -6.6)
+						(xy -3.56 -5.08)
+						(xy -6.1 -3.3)
+						(xy -6.1 -6.6)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.84 3.56)
+						(xy -3.3 5.08)
+						(xy -5.84 6.86)
+						(xy -5.84 3.56)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.56 -3.05)
+						(xy -3.56 -3.05)
+						(xy -3.56 -6.86)
+						(xy -3.56 -6.86)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.3 7.11)
+						(xy -3.3 7.11)
+						(xy -3.3 3.3)
+						(xy -3.3 3.3)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.78 -1.52)
+						(xy 0.76 0)
+						(xy -1.78 1.78)
+						(xy -1.78 -1.52)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center 0 7.62)
+					(radius 0.25)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 7.62)
+						(xy 0 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 5.08)
+					(radius 0.25)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -5.08)
+					(radius 0.25)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -7.62)
+						(xy 0 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -7.62)
+					(radius 0.25)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.03)
+						(xy 0.76 2.03)
+						(xy 0.76 -1.78)
+						(xy 0 -1.78)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.79 3.56)
+						(xy 5.33 5.08)
+						(xy 2.79 6.86)
+						(xy 2.79 3.56)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.79 -6.6)
+						(xy 5.33 -5.08)
+						(xy 2.79 -3.3)
+						(xy 2.79 -6.6)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.33 7.11)
+						(xy 5.33 7.11)
+						(xy 5.33 3.3)
+						(xy 5.33 3.3)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.33 -3.05)
+						(xy 5.33 -3.05)
+						(xy 5.33 -6.86)
+						(xy 5.33 -6.86)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 8.38 0)
+					(radius 0.25)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -16.51 7.62 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -16.51 0 0)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -16.51 -7.62 0)
+					(length 5.08)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 16.51 -7.62 180)
+					(length 5.08)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 16.51 0 180)
+					(length 5.08)
+					(name "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 16.51 7.62 180)
+					(length 5.08)
+					(name "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5398,9 +7200,9 @@
 			)
 		)
 	)
-	(text "3. PS/2 3.3V <-> 5V Level Shifters (BSS138) & Mini-DIN 6P (DNP)"
+	(text "3. WCH CH559L Dual USB Host Bridge (HIDman-mini, 3.3V Open-Drain PS/2 + Bootloader)"
 		(exclude_from_sim no)
-		(at 25.4 144.78 0)
+		(at 236.22 22.86 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -5408,45 +7210,36 @@
 			)
 			(justify left)
 		)
-		(uuid "52e60b24-6e5d-57d2-b054-8fda262453cc")
+		(uuid "9009690e-6269-56a0-a3d0-e7e4b2fe68d4")
 	)
 	(symbol
-		(lib_id "Transistor_FET:BSS138")
-		(at 43.18 165.1 270)
+		(lib_id "v1_hdmi:CH559L")
+		(at 304.8 96.52 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "7e0f6acf-0dff-5de2-a3cb-30da03f715e2")
-		(property "Reference" "Q3"
-			(at 43.18 173.99 0)
+		(uuid "dabb010f-400a-51f1-845e-355759a4810a")
+		(property "Reference" "U6"
+			(at 246.38 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "BSS138"
-			(at 43.18 176.53 0)
+		(property "Value" "CH559L"
+			(at 246.38 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 43.18 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
-			(at 43.18 165.1 0)
+		(property "Footprint" "v1_hdmi:LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL"
+			(at 304.8 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5454,8 +7247,17 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C78284"
-			(at 43.18 165.1 0)
+		(property "Datasheet" "https://lcsc.com/product-detail/USB_CH559L_C150548.html"
+			(at 304.8 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C150548"
+			(at 304.8 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5464,18 +7266,153 @@
 			)
 		)
 		(pin "1"
-			(uuid "23379d3a-cb3a-5304-a34f-c65c073e9caa")
+			(uuid "32e17ec7-71a0-5530-87a8-1fafed7c8be0")
+		)
+		(pin "10"
+			(uuid "4dfbaf88-c096-5c87-93c4-ce0a4cd58191")
+		)
+		(pin "11"
+			(uuid "d5b3daae-5ddf-5d5c-b5c8-0b61123bcb7d")
+		)
+		(pin "12"
+			(uuid "bab36487-0ddf-52c2-b8a4-62f5fcc7cb9a")
+		)
+		(pin "13"
+			(uuid "9ee02722-1b92-5b41-ba34-69a6aeae7cc5")
+		)
+		(pin "14"
+			(uuid "8c6ddf31-310f-56cb-8557-9be7d8bbcbbf")
+		)
+		(pin "15"
+			(uuid "4a8bb497-6e0b-55ff-af3a-a1d8dabaf49e")
+		)
+		(pin "16"
+			(uuid "b7f6cadc-77b4-5a9c-8f0f-1b67101b0854")
+		)
+		(pin "17"
+			(uuid "5f107372-ed6b-5238-8326-248b5f588f00")
+		)
+		(pin "18"
+			(uuid "0ae68e93-c2ee-5d86-8ffc-054f30738dd0")
+		)
+		(pin "19"
+			(uuid "5ecc28cb-e0d2-545d-9984-b1147ec7664e")
 		)
 		(pin "2"
-			(uuid "16977018-e956-5839-b84a-f721ad98a6c3")
+			(uuid "9de8e41b-bb4f-5ea0-97e1-fc79c10678ab")
+		)
+		(pin "20"
+			(uuid "eb938c80-e8f4-5666-aaa8-0e02ee969d74")
+		)
+		(pin "21"
+			(uuid "f4eb2641-989c-5332-a86a-02672243b610")
+		)
+		(pin "22"
+			(uuid "9b20a85c-17b6-5eb0-b25c-c6248f834004")
+		)
+		(pin "23"
+			(uuid "62bc3031-476a-5342-b41c-623357e13c1b")
+		)
+		(pin "24"
+			(uuid "9cf2d082-5fd1-5914-8db1-7d95f88f4354")
+		)
+		(pin "25"
+			(uuid "51fe416d-f908-5cfd-91d8-7372f58541c5")
+		)
+		(pin "26"
+			(uuid "a17af19c-1c37-5609-937a-d5124a68f204")
+		)
+		(pin "27"
+			(uuid "fb53bea4-07ff-56a9-9eb5-ce2e4714e5fd")
+		)
+		(pin "28"
+			(uuid "aacfd891-dec5-5207-aef6-20738d5816ec")
+		)
+		(pin "29"
+			(uuid "abe7e261-9a71-5b2b-882d-43adad94c3ae")
 		)
 		(pin "3"
-			(uuid "d99acd94-1fef-5827-8f42-c7d76ee46f61")
+			(uuid "5d3fe518-c7a6-52cd-82dd-9f6a5927fd0c")
+		)
+		(pin "30"
+			(uuid "8d7eb343-3ea0-5145-a1a8-2596f4d4ae3e")
+		)
+		(pin "31"
+			(uuid "cee296b1-933e-592f-9469-90a7b1a86a2f")
+		)
+		(pin "32"
+			(uuid "efeaff60-0306-54ad-a006-bc404cfe712b")
+		)
+		(pin "33"
+			(uuid "08eb10b3-6c0c-5b3d-a3d8-7cedf55835b4")
+		)
+		(pin "34"
+			(uuid "91880849-46d0-5456-ac6d-332552aba392")
+		)
+		(pin "35"
+			(uuid "d07c95fb-c549-56ec-94c3-230ac193ad81")
+		)
+		(pin "36"
+			(uuid "80a9f2c4-f053-5752-8b08-1290adf569da")
+		)
+		(pin "37"
+			(uuid "56b8ff67-319a-58ce-b881-f54de9aba9e1")
+		)
+		(pin "38"
+			(uuid "341d4926-aa88-59a7-89e5-d3d593cc2019")
+		)
+		(pin "39"
+			(uuid "e3fb1906-2a2f-528f-af71-14ac03345648")
+		)
+		(pin "4"
+			(uuid "1804d100-cbb7-5579-95ea-6b92907041f0")
+		)
+		(pin "40"
+			(uuid "44429e61-fc3d-55ea-b941-fa1f2a7ed718")
+		)
+		(pin "41"
+			(uuid "24293adb-8094-532c-b58b-017519b14ac1")
+		)
+		(pin "42"
+			(uuid "d776ba8c-0bfc-500b-b073-3b02d420fcf2")
+		)
+		(pin "43"
+			(uuid "cf9d853d-4590-5fad-af71-f545615471e2")
+		)
+		(pin "44"
+			(uuid "09f74f80-b7e0-510f-a85b-547ce5f91d5e")
+		)
+		(pin "45"
+			(uuid "e2450d28-a0d3-5b84-b32e-de5ccfed28f4")
+		)
+		(pin "46"
+			(uuid "a7d0adcb-66d2-5a4e-a9a8-5efa18a80d00")
+		)
+		(pin "47"
+			(uuid "b98cbb09-0d69-59c7-90ac-b5c9813a6570")
+		)
+		(pin "48"
+			(uuid "6ae8b73c-5528-56c5-894a-aa8b9f2b1e65")
+		)
+		(pin "5"
+			(uuid "331d5010-37a2-5e7b-9b5f-b1ffbb9fa9b5")
+		)
+		(pin "6"
+			(uuid "1c858dfd-d21c-5cf9-9a6f-df075ba2149b")
+		)
+		(pin "7"
+			(uuid "2e99640c-0c13-568b-9cdc-39bc811bc059")
+		)
+		(pin "8"
+			(uuid "2645ef28-a7a5-55a4-8ad2-f32fdf9e9238")
+		)
+		(pin "9"
+			(uuid "035985d7-49b0-5efb-92f2-58ba301c0b33")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "Q3")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -5483,8 +7420,8 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 160.02)
-			(xy 43.18 156.21)
+			(xy 308.61 44.45)
+			(xy 308.61 36.83)
 		)
 		(stroke
 			(width 0)
@@ -5492,9 +7429,20 @@
 		)
 		(uuid "66ca4e29-c61b-52cc-a566-1001b25fa9b0")
 	)
+	(wire
+		(pts
+			(xy 308.61 36.83)
+			(xy 316.23 36.83)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "62a00d6a-177b-59d0-af66-da7cae2195d3")
+	)
 	(symbol
-		(lib_id "v1_hdmi:+3V3_DIG")
-		(at 43.18 156.21 0)
+		(lib_id "v1_hdmi:+5V_SYS")
+		(at 316.23 36.83 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5503,7 +7451,7 @@
 		(fields_autoplaced yes)
 		(uuid "e59b51ca-2017-534a-bc80-7f5c7f4024dd")
 		(property "Reference" "#PWR0221"
-			(at 43.18 160.02 0)
+			(at 316.23 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5511,8 +7459,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+3V3_DIG"
-			(at 43.18 152.654 0)
+		(property "Value" "+5V_SYS"
+			(at 316.23 33.274 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5520,7 +7468,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 43.18 156.21 0)
+			(at 316.23 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5529,7 +7477,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 156.21 0)
+			(at 316.23 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5549,19 +7497,1332 @@
 			)
 		)
 	)
+	(symbol
+		(lib_id "Device:C")
+		(at 323.85 46.99 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fed9c92d-7877-5761-910e-c07253597d4e")
+		(property "Reference" "C47"
+			(at 326.39 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 326.39 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 323.85 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 323.85 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C15850"
+			(at 323.85 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1ca5ad71-bca8-5ffa-8a79-563ae64e3e52")
+		)
+		(pin "2"
+			(uuid "e62c54c3-ffa3-577a-a4b8-45e4e02c82e0")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "C47")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(wire
 		(pts
-			(xy 38.1 167.64)
-			(xy 25.4 167.64)
+			(xy 323.85 36.83)
+			(xy 323.85 43.18)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "62a00d6a-177b-59d0-af66-da7cae2195d3")
+		(uuid "957ac7ad-b2bf-5fba-88f6-b39188ac0333")
+	)
+	(wire
+		(pts
+			(xy 323.85 50.8)
+			(xy 323.85 53.34)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "6e9ed92d-7139-5c4d-b27a-b9b43f69c16d")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 323.85 53.34 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9774fe61-69b2-5ed0-bacd-162c9ad24f23")
+		(property "Reference" "#PWR0222"
+			(at 323.85 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 323.85 49.784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 323.85 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 323.85 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "96dd47d0-6d7a-50e6-a135-0f67d77daec2")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0222")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 316.23 36.83)
+			(xy 323.85 36.83)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "1e63f883-f67c-5594-b7fd-22f63187b9b4")
+	)
+	(junction
+		(at 316.23 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21dd1c28-0cae-5193-b8b7-a5251bb8b727")
+	)
+	(junction
+		(at 323.85 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fc844011-6bb1-5ba7-9761-66b0f4f811ce")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 331.47 46.99 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2e7ab73f-9b36-51fb-bdfd-c24ed240a315")
+		(property "Reference" "C48"
+			(at 334.01 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 334.01 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 331.47 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 331.47 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 331.47 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "32b0e904-d9f3-5093-b941-b42b50b05a8e")
+		)
+		(pin "2"
+			(uuid "4f5f8ee6-ba34-5590-b88d-44bf03ceff97")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "C48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 331.47 36.83)
+			(xy 331.47 43.18)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "f2e57ac0-91bd-5ae7-90f3-3d50b65960ef")
+	)
+	(wire
+		(pts
+			(xy 331.47 50.8)
+			(xy 331.47 53.34)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "efba8afd-2251-5881-a654-8ce4a0034a57")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 331.47 53.34 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b24467c4-7217-5ae4-97c7-4c68451cb91c")
+		(property "Reference" "#PWR0223"
+			(at 331.47 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 331.47 49.784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 331.47 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 331.47 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "643c7cd6-68a8-5c87-9bc5-3083501ecd9c")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0223")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 323.85 36.83)
+			(xy 331.47 36.83)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "b33388eb-cf30-5386-8c79-35e6e979187e")
+	)
+	(wire
+		(pts
+			(xy 306.07 44.45)
+			(xy 306.07 39.37)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "6d018060-8c67-5fca-add8-ef86f2941792")
+	)
+	(wire
+		(pts
+			(xy 306.07 39.37)
+			(xy 290.83 39.37)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "2b15f858-7209-5878-87ec-0a414bcf35bc")
+	)
+	(label "CH559_V33"
+		(at 298.45 39.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "67c713c5-029d-5170-9712-b3a05a0c27f8")
+	)
+	(junction
+		(at 298.45 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "61187e12-3f6d-5176-935b-ec3851021292")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 290.83 46.99 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b53ec430-cabc-5700-9d6f-59af72399ccf")
+		(property "Reference" "C49"
+			(at 293.37 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 293.37 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 290.83 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 290.83 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 290.83 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f1e5c21d-5d68-569c-ae3c-a765933584a6")
+		)
+		(pin "2"
+			(uuid "fc7f179f-0b30-5604-93ac-4b58eb6c34a4")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "C49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 290.83 39.37)
+			(xy 290.83 43.18)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "8a700df2-4a27-52bf-b41f-8c9afe6fd114")
+	)
+	(wire
+		(pts
+			(xy 290.83 50.8)
+			(xy 290.83 53.34)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "42ee90d8-7108-5805-b04f-055760a38d8f")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 290.83 53.34 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "48de8cb6-4a3a-53fe-9708-881a4b54b99c")
+		(property "Reference" "#PWR0224"
+			(at 290.83 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 290.83 49.784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 290.83 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 290.83 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d90d8296-3a41-5e1b-8d63-6256af309acf")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0224")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 303.53 148.59)
+			(xy 303.53 153.67)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "aab5b1a9-4984-5bff-9ef8-bccb01d8ba5a")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 303.53 153.67 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8f5320a5-0c6c-5d12-a644-f26a38042af5")
+		(property "Reference" "#PWR0225"
+			(at 303.53 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 303.53 150.114 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 303.53 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 303.53 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7f5ffbfb-9a32-5a5b-96c2-603a62952aba")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0225")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "v1_hdmi:TS-1187A-B-A-B")
+		(at 323.85 168.91 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "64173fb0-33c0-5e0d-ad4d-25f10a909568")
+		(property "Reference" "SW3"
+			(at 323.85 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CH559_BOOT"
+			(at 323.85 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "v1_hdmi:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5"
+			(at 323.85 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Tactile-Switches_XKB-Enterprise-TS-1187-B-A-A_C318884.html"
+			(at 323.85 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C318884"
+			(at 323.85 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1367ba5e-8628-5f89-bf01-052492801d0f")
+		)
+		(pin "2"
+			(uuid "83eecf5a-cc4e-57a1-9c99-00209aa64f6f")
+		)
+		(pin "3"
+			(uuid "37980dbd-b6a8-5fb3-9758-7a2849f2a0c7")
+		)
+		(pin "4"
+			(uuid "4a77099b-2661-54a1-9f60-e3938282fb58")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "SW3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 298.45 148.59)
+			(xy 298.45 166.37)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "d256776b-870b-566c-9644-d63b10ddd8f1")
+	)
+	(label "CH559_BOOT"
+		(at 298.45 156.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9461a325-844e-5ae1-9d4e-a675f0a450b7")
+	)
+	(wire
+		(pts
+			(xy 318.77 166.37)
+			(xy 328.93 166.37)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "4657870b-caae-57e6-b946-1b2c16e0171c")
+	)
+	(wire
+		(pts
+			(xy 298.45 166.37)
+			(xy 318.77 166.37)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "98d42021-4de3-548d-89c3-c10dbd13885f")
+	)
+	(junction
+		(at 298.45 166.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ce6bdc3f-ad00-5022-92c3-b7439041f61f")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 285.75 158.75 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4076f14b-cefc-5753-860b-8b5d6311f46b")
+		(property "Reference" "R41"
+			(at 281.94 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 281.94 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 285.75 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 285.75 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 285.75 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8d6ade71-e2d5-5992-a9bb-7e99e218f69f")
+		)
+		(pin "2"
+			(uuid "1e524b98-bf4c-55a3-8ef3-dcc4d6fc1257")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "R41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 285.75 154.94)
+			(xy 285.75 152.4)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "24de0116-1c78-56b0-b7ff-06ad65e5e414")
+	)
+	(label "CH559_V33"
+		(at 285.75 152.4 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "812e528d-f919-5c48-9e33-04fe93545ee5")
+	)
+	(wire
+		(pts
+			(xy 285.75 162.56)
+			(xy 285.75 166.37)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "51960e35-cf03-5d44-9001-5a9b48f1215b")
+	)
+	(wire
+		(pts
+			(xy 285.75 166.37)
+			(xy 298.45 166.37)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "dcb01b09-69d5-54b9-b327-db2b651b35c7")
+	)
+	(wire
+		(pts
+			(xy 318.77 173.99)
+			(xy 328.93 173.99)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "4c324c49-6746-58b4-b442-a40c81043c0f")
+	)
+	(wire
+		(pts
+			(xy 323.85 173.99)
+			(xy 323.85 179.07)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "e2192491-c90b-5c46-b562-cb557932c633")
+	)
+	(junction
+		(at 323.85 173.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1e29cf24-c3e9-539d-9f17-791a0d00d123")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 323.85 179.07 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "46fe7947-40ed-5b00-a22c-39da29386c2d")
+		(property "Reference" "#PWR0226"
+			(at 323.85 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 323.85 175.514 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 323.85 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 323.85 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8e9bdfb5-2de4-5476-b7cd-221b0b299f8e")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0226")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 377.19 85.09)
+			(xy 387.35 85.09)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "f1926483-728c-51ff-945a-e58233f9ec62")
+	)
+	(label "CH559_KB_CLK"
+		(at 387.35 85.09 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7aa1b2aa-fdc5-5f37-be3f-7ba463773203")
+	)
+	(wire
+		(pts
+			(xy 318.77 44.45)
+			(xy 318.77 39.37)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "0615d760-75b6-5be8-9d31-21f47df63dc3")
+	)
+	(label "CH559_KB_DATA"
+		(at 318.77 39.37 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5ea82ebf-4368-5f24-93be-c403d26ac38c")
+	)
+	(wire
+		(pts
+			(xy 290.83 148.59)
+			(xy 290.83 153.67)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "8d15b2dc-e31d-5d30-9562-f7cf01744082")
+	)
+	(label "CH559_MS_CLK"
+		(at 290.83 153.67 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8864260c-47fe-53b2-9d30-1db3e436948b")
+	)
+	(wire
+		(pts
+			(xy 293.37 148.59)
+			(xy 293.37 156.21)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "9b19e9d5-612f-59b6-abe1-138f221edef8")
+	)
+	(label "CH559_MS_DATA"
+		(at 293.37 156.21 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cf1aa97e-aa7f-5379-b0f5-603e258be486")
+	)
+	(wire
+		(pts
+			(xy 377.19 92.71)
+			(xy 387.35 92.71)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "a5d56be3-126b-538f-9fa7-723cd445cfed")
+	)
+	(label "USB0_DM"
+		(at 387.35 92.71 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e7707db6-afbf-598c-92b7-fde0005a8823")
+	)
+	(wire
+		(pts
+			(xy 377.19 95.25)
+			(xy 387.35 95.25)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "2eedf504-a081-573a-a259-ae21d331296f")
+	)
+	(label "USB0_DP"
+		(at 387.35 95.25 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "376c70a4-21ae-5c82-b689-b94c5a67d1e0")
+	)
+	(wire
+		(pts
+			(xy 377.19 97.79)
+			(xy 387.35 97.79)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "61a9edc7-6533-5634-b2a6-6162651568bb")
+	)
+	(label "USB1_DM"
+		(at 387.35 97.79 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "205eb82d-8a64-5bb7-a423-754493eeddbe")
+	)
+	(wire
+		(pts
+			(xy 377.19 100.33)
+			(xy 387.35 100.33)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "babd55ce-a081-5ba4-aca2-c4861cb68302")
+	)
+	(label "USB1_DP"
+		(at 387.35 100.33 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3caff92b-7721-5e49-a1b2-443f2d34f80e")
+	)
+	(no_connect
+		(at 232.41 82.55)
+		(uuid "ca0f36d4-93fc-5d27-a5de-7fc109dab3ab")
+	)
+	(no_connect
+		(at 232.41 85.09)
+		(uuid "e86a2340-12be-5ba9-93e8-6465d5bec66a")
+	)
+	(no_connect
+		(at 232.41 87.63)
+		(uuid "433251d4-5c78-52aa-8389-3d5dcd2a38b2")
+	)
+	(no_connect
+		(at 232.41 90.17)
+		(uuid "2a9f5e74-bc45-52c3-9ceb-6801d837bde1")
+	)
+	(no_connect
+		(at 232.41 92.71)
+		(uuid "3dd068fa-0c99-5b6c-939f-6402529020c7")
+	)
+	(no_connect
+		(at 232.41 95.25)
+		(uuid "fed294cb-4fa9-5207-b887-6076f7fcdce9")
+	)
+	(no_connect
+		(at 232.41 97.79)
+		(uuid "6c2e3fa3-6aa0-545c-b134-e7f396edc711")
+	)
+	(no_connect
+		(at 232.41 100.33)
+		(uuid "e56bb0da-b8e6-597c-a28f-b959dd3c7cdd")
+	)
+	(no_connect
+		(at 232.41 102.87)
+		(uuid "b1d5cf93-a7a0-54ab-9db5-c61d989ad095")
+	)
+	(no_connect
+		(at 232.41 105.41)
+		(uuid "b589f629-fd03-5feb-b03b-9ec5a014caf9")
+	)
+	(no_connect
+		(at 232.41 107.95)
+		(uuid "b88522ac-208b-53a4-be05-9cac25d2fc47")
+	)
+	(no_connect
+		(at 232.41 110.49)
+		(uuid "d7d0b490-875f-5338-b196-c1023eea1874")
+	)
+	(no_connect
+		(at 295.91 148.59)
+		(uuid "b83e43a2-02b6-5385-854d-8663fa97b0f3")
+	)
+	(no_connect
+		(at 300.99 148.59)
+		(uuid "a80f627e-79d9-50a0-8229-58923c31e70c")
+	)
+	(no_connect
+		(at 306.07 148.59)
+		(uuid "e2d89c0e-1fe1-53f9-859b-c21c6ac6c024")
+	)
+	(no_connect
+		(at 308.61 148.59)
+		(uuid "30f977b8-e9e1-5703-a22a-66019ad9bbfa")
+	)
+	(no_connect
+		(at 311.15 148.59)
+		(uuid "c20cbc9b-f268-5f52-a749-7a44ed7b56a5")
+	)
+	(no_connect
+		(at 313.69 148.59)
+		(uuid "633d4bb4-0e74-5431-a41d-4997204a134b")
+	)
+	(no_connect
+		(at 316.23 148.59)
+		(uuid "5daefdc9-2c5b-58d7-8b4d-f1dcd70a65c3")
+	)
+	(no_connect
+		(at 318.77 148.59)
+		(uuid "b4d85733-f328-5ac7-b959-93a3c94d833d")
+	)
+	(no_connect
+		(at 377.19 110.49)
+		(uuid "48eb70d4-a626-5082-815f-1cdbeffe17e9")
+	)
+	(no_connect
+		(at 377.19 107.95)
+		(uuid "b5b2ea9c-e629-53cd-bb39-361aadbd729b")
+	)
+	(no_connect
+		(at 377.19 105.41)
+		(uuid "c8c72644-5fbc-5f9e-92f0-2f892d71c9ce")
+	)
+	(no_connect
+		(at 377.19 102.87)
+		(uuid "751fccb0-b0ce-5d46-8eb1-233eb4e5c495")
+	)
+	(no_connect
+		(at 377.19 90.17)
+		(uuid "6fdef82a-0827-5e7d-b9f9-5c99faad8f2f")
+	)
+	(no_connect
+		(at 377.19 87.63)
+		(uuid "39604753-ab20-5b54-9e4e-ba7f9150bd5b")
+	)
+	(no_connect
+		(at 377.19 82.55)
+		(uuid "aa411fa2-4fc0-5c11-b10e-322ff092d9d0")
+	)
+	(no_connect
+		(at 316.23 44.45)
+		(uuid "90ca93f5-9602-5ef1-81ae-1b3cdb9188b2")
+	)
+	(no_connect
+		(at 313.69 44.45)
+		(uuid "a55f8e84-c413-53ff-9caf-12bfabed38a0")
+	)
+	(no_connect
+		(at 311.15 44.45)
+		(uuid "f9cc74d0-0ee8-5939-be64-8583c9097ae5")
+	)
+	(no_connect
+		(at 303.53 44.45)
+		(uuid "a073cc96-c0d3-5644-9bc6-5c2fd3eb3e15")
+	)
+	(no_connect
+		(at 300.99 44.45)
+		(uuid "b03e1249-7c94-59eb-9f48-b700f9ab578d")
+	)
+	(no_connect
+		(at 298.45 44.45)
+		(uuid "d1aed83e-2b7f-5577-a418-31f38c2e6700")
+	)
+	(no_connect
+		(at 295.91 44.45)
+		(uuid "404cb35b-51df-5313-8893-479d2525f1e3")
+	)
+	(no_connect
+		(at 293.37 44.45)
+		(uuid "5862b930-eec3-5d28-a900-9da43c4586f8")
+	)
+	(no_connect
+		(at 290.83 44.45)
+		(uuid "5f24e420-401b-577d-914d-c6841b027c0d")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 43.18 165.1 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "08d47a45-beca-5f61-8809-41e242107855")
+		(property "Reference" "R42"
+			(at 43.18 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 43.18 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 43.18 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 43.18 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 43.18 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b37662cf-738d-55e5-bf83-5ee491f6090b")
+		)
+		(pin "2"
+			(uuid "264f329c-77bb-5847-91d8-1069e80849ed")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "R42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 39.37 165.1)
+			(xy 31.75 165.1)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "c38db62d-6ec2-5529-b5f6-da6dc2cf47ce")
+	)
+	(label "CH559_KB_CLK"
+		(at 31.75 165.1 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a36f55ae-baa0-538d-ad94-6de925864c24")
+	)
+	(wire
+		(pts
+			(xy 46.99 165.1)
+			(xy 58.42 165.1)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "0c0fdeb7-bed9-5b45-aace-d2a67aa5080f")
 	)
 	(label "KB_CLK_3V3"
-		(at 25.4 167.64 0)
+		(at 58.42 165.1 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5573,7 +8834,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 30.48 160.02 0)
+		(at 53.34 157.48 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5582,7 +8843,7 @@
 		(fields_autoplaced yes)
 		(uuid "ff6a04af-bd8c-5524-b69a-e4ea2bafb3c1")
 		(property "Reference" "R12"
-			(at 26.67 158.75 0)
+			(at 55.88 156.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5590,7 +8851,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 26.67 161.29 0)
+			(at 55.88 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5598,7 +8859,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 30.48 160.02 0)
+			(at 53.34 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5607,7 +8868,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 30.48 160.02 0)
+			(at 53.34 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5616,7 +8877,7 @@
 			)
 		)
 		(property "LCSC" "C25804"
-			(at 30.48 160.02 0)
+			(at 53.34 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5641,44 +8902,44 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 167.64)
-			(xy 30.48 163.83)
+			(xy 53.34 161.29)
+			(xy 53.34 165.1)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "957ac7ad-b2bf-5fba-88f6-b39188ac0333")
+		(uuid "2dea35b3-5d34-5d04-afe1-a2ff3ff329b0")
 	)
 	(junction
-		(at 30.48 167.64)
+		(at 53.34 165.1)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "21dd1c28-0cae-5193-b8b7-a5251bb8b727")
+		(uuid "fd1bd52a-f91a-57f0-aa18-e74ac00c08f2")
 	)
 	(wire
 		(pts
-			(xy 30.48 156.21)
-			(xy 30.48 153.67)
+			(xy 53.34 153.67)
+			(xy 53.34 151.13)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "6e9ed92d-7139-5c4d-b27a-b9b43f69c16d")
+		(uuid "0b350f10-5df7-5fd5-99bb-0641dd6e11f5")
 	)
 	(symbol
 		(lib_id "v1_hdmi:+3V3_DIG")
-		(at 30.48 153.67 0)
+		(at 53.34 151.13 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "9774fe61-69b2-5ed0-bacd-162c9ad24f23")
-		(property "Reference" "#PWR0222"
-			(at 30.48 157.48 0)
+		(uuid "81237878-5dcd-50b9-8bcc-ccc11e69826c")
+		(property "Reference" "#PWR0227"
+			(at 53.34 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5687,7 +8948,7 @@
 			)
 		)
 		(property "Value" "+3V3_DIG"
-			(at 30.48 150.114 0)
+			(at 53.34 147.574 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5695,7 +8956,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 30.48 153.67 0)
+			(at 53.34 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5704,7 +8965,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 153.67 0)
+			(at 53.34 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5713,59 +8974,37 @@
 			)
 		)
 		(pin "1"
-			(uuid "96dd47d0-6d7a-50e6-a135-0f67d77daec2")
+			(uuid "40668194-2b14-5a29-9a77-8d574d36d5a0")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0222")
+					(reference "#PWR0227")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(wire
-		(pts
-			(xy 48.26 167.64)
-			(xy 60.96 167.64)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "1e63f883-f67c-5594-b7fd-22f63187b9b4")
-	)
-	(label "KB_CLK_5V"
-		(at 60.96 167.64 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5a6688a6-dd81-5978-ad15-139984b7e2c6")
-	)
 	(symbol
 		(lib_id "Device:R")
-		(at 55.88 160.02 0)
+		(at 86.36 165.1 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "0fe894a3-1e32-5071-bd12-d4846c5ebde8")
-		(property "Reference" "R16"
-			(at 58.42 158.75 0)
+		(uuid "031df14b-2fc1-5514-8f89-3754bf9180e8")
+		(property "Reference" "R43"
+			(at 86.36 161.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "10k"
-			(at 58.42 161.29 0)
+		(property "Value" "1k"
+			(at 86.36 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5773,7 +9012,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 55.88 160.02 0)
+			(at 86.36 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5782,7 +9021,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 55.88 160.02 0)
+			(at 86.36 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5790,8 +9029,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C25804"
-			(at 55.88 160.02 0)
+		(property "LCSC" "C21190"
+			(at 86.36 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5800,15 +9039,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "117eccb7-b143-53bb-9939-e57e07d8d008")
+			(uuid "4b5253a9-043e-52bd-8ee1-854e2b366123")
 		)
 		(pin "2"
-			(uuid "4d70078f-5cc4-5bec-86af-eae588ed6486")
+			(uuid "f54728e0-502a-5bf2-a529-9a01befd14c2")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "R16")
+					(reference "R43")
 					(unit 1)
 				)
 			)
@@ -5816,241 +9055,39 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 167.64)
-			(xy 55.88 163.83)
+			(xy 82.55 165.1)
+			(xy 74.93 165.1)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "f2e57ac0-91bd-5ae7-90f3-3d50b65960ef")
+		(uuid "37fe88db-f283-5c36-a877-976033fb60a3")
 	)
-	(junction
-		(at 55.88 167.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fc844011-6bb1-5ba7-9761-66b0f4f811ce")
-	)
-	(wire
-		(pts
-			(xy 55.88 156.21)
-			(xy 55.88 153.67)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "efba8afd-2251-5881-a654-8ce4a0034a57")
-	)
-	(symbol
-		(lib_id "v1_hdmi:+5V_PS2")
-		(at 55.88 153.67 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+	(label "CH559_KB_DATA"
+		(at 74.93 165.1 180)
 		(fields_autoplaced yes)
-		(uuid "b24467c4-7217-5ae4-97c7-4c68451cb91c")
-		(property "Reference" "#PWR0223"
-			(at 55.88 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right bottom)
 		)
-		(property "Value" "+5V_PS2"
-			(at 55.88 150.114 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 55.88 153.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 55.88 153.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "643c7cd6-68a8-5c87-9bc5-3083501ecd9c")
-		)
-		(instances
-			(project "ESP32-HDMI32"
-				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0223")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:BSS138")
-		(at 101.6 165.1 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4d3eb371-bc0d-5238-aeec-577b52770a2c")
-		(property "Reference" "Q4"
-			(at 101.6 173.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BSS138"
-			(at 101.6 176.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 101.6 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
-			(at 101.6 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C78284"
-			(at 101.6 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8bafb29a-d525-5e3a-9be7-104634c145ba")
-		)
-		(pin "2"
-			(uuid "f1cabb04-8aa3-5276-8651-c1b67e805360")
-		)
-		(pin "3"
-			(uuid "88db41d9-ec84-5ac1-80bf-5200bc791a6e")
-		)
-		(instances
-			(project "ESP32-HDMI32"
-				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "Q4")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "f2e672c9-ecf3-5266-8798-7565de93d1a6")
 	)
 	(wire
 		(pts
-			(xy 101.6 160.02)
-			(xy 101.6 156.21)
+			(xy 90.17 165.1)
+			(xy 101.6 165.1)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "b33388eb-cf30-5386-8c79-35e6e979187e")
-	)
-	(symbol
-		(lib_id "v1_hdmi:+3V3_DIG")
-		(at 101.6 156.21 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "48de8cb6-4a3a-53fe-9708-881a4b54b99c")
-		(property "Reference" "#PWR0224"
-			(at 101.6 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3_DIG"
-			(at 101.6 152.654 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 101.6 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 101.6 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d90d8296-3a41-5e1b-8d63-6256af309acf")
-		)
-		(instances
-			(project "ESP32-HDMI32"
-				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0224")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 96.52 167.64)
-			(xy 83.82 167.64)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "6d018060-8c67-5fca-add8-ef86f2941792")
+		(uuid "3a0db881-844f-52e8-98b2-de9cdc462099")
 	)
 	(label "KB_DATA_3V3"
-		(at 83.82 167.64 0)
+		(at 101.6 165.1 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6062,7 +9099,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 88.9 160.02 0)
+		(at 96.52 157.48 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6071,7 +9108,7 @@
 		(fields_autoplaced yes)
 		(uuid "aa4d1600-d282-50aa-bc0c-b000b89055ad")
 		(property "Reference" "R13"
-			(at 85.09 158.75 0)
+			(at 99.06 156.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6079,7 +9116,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 85.09 161.29 0)
+			(at 99.06 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6087,7 +9124,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 88.9 160.02 0)
+			(at 96.52 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6096,7 +9133,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 88.9 160.02 0)
+			(at 96.52 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6105,7 +9142,7 @@
 			)
 		)
 		(property "LCSC" "C25804"
-			(at 88.9 160.02 0)
+			(at 96.52 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6130,44 +9167,44 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 167.64)
-			(xy 88.9 163.83)
+			(xy 96.52 161.29)
+			(xy 96.52 165.1)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "2b15f858-7209-5878-87ec-0a414bcf35bc")
+		(uuid "651bfd27-943b-52c6-a498-5e78d75204d4")
 	)
 	(junction
-		(at 88.9 167.64)
+		(at 96.52 165.1)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "61187e12-3f6d-5176-935b-ec3851021292")
+		(uuid "341ed22d-0fe1-5c7c-89c9-d212a0f4e63a")
 	)
 	(wire
 		(pts
-			(xy 88.9 156.21)
-			(xy 88.9 153.67)
+			(xy 96.52 153.67)
+			(xy 96.52 151.13)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "8a700df2-4a27-52bf-b41f-8c9afe6fd114")
+		(uuid "93b326a7-5c03-5846-8139-5c3ddf2af0d5")
 	)
 	(symbol
 		(lib_id "v1_hdmi:+3V3_DIG")
-		(at 88.9 153.67 0)
+		(at 96.52 151.13 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "8f5320a5-0c6c-5d12-a644-f26a38042af5")
-		(property "Reference" "#PWR0225"
-			(at 88.9 157.48 0)
+		(uuid "62b3abdd-e0ba-55f9-8bd3-488e6e5aa8a4")
+		(property "Reference" "#PWR0228"
+			(at 96.52 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6176,7 +9213,7 @@
 			)
 		)
 		(property "Value" "+3V3_DIG"
-			(at 88.9 150.114 0)
+			(at 96.52 147.574 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6184,7 +9221,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 153.67 0)
+			(at 96.52 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6193,7 +9230,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 153.67 0)
+			(at 96.52 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6202,59 +9239,37 @@
 			)
 		)
 		(pin "1"
-			(uuid "7f5ffbfb-9a32-5a5b-96c2-603a62952aba")
+			(uuid "3388b94c-34a7-5a4e-914d-7ff7246b4768")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0225")
+					(reference "#PWR0228")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(wire
-		(pts
-			(xy 106.68 167.64)
-			(xy 119.38 167.64)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "42ee90d8-7108-5805-b04f-055760a38d8f")
-	)
-	(label "KB_DATA_5V"
-		(at 119.38 167.64 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "38dcb60a-2043-563a-9b32-8b0af16c40ec")
-	)
 	(symbol
 		(lib_id "Device:R")
-		(at 114.3 160.02 0)
+		(at 129.54 165.1 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "94a0da8f-62f8-58bf-83f3-837276b64748")
-		(property "Reference" "R17"
-			(at 116.84 158.75 0)
+		(uuid "c827fc1e-1622-5fff-af32-45f72f2526a6")
+		(property "Reference" "R44"
+			(at 129.54 161.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "10k"
-			(at 116.84 161.29 0)
+		(property "Value" "1k"
+			(at 129.54 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6262,7 +9277,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 114.3 160.02 0)
+			(at 129.54 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6271,7 +9286,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 114.3 160.02 0)
+			(at 129.54 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6279,8 +9294,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C25804"
-			(at 114.3 160.02 0)
+		(property "LCSC" "C21190"
+			(at 129.54 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6289,15 +9304,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "492ec4c0-1bde-5872-81a1-92288bf4b74e")
+			(uuid "94c850db-54b0-5172-9898-3657b77036db")
 		)
 		(pin "2"
-			(uuid "726a4100-4eee-5c92-8340-0a4d51d6aeda")
+			(uuid "1b5ed7b5-b913-5e27-82ab-6d60a0e885a9")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "R17")
+					(reference "R44")
 					(unit 1)
 				)
 			)
@@ -6305,241 +9320,39 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 167.64)
-			(xy 114.3 163.83)
+			(xy 125.73 165.1)
+			(xy 118.11 165.1)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "aab5b1a9-4984-5bff-9ef8-bccb01d8ba5a")
+		(uuid "b7616a62-0205-573b-ab07-0f42d3c05310")
 	)
-	(junction
-		(at 114.3 167.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ce6bdc3f-ad00-5022-92c3-b7439041f61f")
-	)
-	(wire
-		(pts
-			(xy 114.3 156.21)
-			(xy 114.3 153.67)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "d256776b-870b-566c-9644-d63b10ddd8f1")
-	)
-	(symbol
-		(lib_id "v1_hdmi:+5V_PS2")
-		(at 114.3 153.67 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+	(label "CH559_MS_CLK"
+		(at 118.11 165.1 180)
 		(fields_autoplaced yes)
-		(uuid "46fe7947-40ed-5b00-a22c-39da29386c2d")
-		(property "Reference" "#PWR0226"
-			(at 114.3 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right bottom)
 		)
-		(property "Value" "+5V_PS2"
-			(at 114.3 150.114 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 114.3 153.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 153.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8e9bdfb5-2de4-5476-b7cd-221b0b299f8e")
-		)
-		(instances
-			(project "ESP32-HDMI32"
-				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0226")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:BSS138")
-		(at 160.02 165.1 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5d4979aa-b3fc-575a-8f11-b5ad6027e45f")
-		(property "Reference" "Q5"
-			(at 160.02 173.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BSS138"
-			(at 160.02 176.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 160.02 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
-			(at 160.02 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C78284"
-			(at 160.02 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b663a6b5-dc20-5c12-b024-0f5d2c500143")
-		)
-		(pin "2"
-			(uuid "d9f0c585-fcf7-5c29-91b6-f169a35eae5c")
-		)
-		(pin "3"
-			(uuid "0a3fa042-fd00-5bb9-83d4-bd916272f507")
-		)
-		(instances
-			(project "ESP32-HDMI32"
-				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "Q5")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "c952ecc9-3647-5ef8-997d-a7bd9da5d1d3")
 	)
 	(wire
 		(pts
-			(xy 160.02 160.02)
-			(xy 160.02 156.21)
+			(xy 133.35 165.1)
+			(xy 144.78 165.1)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "4657870b-caae-57e6-b946-1b2c16e0171c")
-	)
-	(symbol
-		(lib_id "v1_hdmi:+3V3_DIG")
-		(at 160.02 156.21 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "81237878-5dcd-50b9-8bcc-ccc11e69826c")
-		(property "Reference" "#PWR0227"
-			(at 160.02 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3_DIG"
-			(at 160.02 152.654 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 160.02 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 160.02 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "40668194-2b14-5a29-9a77-8d574d36d5a0")
-		)
-		(instances
-			(project "ESP32-HDMI32"
-				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0227")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 154.94 167.64)
-			(xy 142.24 167.64)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "98d42021-4de3-548d-89c3-c10dbd13885f")
+		(uuid "298ef5b6-fd61-59cc-a9f4-579862f034ed")
 	)
 	(label "MS_CLK_3V3"
-		(at 142.24 167.64 0)
+		(at 144.78 165.1 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6551,7 +9364,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 147.32 160.02 0)
+		(at 139.7 157.48 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6560,7 +9373,7 @@
 		(fields_autoplaced yes)
 		(uuid "02a2cc17-0836-56f2-8b27-add884c5b521")
 		(property "Reference" "R14"
-			(at 143.51 158.75 0)
+			(at 142.24 156.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6568,7 +9381,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 143.51 161.29 0)
+			(at 142.24 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6576,7 +9389,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 147.32 160.02 0)
+			(at 139.7 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6585,7 +9398,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 147.32 160.02 0)
+			(at 139.7 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6594,7 +9407,7 @@
 			)
 		)
 		(property "LCSC" "C25804"
-			(at 147.32 160.02 0)
+			(at 139.7 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6619,210 +9432,35 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 167.64)
-			(xy 147.32 163.83)
+			(xy 139.7 161.29)
+			(xy 139.7 165.1)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "24de0116-1c78-56b0-b7ff-06ad65e5e414")
+		(uuid "a2d79971-9ecc-50cf-a58b-0c6f6a668c04")
 	)
 	(junction
-		(at 147.32 167.64)
+		(at 139.7 165.1)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1e29cf24-c3e9-539d-9f17-791a0d00d123")
+		(uuid "04f67b84-4c9e-5165-8ccc-bff14c9d7fc1")
 	)
 	(wire
 		(pts
-			(xy 147.32 156.21)
-			(xy 147.32 153.67)
+			(xy 139.7 153.67)
+			(xy 139.7 151.13)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "51960e35-cf03-5d44-9001-5a9b48f1215b")
+		(uuid "d8531875-c91f-53b0-96d7-03c6bfd4da14")
 	)
 	(symbol
 		(lib_id "v1_hdmi:+3V3_DIG")
-		(at 147.32 153.67 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "62b3abdd-e0ba-55f9-8bd3-488e6e5aa8a4")
-		(property "Reference" "#PWR0228"
-			(at 147.32 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3_DIG"
-			(at 147.32 150.114 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 147.32 153.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 147.32 153.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "3388b94c-34a7-5a4e-914d-7ff7246b4768")
-		)
-		(instances
-			(project "ESP32-HDMI32"
-				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0228")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 165.1 167.64)
-			(xy 177.8 167.64)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "dcb01b09-69d5-54b9-b327-db2b651b35c7")
-	)
-	(label "MS_CLK_5V"
-		(at 177.8 167.64 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "89611bcd-8368-54ec-ae64-f6b229556dde")
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 172.72 160.02 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "09dbb4aa-5f80-5936-996b-5559b00b1357")
-		(property "Reference" "R18"
-			(at 175.26 158.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 175.26 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 172.72 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 172.72 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C25804"
-			(at 172.72 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "162b69f2-140d-5da3-8f52-d0f15563da79")
-		)
-		(pin "2"
-			(uuid "036f1d6e-de98-588f-87d9-7a27cfd567c7")
-		)
-		(instances
-			(project "ESP32-HDMI32"
-				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "R18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 172.72 167.64)
-			(xy 172.72 163.83)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "4c324c49-6746-58b4-b442-a40c81043c0f")
-	)
-	(junction
-		(at 172.72 167.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fd1bd52a-f91a-57f0-aa18-e74ac00c08f2")
-	)
-	(wire
-		(pts
-			(xy 172.72 156.21)
-			(xy 172.72 153.67)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "e2192491-c90b-5c46-b562-cb557932c633")
-	)
-	(symbol
-		(lib_id "v1_hdmi:+5V_PS2")
-		(at 172.72 153.67 0)
+		(at 139.7 151.13 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6831,7 +9469,7 @@
 		(fields_autoplaced yes)
 		(uuid "332804fb-f127-54a7-8d74-48a15603c547")
 		(property "Reference" "#PWR0229"
-			(at 172.72 157.48 0)
+			(at 139.7 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6839,8 +9477,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+5V_PS2"
-			(at 172.72 150.114 0)
+		(property "Value" "+3V3_DIG"
+			(at 139.7 147.574 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6848,7 +9486,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 172.72 153.67 0)
+			(at 139.7 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6857,7 +9495,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.72 153.67 0)
+			(at 139.7 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6878,42 +9516,33 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:BSS138")
-		(at 218.44 165.1 270)
+		(lib_id "Device:R")
+		(at 172.72 165.1 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "de3ec519-1f8f-5e25-be5c-40c840aa18c2")
-		(property "Reference" "Q6"
-			(at 218.44 173.99 0)
+		(uuid "2e7f4692-5b5e-5c2c-94e1-38fde372e214")
+		(property "Reference" "R45"
+			(at 172.72 161.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "BSS138"
-			(at 218.44 176.53 0)
+		(property "Value" "1k"
+			(at 172.72 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 218.44 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
-			(at 218.44 165.1 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 172.72 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6921,8 +9550,17 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C78284"
-			(at 218.44 165.1 0)
+		(property "Datasheet" "~"
+			(at 172.72 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 172.72 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6931,18 +9569,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "6a7de046-c95a-527e-85df-9679dcf5bf53")
+			(uuid "835f5693-3f8f-510a-9d66-973038597a44")
 		)
 		(pin "2"
-			(uuid "3d08426a-d645-5a09-8fa0-e1a7cdcac8dd")
-		)
-		(pin "3"
-			(uuid "48af2eba-5a27-5131-969d-5d9db016694d")
+			(uuid "7e653026-ece8-5676-8acb-484e2400fa4c")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "Q6")
+					(reference "R45")
 					(unit 1)
 				)
 			)
@@ -6950,85 +9585,39 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 160.02)
-			(xy 218.44 156.21)
+			(xy 168.91 165.1)
+			(xy 161.29 165.1)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "f1926483-728c-51ff-945a-e58233f9ec62")
+		(uuid "eb8e5f70-0208-5d57-a702-118ffca331eb")
 	)
-	(symbol
-		(lib_id "v1_hdmi:+3V3_DIG")
-		(at 218.44 156.21 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+	(label "CH559_MS_DATA"
+		(at 161.29 165.1 180)
 		(fields_autoplaced yes)
-		(uuid "0cec5a7f-d603-5dca-9a1b-1c6c316836a0")
-		(property "Reference" "#PWR0230"
-			(at 218.44 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right bottom)
 		)
-		(property "Value" "+3V3_DIG"
-			(at 218.44 152.654 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 218.44 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.44 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "9f75dde4-c232-52ab-b5db-09bb5431cd3d")
-		)
-		(instances
-			(project "ESP32-HDMI32"
-				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0230")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "ca1a71ca-0df1-502a-b334-bb98bc06d247")
 	)
 	(wire
 		(pts
-			(xy 213.36 167.64)
-			(xy 200.66 167.64)
+			(xy 176.53 165.1)
+			(xy 187.96 165.1)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "0615d760-75b6-5be8-9d31-21f47df63dc3")
+		(uuid "7277613e-18b8-5946-a249-4c10fedc9318")
 	)
 	(label "MS_DATA_3V3"
-		(at 200.66 167.64 0)
+		(at 187.96 165.1 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7040,7 +9629,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 205.74 160.02 0)
+		(at 182.88 157.48 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7049,7 +9638,7 @@
 		(fields_autoplaced yes)
 		(uuid "2cf19017-a8f7-53ca-9a10-20cc79522d76")
 		(property "Reference" "R15"
-			(at 201.93 158.75 0)
+			(at 185.42 156.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7057,7 +9646,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 201.93 161.29 0)
+			(at 185.42 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7065,7 +9654,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 205.74 160.02 0)
+			(at 182.88 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7074,7 +9663,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 205.74 160.02 0)
+			(at 182.88 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7083,7 +9672,7 @@
 			)
 		)
 		(property "LCSC" "C25804"
-			(at 205.74 160.02 0)
+			(at 182.88 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7108,44 +9697,44 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 167.64)
-			(xy 205.74 163.83)
+			(xy 182.88 161.29)
+			(xy 182.88 165.1)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "8d15b2dc-e31d-5d30-9562-f7cf01744082")
+		(uuid "8f5c6a95-95f1-5c2d-a5f6-72505a29bc90")
 	)
 	(junction
-		(at 205.74 167.64)
+		(at 182.88 165.1)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "341ed22d-0fe1-5c7c-89c9-d212a0f4e63a")
+		(uuid "8280f1f4-2257-5131-a2e5-58ecb246d7aa")
 	)
 	(wire
 		(pts
-			(xy 205.74 156.21)
-			(xy 205.74 153.67)
+			(xy 182.88 153.67)
+			(xy 182.88 151.13)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "9b19e9d5-612f-59b6-abe1-138f221edef8")
+		(uuid "cd3fc661-a810-54a9-8775-898022bdd9f3")
 	)
 	(symbol
 		(lib_id "v1_hdmi:+3V3_DIG")
-		(at 205.74 153.67 0)
+		(at 182.88 151.13 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ac0a21e1-37b6-5027-a0e0-c7604d7c8e48")
-		(property "Reference" "#PWR0231"
-			(at 205.74 157.48 0)
+		(uuid "0cec5a7f-d603-5dca-9a1b-1c6c316836a0")
+		(property "Reference" "#PWR0230"
+			(at 182.88 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7154,7 +9743,7 @@
 			)
 		)
 		(property "Value" "+3V3_DIG"
-			(at 205.74 150.114 0)
+			(at 182.88 147.574 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7162,7 +9751,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.74 153.67 0)
+			(at 182.88 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7171,7 +9760,190 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 153.67 0)
+			(at 182.88 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9f75dde4-c232-52ab-b5db-09bb5431cd3d")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0230")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 215.9 165.1 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "30be6f12-7bb8-5081-a5f5-6d9f652003b7")
+		(property "Reference" "J6"
+			(at 215.9 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "J_CH559_PROG"
+			(at 215.9 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 215.9 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 215.9 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" ""
+			(at 215.9 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e0956f67-f615-54a4-9031-0942668d9e8a")
+		)
+		(pin "2"
+			(uuid "95aeeba3-1da1-527f-9f2d-00d41df4f976")
+		)
+		(pin "3"
+			(uuid "88b9cf89-8644-5a6e-b7f3-45322eb03a19")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 210.82 162.56)
+			(xy 203.2 162.56)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "d60e9eb2-b2a8-58fc-854e-bfd5fafe302e")
+	)
+	(label "USB0_DP"
+		(at 203.2 162.56 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "30e6d1e2-05e8-5e98-9c91-a3677ced408c")
+	)
+	(wire
+		(pts
+			(xy 210.82 165.1)
+			(xy 203.2 165.1)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "c0634ec8-7b1f-52c6-af4e-d21dca93a41f")
+	)
+	(label "USB0_DM"
+		(at 203.2 165.1 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "66be1ff2-83a3-58ac-afc2-9034a79ceccb")
+	)
+	(wire
+		(pts
+			(xy 210.82 167.64)
+			(xy 203.2 167.64)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "f744d034-a0d1-57a4-9938-1672947bd6e6")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 203.2 167.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ac0a21e1-37b6-5027-a0e0-c7604d7c8e48")
+		(property "Reference" "#PWR0231"
+			(at 203.2 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 203.2 164.084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 167.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7191,65 +9963,46 @@
 			)
 		)
 	)
-	(wire
-		(pts
-			(xy 223.52 167.64)
-			(xy 236.22 167.64)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "a5d56be3-126b-538f-9fa7-723cd445cfed")
-	)
-	(label "MS_DATA_5V"
-		(at 236.22 167.64 180)
-		(fields_autoplaced yes)
+	(text "4. Dual USB-A Host Ports (2x SY6280AAC 567mA + 2x USBLC6-2SC6 ESD + 2x AF180QT1.0 SMD)"
+		(exclude_from_sim no)
+		(at 25.4 185.42 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 2.54 2.54)
+				(bold yes)
 			)
-			(justify right bottom)
+			(justify left)
 		)
-		(uuid "fb386244-fea5-502b-8160-0918a9bbd66d")
+		(uuid "d3e8fed6-1815-5263-9d65-15a49442ddf0")
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 231.14 160.02 0)
+		(lib_id "v1_hdmi:SY6280AAC")
+		(at 68.58 226.06 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c4283052-0ab7-5d47-bd6b-977d87ecbc9e")
-		(property "Reference" "R19"
-			(at 233.68 158.75 0)
+		(uuid "3b6f671d-d136-5b29-a31a-df88f5698684")
+		(property "Reference" "U7"
+			(at 60.96 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "10k"
-			(at 233.68 161.29 0)
+		(property "Value" "SY6280AAC"
+			(at 68.58 241.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 231.14 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 231.14 160.02 0)
+		(property "Footprint" "v1_hdmi:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL"
+			(at 68.58 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7257,8 +10010,17 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C25804"
-			(at 231.14 160.02 0)
+		(property "Datasheet" "https://lcsc.com/product-detail/PMIC-Power-Distribution-Switches_Silergy_SY6280AAC_SY6280AAC_C55136.html"
+			(at 68.58 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C55136"
+			(at 68.58 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7267,15 +10029,24 @@
 			)
 		)
 		(pin "1"
-			(uuid "5dbd5554-e40c-5bc2-ab55-60ab34ef7ca3")
+			(uuid "dab64048-4188-5584-8a30-c25e9811b10a")
 		)
 		(pin "2"
-			(uuid "3e51027b-0405-5875-8289-464093eb5cfe")
+			(uuid "afa249b5-895b-5896-83f3-93faa4b6fc63")
+		)
+		(pin "3"
+			(uuid "d67cd09a-52ea-5def-9b0b-3f3990b3bd37")
+		)
+		(pin "4"
+			(uuid "4112c1ff-17b6-584b-a763-04c0ebd9c955")
+		)
+		(pin "5"
+			(uuid "2019551e-635c-5be7-8b00-4427bc1fab17")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "R19")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -7283,35 +10054,29 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 167.64)
-			(xy 231.14 163.83)
+			(xy 66.04 217.17)
+			(xy 66.04 212.09)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "2eedf504-a081-573a-a259-ae21d331296f")
-	)
-	(junction
-		(at 231.14 167.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "04f67b84-4c9e-5165-8ccc-bff14c9d7fc1")
+		(uuid "8c577f32-1930-5987-b760-1e4ec83ec1d9")
 	)
 	(wire
 		(pts
-			(xy 231.14 156.21)
-			(xy 231.14 153.67)
+			(xy 55.88 212.09)
+			(xy 66.04 212.09)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "61a9edc7-6533-5634-b2a6-6162651568bb")
+		(uuid "8852aa1e-5edf-52f3-ad51-9f31003e4df0")
 	)
 	(symbol
-		(lib_id "v1_hdmi:+5V_PS2")
-		(at 231.14 153.67 0)
+		(lib_id "v1_hdmi:+5V_SYS")
+		(at 55.88 212.09 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7320,7 +10085,7 @@
 		(fields_autoplaced yes)
 		(uuid "8c36defa-6f4a-594d-9773-15c1e9b0cb52")
 		(property "Reference" "#PWR0232"
-			(at 231.14 157.48 0)
+			(at 55.88 215.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7328,8 +10093,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+5V_PS2"
-			(at 231.14 150.114 0)
+		(property "Value" "+5V_SYS"
+			(at 55.88 208.534 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7337,7 +10102,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 231.14 153.67 0)
+			(at 55.88 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7346,7 +10111,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 231.14 153.67 0)
+			(at 55.88 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7367,42 +10132,1178 @@
 		)
 	)
 	(symbol
-		(lib_id "v1_hdmi:DIN-603")
-		(at 292.1 63.5 0)
+		(lib_id "Device:C")
+		(at 60.96 222.25 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0275398e-49b4-51d4-98cb-143226e6e716")
+		(property "Reference" "C50"
+			(at 63.5 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 63.5 223.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 60.96 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 60.96 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C15850"
+			(at 60.96 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a39c60c0-a1d1-51fa-9d7b-4fb300734f40")
+		)
+		(pin "2"
+			(uuid "3e17628f-a268-591c-a36e-340460324f81")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "C50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 60.96 212.09)
+			(xy 60.96 218.44)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "91b3fc96-7b57-5415-ae41-fd9e5a36cfcd")
+	)
+	(wire
+		(pts
+			(xy 60.96 226.06)
+			(xy 60.96 228.6)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "08a3607e-a98c-51ec-9f29-5b616b8232b9")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 60.96 228.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8d02f9ae-da23-5571-ab0b-51a881862e47")
+		(property "Reference" "#PWR0233"
+			(at 60.96 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 60.96 225.044 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0065437f-0112-557a-a233-89550b47ea64")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0233")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 60.96 212.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a258aab1-0e0e-5a9e-a82f-13e26e8ca22b")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 78.74 209.55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3b3b1815-c3ba-5259-ad50-ad6087a0c009")
+		(property "Reference" "R46"
+			(at 81.28 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 81.28 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 78.74 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 78.74 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 78.74 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6eeb8710-8a7f-5da8-997c-5712f94545bf")
+		)
+		(pin "2"
+			(uuid "dc22b879-f9bc-5d92-a312-8f149ab21b0e")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "R46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 71.12 217.17)
+			(xy 71.12 213.36)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "1e284eb8-b050-530a-8bf6-971dacd1281a")
+	)
+	(wire
+		(pts
+			(xy 71.12 213.36)
+			(xy 78.74 213.36)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "4d198856-1d85-57b1-9e83-4d4a72bd93dc")
+	)
+	(wire
+		(pts
+			(xy 78.74 205.74)
+			(xy 78.74 203.2)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "29abfed0-1abf-5b96-8ecb-aab601c5bf10")
+	)
+	(symbol
+		(lib_id "v1_hdmi:+5V_SYS")
+		(at 78.74 203.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "33282c04-f263-5921-a646-6eed1202acc0")
+		(property "Reference" "#PWR0234"
+			(at 78.74 207.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V_SYS"
+			(at 78.74 199.644 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "160cccf1-03ff-5044-ba31-6da47e0ae354")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0234")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 68.58 234.95)
+			(xy 68.58 240.03)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "5e70e337-07eb-560a-ab1b-3984d02be202")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 68.58 240.03 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3c080aa9-dd1e-5bcc-8877-b553b7e14a28")
+		(property "Reference" "#PWR0235"
+			(at 68.58 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 68.58 236.474 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 68.58 240.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 240.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5792de96-bc33-578d-9af3-2c95e34c3960")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0235")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 83.82 245.11 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "602bf9f0-9e29-5684-85b8-9e086afadd1b")
+		(property "Reference" "R39"
+			(at 86.36 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "12k"
+			(at 86.36 246.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 83.82 245.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 83.82 245.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22790"
+			(at 83.82 245.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "30c7cf64-651c-58af-8d25-b1413206333b")
+		)
+		(pin "2"
+			(uuid "f9dc9ccc-2d1f-5b19-abe5-2da94a37cc7f")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "R39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 71.12 234.95)
+			(xy 71.12 237.49)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "1fa32795-9db7-58f3-aa3b-bf90ddc89401")
+	)
+	(wire
+		(pts
+			(xy 71.12 237.49)
+			(xy 83.82 237.49)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "ab550448-d01d-511c-a25b-fcdfb95a6192")
+	)
+	(wire
+		(pts
+			(xy 83.82 237.49)
+			(xy 83.82 241.3)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "8f2bc103-4141-553b-b556-fc8ddd3702aa")
+	)
+	(wire
+		(pts
+			(xy 83.82 248.92)
+			(xy 83.82 251.46)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "6b3285ef-54a4-56bd-a6dd-0862ed9b6680")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 83.82 251.46 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f07c8634-9224-592f-a58b-94b82c4ba269")
+		(property "Reference" "#PWR0236"
+			(at 83.82 255.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 83.82 247.904 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2a16e11d-b632-59d4-a079-2e61b2443ccb")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0236")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 66.04 234.95)
+			(xy 66.04 240.03)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "29fec2e5-1eab-5c34-80f9-b9d88f16c3a9")
+	)
+	(wire
+		(pts
+			(xy 66.04 240.03)
+			(xy 45.72 240.03)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "3ae0bb33-cab0-5cd4-a2fb-09122af2fcdc")
+	)
+	(label "VBUS_USB0"
+		(at 45.72 240.03 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0c45fd28-27d8-5010-9f05-d47ab87a41a9")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 55.88 250.19 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d24e5062-ceda-5fad-abfe-2622b773f40d")
+		(property "Reference" "C52"
+			(at 58.42 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100uF"
+			(at 58.42 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 55.88 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 55.88 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C312983"
+			(at 55.88 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6b7def6f-9775-574f-9bf8-5ecda5d4347f")
+		)
+		(pin "2"
+			(uuid "aa48775c-f6ff-5998-80a1-8bfa2fe92ed7")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "C52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 55.88 240.03)
+			(xy 55.88 246.38)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "2ceed596-19b8-5690-999b-212de4470e31")
+	)
+	(wire
+		(pts
+			(xy 55.88 254)
+			(xy 55.88 256.54)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "f35849f5-2efd-5a55-87dd-91c1b0970a62")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 55.88 256.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fb2cb000-846b-5a39-827e-c91225c61e31")
+		(property "Reference" "#PWR0237"
+			(at 55.88 260.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 55.88 252.984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.88 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8468dcc8-0313-5a4e-8877-c3e9786f2898")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0237")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 55.88 240.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f2d202a2-5581-5857-a845-4e24c691deb0")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 50.8 250.19 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "794c9e55-d86c-56f4-ab5b-5a206dc2db57")
+		(property "Reference" "C54"
+			(at 53.34 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 53.34 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 50.8 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 50.8 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 50.8 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "75fa8585-c048-5978-b12a-b17758ebd9f7")
+		)
+		(pin "2"
+			(uuid "aa54d518-f802-54ef-bf9f-187a1f6136ad")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "C54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 50.8 240.03)
+			(xy 50.8 246.38)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "77f36d47-bb67-5ec8-baa1-8446c267dc2d")
+	)
+	(wire
+		(pts
+			(xy 50.8 254)
+			(xy 50.8 256.54)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "6e6e4b0b-ead0-566a-b765-fcae37566aa3")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 50.8 256.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "10552bbf-06e7-589c-be11-9d2aa508c5d3")
+		(property "Reference" "#PWR0238"
+			(at 50.8 260.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 50.8 252.984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d38f474d-2c36-5c6c-b08e-a7a6e12251aa")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0238")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 50.8 240.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "97d397ea-3ec0-509b-b60a-fc0a7d60379f")
+	)
+	(symbol
+		(lib_id "v1_hdmi:USBLC6-2SC6")
+		(at 129.54 226.06 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e42dd312-29ec-5cb6-bfe8-600a90c7b78c")
+		(property "Reference" "D5"
+			(at 129.54 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USBLC6-2SC6"
+			(at 129.54 241.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "v1_hdmi:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
+			(at 129.54 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Diodes-ESD_STMicroelectronics_USBLC6-2SC6_USBLC6-2SC6_C7519.html"
+			(at 129.54 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C7519"
+			(at 129.54 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3865674c-4eb8-5e08-ab1f-9938f3f928d5")
+		)
+		(pin "2"
+			(uuid "a6d147b0-7f09-512a-b866-99cf57f614dd")
+		)
+		(pin "3"
+			(uuid "366de924-a5ce-5c61-968a-3b9a3433c311")
+		)
+		(pin "4"
+			(uuid "6a8c1bd3-e915-5d07-94f8-0dcfee91c356")
+		)
+		(pin "5"
+			(uuid "40fb6aa7-03fb-5237-90d4-fcd3b6c7ec8f")
+		)
+		(pin "6"
+			(uuid "665c59a1-50db-5c3d-88e2-f608e6809c51")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 146.05 218.44)
+			(xy 153.67 218.44)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "ea3ac5e1-396f-53f9-bc94-c811b40207d3")
+	)
+	(label "USB0_DP"
+		(at 153.67 218.44 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0d9420cb-106f-5cd2-9c20-43bfc71d5210")
+	)
+	(wire
+		(pts
+			(xy 113.03 218.44)
+			(xy 105.41 218.44)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "388f6986-13e0-5356-a653-1c4958ff502a")
+	)
+	(label "USB0_DP"
+		(at 105.41 218.44 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a6a54b94-889f-5db3-a86c-47fdaa68eeef")
+	)
+	(wire
+		(pts
+			(xy 146.05 233.68)
+			(xy 153.67 233.68)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "37bbc6e8-a39e-545a-aba6-e6680bc37726")
+	)
+	(label "USB0_DM"
+		(at 153.67 233.68 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d34f6f7a-d9c4-5a3f-bc57-5f9ad4213333")
+	)
+	(wire
+		(pts
+			(xy 113.03 233.68)
+			(xy 105.41 233.68)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "44ddd38f-4243-5d38-8bb0-0c6db44a6988")
+	)
+	(label "USB0_DM"
+		(at 105.41 233.68 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d7d70e7e-e358-53e1-a8f5-288f801c3ee1")
+	)
+	(wire
+		(pts
+			(xy 146.05 226.06)
+			(xy 153.67 226.06)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "545599fe-ec1f-51b2-b423-133abef3ae53")
+	)
+	(label "VBUS_USB0"
+		(at 153.67 226.06 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ec3b6dac-aafa-5d55-818d-29d1b6bd716a")
+	)
+	(wire
+		(pts
+			(xy 113.03 226.06)
+			(xy 105.41 226.06)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "1b0c34f5-d7b7-5a11-8d2f-6d841ef93305")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 105.41 226.06 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "32aa947c-602c-5d9a-90cb-23c823621b15")
+		(property "Reference" "#PWR0239"
+			(at 105.41 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 105.41 222.504 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 105.41 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bd921916-ea3b-5140-91f6-8fc91c4232ae")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0239")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "v1_hdmi:AF180QT1.0")
+		(at 182.88 226.06 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "17b1c071-3d33-5bfb-8cf6-b9c89fbc0384")
 		(property "Reference" "J3"
-			(at 292.1 48.26 0)
+			(at 182.88 208.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "PS2_KB"
-			(at 292.1 78.74 0)
+		(property "Value" "USB-A_HOST0"
+			(at 182.88 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "v1_hdmi:CONN-TH_DIN-603"
-			(at 292.1 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C7428703.pdf"
-			(at 292.1 63.5 0)
+		(property "Footprint" "v1_hdmi:USB-A-SMD_AF180QT1.0"
+			(at 182.88 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7410,8 +11311,17 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C7428703"
-			(at 292.1 63.5 0)
+		(property "Datasheet" "https://lcsc.com/product-detail/USB-Connectors_SHOU-HAN-AF180QT1-0_C404963.html"
+			(at 182.88 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C404963"
+			(at 182.88 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7437,15 +11347,6 @@
 		(pin "6"
 			(uuid "ab0f872c-0ed6-5112-851a-4886849e4a33")
 		)
-		(pin "7"
-			(uuid "bee5f181-d721-5f98-a0c8-fa119dc3a1a0")
-		)
-		(pin "8"
-			(uuid "394783b7-2e91-50a6-8fd3-30069c757dc8")
-		)
-		(pin "9"
-			(uuid "44ce1aad-d13c-5a2b-ab2d-968940740319")
-		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
@@ -7457,17 +11358,1410 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 57.15)
-			(xy 276.86 57.15)
+			(xy 189.23 222.25)
+			(xy 181.61 222.25)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "babd55ce-a081-5ba4-aca2-c4861cb68302")
+		(uuid "1964f142-965b-5e71-88c7-4f6be9347445")
 	)
-	(label "KB_DATA_5V"
-		(at 276.86 57.15 0)
+	(label "VBUS_USB0"
+		(at 181.61 222.25 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "838d0d79-4652-56ec-853f-f11c6ef03c25")
+	)
+	(wire
+		(pts
+			(xy 189.23 224.79)
+			(xy 181.61 224.79)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "a2476ed9-b8c7-5e39-9ac6-fe7c33c3aba2")
+	)
+	(label "USB0_DM"
+		(at 181.61 224.79 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c78bb50d-9e9f-55e9-8c7f-fbaea1c1bf71")
+	)
+	(wire
+		(pts
+			(xy 189.23 227.33)
+			(xy 181.61 227.33)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "f10d08b9-037b-53a4-84c7-82226e8704cd")
+	)
+	(label "USB0_DP"
+		(at 181.61 227.33 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7ae54202-8bd4-5a3f-811e-135f8ef4128c")
+	)
+	(wire
+		(pts
+			(xy 189.23 229.87)
+			(xy 181.61 229.87)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "b3ab1190-8253-59ec-b596-f6353e0bd14e")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 181.61 229.87 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "adc4d2f6-8ad0-52ad-942e-45f067d8d9b4")
+		(property "Reference" "#PWR0240"
+			(at 181.61 233.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 181.61 226.314 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 181.61 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b43ae3fe-9951-5ce4-96a6-308ecd33e426")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0240")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 179.07 214.63)
+			(xy 179.07 212.09)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "3568a501-c34e-558e-8625-08e5bd6da005")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 179.07 212.09 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e9f0f9ef-aac0-54ff-9bb6-37c69d1f3f52")
+		(property "Reference" "#PWR0241"
+			(at 179.07 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 179.07 215.646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 179.07 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7ba85c17-ca5c-5c51-a3c5-d8ce7e999b5b")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0241")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 179.07 237.49)
+			(xy 179.07 240.03)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "9f0c385c-e437-5863-96f1-4ca098ce4dc2")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 179.07 240.03 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7cccba46-0781-5c5b-b39a-d24b51cb26c7")
+		(property "Reference" "#PWR0242"
+			(at 179.07 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 179.07 236.474 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 179.07 240.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 240.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3f8c38af-2863-5130-9b25-e1fb547c25f3")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0242")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "v1_hdmi:SY6280AAC")
+		(at 259.08 226.06 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e2753b59-acdf-5756-8703-9cce56982286")
+		(property "Reference" "U8"
+			(at 251.46 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SY6280AAC"
+			(at 259.08 241.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "v1_hdmi:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL"
+			(at 259.08 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/PMIC-Power-Distribution-Switches_Silergy_SY6280AAC_SY6280AAC_C55136.html"
+			(at 259.08 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C55136"
+			(at 259.08 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "735bc281-e6f4-5feb-839c-92a6c18cc59f")
+		)
+		(pin "2"
+			(uuid "e1f75546-e024-58d9-92a4-69112bf45317")
+		)
+		(pin "3"
+			(uuid "7eb9c2bd-7d08-559e-92f1-b90898109417")
+		)
+		(pin "4"
+			(uuid "75f72907-b3dc-5e11-baf8-3a9b9fd34d6e")
+		)
+		(pin "5"
+			(uuid "b01a892b-ffe5-5665-a211-f1100b3f4051")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "U8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 256.54 217.17)
+			(xy 256.54 212.09)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "c9a78033-7a77-5ad4-8846-7e83207917d5")
+	)
+	(wire
+		(pts
+			(xy 246.38 212.09)
+			(xy 256.54 212.09)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "cde44c63-deba-5ee1-b9da-7aed3490bafd")
+	)
+	(symbol
+		(lib_id "v1_hdmi:+5V_SYS")
+		(at 246.38 212.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e009ce25-fc33-515e-a5f5-6c36ecae14c4")
+		(property "Reference" "#PWR0243"
+			(at 246.38 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V_SYS"
+			(at 246.38 208.534 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 246.38 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0f191d23-9119-5362-a830-0d59c03480a6")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0243")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 251.46 222.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "72b3500b-eb58-5000-8baf-0859624779be")
+		(property "Reference" "C51"
+			(at 254 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 254 223.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 251.46 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 251.46 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C15850"
+			(at 251.46 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "27ecf73f-2c0b-5e13-aada-7246e17cdac3")
+		)
+		(pin "2"
+			(uuid "3528d39f-8823-580f-ab42-3aaaefda53d2")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "C51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 251.46 212.09)
+			(xy 251.46 218.44)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "2a6352f2-6e9b-5c82-89c9-ac4cd179e971")
+	)
+	(wire
+		(pts
+			(xy 251.46 226.06)
+			(xy 251.46 228.6)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "2629db49-8ea1-57ac-baf5-67660eb8a036")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 251.46 228.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1b518289-d615-55ad-8fba-100615a068b1")
+		(property "Reference" "#PWR0244"
+			(at 251.46 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 251.46 225.044 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 251.46 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5a6ebae9-29c5-5faf-a669-edc8444dec26")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0244")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 251.46 212.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "62ecf690-14d8-5578-9a33-64c7a79961d2")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 269.24 209.55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c9df78f1-d54a-54ab-8b35-f37649887b57")
+		(property "Reference" "R47"
+			(at 271.78 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 271.78 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 269.24 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 269.24 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 269.24 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7e492224-a8b0-5bec-a1f3-b7d1bf78cbd5")
+		)
+		(pin "2"
+			(uuid "9effb838-71e7-54f6-a6fb-ffa3b2a02192")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "R47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 261.62 217.17)
+			(xy 261.62 213.36)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "8dd86eb4-2aec-5db3-aa59-fae531b028f4")
+	)
+	(wire
+		(pts
+			(xy 261.62 213.36)
+			(xy 269.24 213.36)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "65e06b4c-861f-5be0-8b9d-f666fa627285")
+	)
+	(wire
+		(pts
+			(xy 269.24 205.74)
+			(xy 269.24 203.2)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "70c1a669-c0a1-5779-98e5-cad1d9aa5bed")
+	)
+	(symbol
+		(lib_id "v1_hdmi:+5V_SYS")
+		(at 269.24 203.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "99afc294-a910-56a5-9d5f-2d4c82f988db")
+		(property "Reference" "#PWR0245"
+			(at 269.24 207.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V_SYS"
+			(at 269.24 199.644 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 269.24 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 269.24 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1b3e0405-f994-5a08-a9cf-5f78af1702cb")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0245")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 259.08 234.95)
+			(xy 259.08 240.03)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "4416a2df-06b3-515f-afa3-1c2281478006")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 259.08 240.03 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "872c284b-bb3a-53b6-ac46-266ecd0037cb")
+		(property "Reference" "#PWR0246"
+			(at 259.08 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 259.08 236.474 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 259.08 240.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 240.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9d961c13-ac27-541c-b3de-773c72891d83")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0246")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 274.32 245.11 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c40161f6-74eb-5180-b3a5-9c113b986c9a")
+		(property "Reference" "R40"
+			(at 276.86 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "12k"
+			(at 276.86 246.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 274.32 245.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 274.32 245.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22790"
+			(at 274.32 245.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "577aa529-7ec7-5663-9032-9149472c5b24")
+		)
+		(pin "2"
+			(uuid "7e8baa27-6530-5295-abe5-3d9c1689a432")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "R40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 261.62 234.95)
+			(xy 261.62 237.49)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "9bc71a32-3a58-5af7-a17f-eb425d2ff5c9")
+	)
+	(wire
+		(pts
+			(xy 261.62 237.49)
+			(xy 274.32 237.49)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "77935e50-7030-5b58-9202-1e5c7c8b48db")
+	)
+	(wire
+		(pts
+			(xy 274.32 237.49)
+			(xy 274.32 241.3)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "addc71d8-d797-5941-b2cf-aa0266c3bc31")
+	)
+	(wire
+		(pts
+			(xy 274.32 248.92)
+			(xy 274.32 251.46)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "1ec948b6-c2eb-5b5c-8e2c-df098dc2b69f")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 274.32 251.46 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0b2c7c59-956f-5bbf-a8a7-c023293075ab")
+		(property "Reference" "#PWR0247"
+			(at 274.32 255.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 274.32 247.904 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 274.32 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 274.32 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a775cb55-3d77-593e-bc39-32163409f6ae")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0247")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 256.54 234.95)
+			(xy 256.54 240.03)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "4819dfa5-876c-597e-8a8d-a90a922dab76")
+	)
+	(wire
+		(pts
+			(xy 256.54 240.03)
+			(xy 236.22 240.03)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "0584896a-782a-5025-b654-28bef8e83a96")
+	)
+	(label "VBUS_USB1"
+		(at 236.22 240.03 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fe84c481-9abb-544c-99d8-4bbbf89e1949")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 246.38 250.19 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "25b2e30d-560a-51fc-9a32-9784a69441ea")
+		(property "Reference" "C53"
+			(at 248.92 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100uF"
+			(at 248.92 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 246.38 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 246.38 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C312983"
+			(at 246.38 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "dcb3a37c-9e36-521e-9130-b461355c347e")
+		)
+		(pin "2"
+			(uuid "edf785f4-e33d-515f-af97-0408f03e50d1")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "C53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 246.38 240.03)
+			(xy 246.38 246.38)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "70012121-856a-5755-b681-672e0bb0f2a5")
+	)
+	(wire
+		(pts
+			(xy 246.38 254)
+			(xy 246.38 256.54)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "59335948-2e88-570a-84f6-e990109372b4")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 246.38 256.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "114abd6b-1019-5de7-b884-09be98f3a172")
+		(property "Reference" "#PWR0248"
+			(at 246.38 260.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 246.38 252.984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 246.38 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "92a12cd2-21a0-53b7-84c0-3f49bc83d6aa")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0248")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 246.38 240.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7983c1ae-d3c5-563b-a6ae-ddf85fc32a27")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 241.3 250.19 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2ab950e2-333b-559b-baaa-4ef5d362a914")
+		(property "Reference" "C55"
+			(at 243.84 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 243.84 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 241.3 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 241.3 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 241.3 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1622e48f-3d90-5ab2-bc19-c0a53fd82903")
+		)
+		(pin "2"
+			(uuid "8cb61981-3ee2-526b-8024-0b42d0f441bb")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "C55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 241.3 240.03)
+			(xy 241.3 246.38)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "cae04c90-4899-53e7-9209-c628582634b7")
+	)
+	(wire
+		(pts
+			(xy 241.3 254)
+			(xy 241.3 256.54)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "74967877-04a3-5a15-a115-ee0b9f6bc5ca")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 241.3 256.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a6c4cf3e-e591-54f7-be32-27259127c677")
+		(property "Reference" "#PWR0249"
+			(at 241.3 260.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 241.3 252.984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 241.3 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0cf786c4-1072-51d9-882a-e0f936b07a8b")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0249")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 241.3 240.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "344bb404-231a-5881-a432-e06e1f1c2c7f")
+	)
+	(symbol
+		(lib_id "v1_hdmi:USBLC6-2SC6")
+		(at 320.04 226.06 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1435b847-9f03-5a1b-9e16-6f236da57b01")
+		(property "Reference" "D6"
+			(at 320.04 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USBLC6-2SC6"
+			(at 320.04 241.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "v1_hdmi:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
+			(at 320.04 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Diodes-ESD_STMicroelectronics_USBLC6-2SC6_USBLC6-2SC6_C7519.html"
+			(at 320.04 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C7519"
+			(at 320.04 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fc317dde-9cb3-5b22-a9c4-7f1b3136c14d")
+		)
+		(pin "2"
+			(uuid "81ee9dd5-cfb8-5a66-998c-06eb83ab951e")
+		)
+		(pin "3"
+			(uuid "e2eedd95-7e61-592c-a8a6-4daf72f3c1e1")
+		)
+		(pin "4"
+			(uuid "5ea89c75-a1ee-546d-8df6-73a3ec0194c4")
+		)
+		(pin "5"
+			(uuid "783f2cf9-2e43-5695-af0b-d2270132e9f3")
+		)
+		(pin "6"
+			(uuid "5314dc9d-f25f-560c-b703-cdb556cdd061")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 336.55 218.44)
+			(xy 344.17 218.44)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "65b990f1-342d-5a4b-a2cc-26425dab5236")
+	)
+	(label "USB1_DP"
+		(at 344.17 218.44 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7475,183 +12769,43 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "65700d58-2946-59dc-8dde-38550438d6db")
-	)
-	(no_connect
-		(at 284.48 59.69)
-		(uuid "ca0f36d4-93fc-5d27-a5de-7fc109dab3ab")
+		(uuid "8bb75070-2999-5eb9-8e67-c50a0a04702b")
 	)
 	(wire
 		(pts
-			(xy 284.48 62.23)
-			(xy 276.86 62.23)
+			(xy 303.53 218.44)
+			(xy 295.91 218.44)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "c38db62d-6ec2-5529-b5f6-da6dc2cf47ce")
+		(uuid "779d278b-2a0a-56e3-8b24-3490deaa0107")
 	)
-	(wire
-		(pts
-			(xy 276.86 62.23)
-			(xy 276.86 64.77)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "0c0fdeb7-bed9-5b45-aace-d2a67aa5080f")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 276.86 64.77 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+	(label "USB1_DP"
+		(at 295.91 218.44 180)
 		(fields_autoplaced yes)
-		(uuid "8d02f9ae-da23-5571-ab0b-51a881862e47")
-		(property "Reference" "#PWR0233"
-			(at 276.86 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right bottom)
 		)
-		(property "Value" "GND"
-			(at 276.86 61.214 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 276.86 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 276.86 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "0065437f-0112-557a-a233-89550b47ea64")
-		)
-		(instances
-			(project "ESP32-HDMI32"
-				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0233")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "d75c942b-2153-5264-8865-f0b723ce7965")
 	)
 	(wire
 		(pts
-			(xy 284.48 64.77)
-			(xy 271.78 64.77)
+			(xy 336.55 233.68)
+			(xy 344.17 233.68)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "2dea35b3-5d34-5d04-afe1-a2ff3ff329b0")
+		(uuid "cd99da94-6103-5b36-9b00-07bdb47a4fed")
 	)
-	(wire
-		(pts
-			(xy 271.78 64.77)
-			(xy 271.78 62.23)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "0b350f10-5df7-5fd5-99bb-0641dd6e11f5")
-	)
-	(symbol
-		(lib_id "v1_hdmi:+5V_PS2")
-		(at 271.78 62.23 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "33282c04-f263-5921-a646-6eed1202acc0")
-		(property "Reference" "#PWR0234"
-			(at 271.78 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V_PS2"
-			(at 271.78 58.674 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 271.78 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 271.78 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "160cccf1-03ff-5044-ba31-6da47e0ae354")
-		)
-		(instances
-			(project "ESP32-HDMI32"
-				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0234")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 284.48 67.31)
-			(xy 276.86 67.31)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "37fe88db-f283-5c36-a877-976033fb60a3")
-	)
-	(label "KB_CLK_5V"
-		(at 276.86 67.31 0)
+	(label "USB1_DM"
+		(at 344.17 233.68 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7659,35 +12813,75 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "b2fb3686-6e3d-5317-822e-44cfdcb9c929")
-	)
-	(no_connect
-		(at 284.48 69.85)
-		(uuid "e86a2340-12be-5ba9-93e8-6465d5bec66a")
+		(uuid "94787b0d-1567-52e5-8fd1-6fc38b40d0cd")
 	)
 	(wire
 		(pts
-			(xy 294.64 52.07)
-			(xy 294.64 49.53)
+			(xy 303.53 233.68)
+			(xy 295.91 233.68)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "3a0db881-844f-52e8-98b2-de9cdc462099")
+		(uuid "e0e12498-b606-58cd-b08f-b7c71b79dae5")
+	)
+	(label "USB1_DM"
+		(at 295.91 233.68 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b49ab498-b50d-57a7-8034-79180cb38f55")
+	)
+	(wire
+		(pts
+			(xy 336.55 226.06)
+			(xy 344.17 226.06)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "a0d2af1e-7937-5f1d-8bf9-6d2edc35c5ec")
+	)
+	(label "VBUS_USB1"
+		(at 344.17 226.06 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "78af778d-bc54-5e12-bc50-1fa2904935a7")
+	)
+	(wire
+		(pts
+			(xy 303.53 226.06)
+			(xy 295.91 226.06)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "59f5a0f3-5f57-5bda-ae90-54c6de6e0be3")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 294.64 49.53 180)
+		(at 295.91 226.06 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "3c080aa9-dd1e-5bcc-8877-b553b7e14a28")
-		(property "Reference" "#PWR0235"
-			(at 294.64 53.34 0)
+		(uuid "09904f73-4754-52cd-8acc-669fb68ce1ee")
+		(property "Reference" "#PWR0250"
+			(at 295.91 229.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7696,7 +12890,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 294.64 53.086 0)
+			(at 295.91 222.504 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7704,7 +12898,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 294.64 49.53 0)
+			(at 295.91 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7713,7 +12907,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 294.64 49.53 0)
+			(at 295.91 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7722,201 +12916,45 @@
 			)
 		)
 		(pin "1"
-			(uuid "5792de96-bc33-578d-9af3-2c95e34c3960")
+			(uuid "3f9cb607-b9fb-5b5a-951c-3e28cedbe212")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0235")
+					(reference "#PWR0250")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(wire
-		(pts
-			(xy 294.64 74.93)
-			(xy 294.64 77.47)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "651bfd27-943b-52c6-a498-5e78d75204d4")
-	)
 	(symbol
-		(lib_id "power:GND")
-		(at 294.64 77.47 0)
+		(lib_id "v1_hdmi:AF180QT1.0")
+		(at 373.38 226.06 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f07c8634-9224-592f-a58b-94b82c4ba269")
-		(property "Reference" "#PWR0236"
-			(at 294.64 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 294.64 73.914 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 294.64 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 294.64 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "2a16e11d-b632-59d4-a079-2e61b2443ccb")
-		)
-		(instances
-			(project "ESP32-HDMI32"
-				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0236")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 299.72 63.5)
-			(xy 304.8 63.5)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "93b326a7-5c03-5846-8139-5c3ddf2af0d5")
-	)
-	(wire
-		(pts
-			(xy 304.8 63.5)
-			(xy 304.8 66.04)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "b7616a62-0205-573b-ab07-0f42d3c05310")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 304.8 66.04 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fb2cb000-846b-5a39-827e-c91225c61e31")
-		(property "Reference" "#PWR0237"
-			(at 304.8 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 304.8 62.484 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 304.8 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 304.8 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8468dcc8-0313-5a4e-8877-c3e9786f2898")
-		)
-		(instances
-			(project "ESP32-HDMI32"
-				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0237")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "v1_hdmi:DIN-603")
-		(at 292.1 116.84 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "7e453515-e369-5285-94ef-0d77f787bf81")
 		(property "Reference" "J4"
-			(at 292.1 101.6 0)
+			(at 373.38 208.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "PS2_MS"
-			(at 292.1 132.08 0)
+		(property "Value" "USB-A_HOST1"
+			(at 373.38 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "v1_hdmi:CONN-TH_DIN-603"
-			(at 292.1 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C7428703.pdf"
-			(at 292.1 116.84 0)
+		(property "Footprint" "v1_hdmi:USB-A-SMD_AF180QT1.0"
+			(at 373.38 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7924,8 +12962,17 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C7428703"
-			(at 292.1 116.84 0)
+		(property "Datasheet" "https://lcsc.com/product-detail/USB-Connectors_SHOU-HAN-AF180QT1-0_C404963.html"
+			(at 373.38 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C404963"
+			(at 373.38 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7951,15 +12998,6 @@
 		(pin "6"
 			(uuid "adf58ae2-e305-5112-bd20-4bafa3f7d1b0")
 		)
-		(pin "7"
-			(uuid "c88c2873-b02c-58af-b120-90547e1bc30e")
-		)
-		(pin "8"
-			(uuid "de1ba053-73c2-5534-af6c-089e6808d895")
-		)
-		(pin "9"
-			(uuid "f062cd7d-34ba-5f4c-9671-93eab17f3d68")
-		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
@@ -7971,237 +13009,93 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 110.49)
-			(xy 276.86 110.49)
+			(xy 379.73 222.25)
+			(xy 372.11 222.25)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "298ef5b6-fd61-59cc-a9f4-579862f034ed")
+		(uuid "bc23ce6a-f745-595e-bd1b-ac1099eafdb0")
 	)
-	(label "MS_DATA_5V"
-		(at 276.86 110.49 0)
+	(label "VBUS_USB1"
+		(at 372.11 222.25 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "9b89db88-71dc-5d74-aa42-32bd4038fefd")
-	)
-	(no_connect
-		(at 284.48 113.03)
-		(uuid "433251d4-5c78-52aa-8389-3d5dcd2a38b2")
+		(uuid "e9066968-8482-52dd-80e8-f96f34d719da")
 	)
 	(wire
 		(pts
-			(xy 284.48 115.57)
-			(xy 276.86 115.57)
+			(xy 379.73 224.79)
+			(xy 372.11 224.79)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "a2d79971-9ecc-50cf-a58b-0c6f6a668c04")
+		(uuid "71da9d73-5d3e-54bb-b76c-cea738d79bb8")
 	)
-	(wire
-		(pts
-			(xy 276.86 115.57)
-			(xy 276.86 118.11)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "d8531875-c91f-53b0-96d7-03c6bfd4da14")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 276.86 118.11 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "10552bbf-06e7-589c-be11-9d2aa508c5d3")
-		(property "Reference" "#PWR0238"
-			(at 276.86 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 276.86 114.554 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 276.86 118.11 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 276.86 118.11 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d38f474d-2c36-5c6c-b08e-a7a6e12251aa")
-		)
-		(instances
-			(project "ESP32-HDMI32"
-				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0238")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 284.48 118.11)
-			(xy 271.78 118.11)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "eb8e5f70-0208-5d57-a702-118ffca331eb")
-	)
-	(wire
-		(pts
-			(xy 271.78 118.11)
-			(xy 271.78 115.57)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "7277613e-18b8-5946-a249-4c10fedc9318")
-	)
-	(symbol
-		(lib_id "v1_hdmi:+5V_PS2")
-		(at 271.78 115.57 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "32aa947c-602c-5d9a-90cb-23c823621b15")
-		(property "Reference" "#PWR0239"
-			(at 271.78 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V_PS2"
-			(at 271.78 112.014 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 271.78 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 271.78 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "bd921916-ea3b-5140-91f6-8fc91c4232ae")
-		)
-		(instances
-			(project "ESP32-HDMI32"
-				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0239")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 284.48 120.65)
-			(xy 276.86 120.65)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "8f5c6a95-95f1-5c2d-a5f6-72505a29bc90")
-	)
-	(label "MS_CLK_5V"
-		(at 276.86 120.65 0)
+	(label "USB1_DM"
+		(at 372.11 224.79 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "7150a102-08a5-560d-84ce-471e8f7c07de")
-	)
-	(no_connect
-		(at 284.48 123.19)
-		(uuid "2a9f5e74-bc45-52c3-9ceb-6801d837bde1")
+		(uuid "15a955d7-fecd-53aa-8ef3-a32c9dda9acf")
 	)
 	(wire
 		(pts
-			(xy 294.64 105.41)
-			(xy 294.64 102.87)
+			(xy 379.73 227.33)
+			(xy 372.11 227.33)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "cd3fc661-a810-54a9-8775-898022bdd9f3")
+		(uuid "f313764c-51f7-50e7-8b1b-30a891ed9d4e")
+	)
+	(label "USB1_DP"
+		(at 372.11 227.33 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "179669b9-593a-57dc-a088-094c7c2287ab")
+	)
+	(wire
+		(pts
+			(xy 379.73 229.87)
+			(xy 372.11 229.87)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "a0a23d0b-2eab-5f0c-be1d-5ca50c0fc464")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 294.64 102.87 180)
+		(at 372.11 229.87 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "adc4d2f6-8ad0-52ad-942e-45f067d8d9b4")
-		(property "Reference" "#PWR0240"
-			(at 294.64 106.68 0)
+		(uuid "552235bd-7044-5d01-97ce-be506711a059")
+		(property "Reference" "#PWR0251"
+			(at 372.11 233.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8210,7 +13104,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 294.64 106.426 0)
+			(at 372.11 226.314 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8218,7 +13112,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 294.64 102.87 0)
+			(at 372.11 229.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8227,7 +13121,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 294.64 102.87 0)
+			(at 372.11 229.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8236,12 +13130,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "b43ae3fe-9951-5ce4-96a6-308ecd33e426")
+			(uuid "b7e446f7-7dfa-505a-b69a-11e718404069")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0240")
+					(reference "#PWR0251")
 					(unit 1)
 				)
 			)
@@ -8249,27 +13143,27 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 128.27)
-			(xy 294.64 130.81)
+			(xy 369.57 214.63)
+			(xy 369.57 212.09)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "d60e9eb2-b2a8-58fc-854e-bfd5fafe302e")
+		(uuid "d73405c3-9f51-58ea-96d8-64713f88fe5b")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 294.64 130.81 0)
+		(at 369.57 212.09 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "e9f0f9ef-aac0-54ff-9bb6-37c69d1f3f52")
-		(property "Reference" "#PWR0241"
-			(at 294.64 134.62 0)
+		(uuid "5fc8c06b-d201-5d90-9458-74560b72ad01")
+		(property "Reference" "#PWR0252"
+			(at 369.57 215.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8278,7 +13172,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 294.64 127.254 0)
+			(at 369.57 215.646 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8286,7 +13180,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 294.64 130.81 0)
+			(at 369.57 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8295,7 +13189,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 294.64 130.81 0)
+			(at 369.57 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8304,12 +13198,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "7ba85c17-ca5c-5c51-a3c5-d8ce7e999b5b")
+			(uuid "c0bb907d-a030-51f7-9536-fba69dca42e5")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0241")
+					(reference "#PWR0252")
 					(unit 1)
 				)
 			)
@@ -8317,38 +13211,27 @@
 	)
 	(wire
 		(pts
-			(xy 299.72 116.84)
-			(xy 304.8 116.84)
+			(xy 369.57 237.49)
+			(xy 369.57 240.03)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "c0634ec8-7b1f-52c6-af4e-d21dca93a41f")
-	)
-	(wire
-		(pts
-			(xy 304.8 116.84)
-			(xy 304.8 119.38)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "f744d034-a0d1-57a4-9938-1672947bd6e6")
+		(uuid "6e4bcf09-7244-5aa9-b927-181c17b5d49a")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 304.8 119.38 0)
+		(at 369.57 240.03 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "7cccba46-0781-5c5b-b39a-d24b51cb26c7")
-		(property "Reference" "#PWR0242"
-			(at 304.8 123.19 0)
+		(uuid "5db6d0c9-550c-5df2-aa49-f5377d93192b")
+		(property "Reference" "#PWR0253"
+			(at 369.57 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8357,7 +13240,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 304.8 115.824 0)
+			(at 369.57 236.474 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8365,7 +13248,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 304.8 119.38 0)
+			(at 369.57 240.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8374,7 +13257,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 304.8 119.38 0)
+			(at 369.57 240.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8383,12 +13266,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "3f8c38af-2863-5130-9b25-e1fb547c25f3")
+			(uuid "fdb8be02-784b-5fcb-8d05-66946d4ab2af")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0242")
+					(reference "#PWR0253")
 					(unit 1)
 				)
 			)

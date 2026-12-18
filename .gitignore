@@ -5,3 +5,4 @@ fp-info-cache
 __pycache__/
 *.bak
 .easyeda_cache/
+build/

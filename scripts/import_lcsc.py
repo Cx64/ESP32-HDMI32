@@ -27,8 +27,11 @@ COMPONENTS = [
     ("HDMI-001", "C138388"),
     ("ESD0524P", "C840786"),
     ("Crystal_24.576MHz_3225", "C70568"),
-    ("Mini-DIN-6P_DIN-603", "C7428703"),
     ("SW_TS-1187A", "C318884"),
+    ("CH559L", "C150548"),
+    ("USB-A_AF180QT1.0", "C404963"),
+    ("SY6280AAC", "C55136"),
+    ("USBLC6-2SC6", "C7519"),
 ]
 
 
@@ -68,7 +71,7 @@ def main() -> int:
     if failed:
         print(f"\n[ERROR] Failed components: {failed}")
         return 1
-    print("\nAll 9 components imported successfully.")
+    print(f"\nAll {len(COMPONENTS)} components imported successfully.")
     return 0
 
 

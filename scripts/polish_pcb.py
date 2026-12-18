@@ -27,12 +27,21 @@ def main() -> None:
         if isinstance(drw, pcbnew.PCB_TEXT) and drw.GetText().strip() == "PWR":
             drw.SetPosition(pcbnew.VECTOR2I(mm(116.5), mm(104.5)))
 
-    # 3. Center U4 Reference designator safely inside ESP32 metal shield area (below pad 39)
-    u4 = board.FindFootprintByReference("U4")
-    if u4 is not None:
-        ref = u4.Reference()
-        ref.SetPosition(pcbnew.VECTOR2I(mm(148.0), mm(121.0)))
-        ref.SetTextAngle(pcbnew.EDA_ANGLE(0, pcbnew.DEGREES_T))
+    # 3. Position key silkscreen reference designators cleanly away from pads/outlines
+    ref_targets = {
+        "U4": (148.0, 121.0),
+        "U6": (132.0, 134.7),
+        "D2": (160.8, 128.2),
+        "J3": (117.0, 158.0),
+        "J4": (138.5, 158.0),
+        "J6": (131.1, 146.3),
+    }
+    for rname, (rx, ry) in ref_targets.items():
+        fp = board.FindFootprintByReference(rname)
+        if fp is not None:
+            ref = fp.Reference()
+            ref.SetPosition(pcbnew.VECTOR2I(mm(rx), mm(ry)))
+            ref.SetTextAngle(pcbnew.EDA_ANGLE(0, pcbnew.DEGREES_T))
 
     # 4. Move connector silkscreen outline graphics on J1..J5 from F.Silkscreen to F.Fab
     #    so silkscreen does not clip pads/holes or Edge.Cuts while preserving F.Fab outlines.

@@ -5,13 +5,13 @@
 	(uuid "4a8643a9-9dac-5159-bea4-9b23292c44d2")
 	(paper "A3")
 	(title_block
-		(title "ESP32-HDMI32 (V1) - Top Hierarchy")
-		(date "2026-12-17")
-		(rev "V1.0")
+		(title "ESP32-HDMI32 (V2) - Top Hierarchy")
+		(date "2026-12-18")
+		(rev "V2.0")
 		(company "ESP32-HDMI32")
 	)
 	(lib_symbols)
-	(text "ESP32-HDMI32 (V1) - LilyGO TTGO VGA32 v1.4 Compatible HDMI Board"
+	(text "ESP32-HDMI32 (V2) - LilyGO TTGO VGA32 v1.4 Compatible HDMI + Dual USB-A Host"
 		(exclude_from_sim no)
 		(at 30.48 22.86 0)
 		(effects
@@ -21,7 +21,7 @@
 			)
 			(justify left)
 		)
-		(uuid "105bb94b-bfdb-5984-8e40-9b6913f882c9")
+		(uuid "8e5eedf2-0cc0-5ad9-8d08-c092f6cb281b")
 	)
 	(sheet
 		(at 35.56 45.72)

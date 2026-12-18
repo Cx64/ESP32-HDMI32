@@ -5,9 +5,9 @@
 	(uuid "f6d99753-52e8-5cac-8529-2781b6fa47a8")
 	(paper "A3")
 	(title_block
-		(title "ESP32-HDMI32 (V1) - RGB DAC, Audio Filter, MS9288C & HDMI")
-		(date "2026-12-17")
-		(rev "V1.0")
+		(title "ESP32-HDMI32 (V2) - RGB DAC, Audio Filter, MS9288C & HDMI")
+		(date "2026-12-18")
+		(rev "V2.0")
 		(company "ESP32-HDMI32")
 	)
 	(lib_symbols
@@ -3028,7 +3028,7 @@
 				)
 			)
 			(property "Description" "YSX321SL 24.576MHZ 12PF 10PPM"
-				(at 0 0 0)
+				(at 0 -25.4 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)

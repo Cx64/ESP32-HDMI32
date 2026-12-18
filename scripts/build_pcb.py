@@ -283,12 +283,13 @@ def main() -> None:
             board.Add(ni)
         net_objs[nname] = ni
 
-    # Clean, collision-free 90 x 65 mm placement
+    # Clean, collision-free 90 x 65 mm V2 placement (100% SMD top-side)
     PLACEMENT: dict[str, tuple[float, float, float]] = {
-        # --- Top Edge: ESP32-WROVER-E (antenna X=138..157, Y=100.5..107.0), buttons & LED ---
+        # --- Top Edge: ESP32-WROVER-E (antenna X=138..157, Y=100.5..107.0; body Y<=133.5), buttons & LED ---
         "U4": (148.0, 119.5, 0.0),
         "SW1": (122.0, 106.5, 0.0),
         "SW2": (130.5, 106.5, 0.0),
+        "SW3": (164.0, 110.5, 0.0),     # CH559_BOOT tactile switch
         "LED1": (113.0, 104.5, 0.0),
         "R3": (113.0, 107.8, 0.0),
 
@@ -297,67 +298,84 @@ def main() -> None:
         "R1": (112.2, 116.5, 90.0),     # CC1 5.1k
         "R2": (112.2, 120.5, 90.0),     # CC2 5.1k
         "F1": (114.5, 124.8, 0.0),      # 1.5A Polyfuse
-        "D1": (114.5, 130.8, 90.0),     # SS34 (clear of U1 at 138.8)
-        "C1": (120.8, 131.5, 90.0),     # 10uF +5V_SYS (0805)
-        "C2": (120.8, 135.2, 90.0),     # 100nF +5V_SYS
+        "D1": (114.5, 129.8, 90.0),     # SS34
+        "C1": (119.8, 128.8, 90.0),     # 10uF +5V_SYS (0805)
+        "C2": (119.8, 132.0, 90.0),     # 100nF +5V_SYS
 
-        "U3": (124.5, 118.0, 90.0),     # CH340K
-        "C18": (124.5, 112.2, 0.0),     # 100nF CH340K
-        "C19": (124.5, 123.8, 0.0),     # 1uF CH340K
-        "R4": (131.2, 114.5, 90.0),     # 100R
-        "Q1": (132.5, 119.5, 0.0),      # SS8050 EN
-        "Q2": (132.5, 125.5, 0.0),      # SS8050 IO0
-        "R5": (132.5, 122.4, 0.0),      # 10k
-        "R6": (132.5, 128.4, 0.0),      # 10k
-        "R7": (132.5, 131.5, 0.0),      # 10k
-        "R8": (132.5, 134.5, 0.0),      # 10k
-        "C20": (136.0, 131.5, 90.0),    # 1uF EN delay
+        "U3": (123.5, 117.5, 90.0),     # CH340K
+        "C18": (123.5, 111.8, 0.0),     # 100nF CH340K
+        "C19": (123.5, 123.2, 0.0),     # 1uF CH340K
+        "R4": (130.0, 113.0, 90.0),     # 100R
+        "Q1": (130.5, 117.8, 0.0),      # SS8050 EN
+        "Q2": (130.5, 123.2, 0.0),      # SS8050 IO0
+        "R5": (134.8, 117.8, 0.0),      # 10k
+        "R6": (134.8, 121.0, 0.0),      # 10k
+        "R7": (134.8, 124.2, 0.0),      # 10k
+        "R8": (134.8, 127.4, 0.0),      # 10k
+        "C20": (129.5, 127.4, 90.0),    # 1uF EN delay
 
-        # Power Regulators & Filters (spaced cleanly clear of Q3..Q6 at Y=149.2)
-        "U1": (110.5, 138.8, 0.0),      # AMS1117-3.3
-        "C3": (103.8, 137.0, 0.0),      # 10uF in
-        "C4": (103.8, 139.8, 0.0),      # 100nF in
-        "C5": (103.8, 142.6, 0.0),      # 10uF out
-        "C6": (103.8, 145.4, 0.0),      # 100nF out
-        "FB1": (117.5, 138.2, 0.0),     # 600R +3V3_ANA
-        "C7": (117.5, 141.0, 0.0),      # 10uF +3V3_ANA
-        "C8": (117.5, 143.8, 0.0),      # 100nF +3V3_ANA
+        # Power Regulators & Filters (Mid-Left compact block)
+        "U1": (109.5, 137.8, 0.0),      # AMS1117-3.3
+        "C3": (103.4, 134.6, 0.0),      # 10uF in
+        "C4": (103.4, 137.4, 0.0),      # 100nF in
+        "C5": (103.4, 140.2, 0.0),      # 10uF out
+        "C6": (103.4, 143.0, 0.0),      # 100nF out
+        "U2": (121.5, 138.2, 0.0),      # AMS1117-1.8
+        "C9": (118.8, 143.5, 0.0),      # 10uF in
+        "C10": (122.4, 143.5, 0.0),     # 100nF in
+        "C11": (124.2, 132.2, 0.0),     # 10uF out
+        "C12": (124.2, 129.6, 0.0),     # 100nF out
 
-        "U2": (126.5, 138.0, 0.0),      # AMS1117-1.8
-        "C9": (122.0, 143.6, 0.0),      # 10uF in
-        "C10": (122.0, 146.2, 0.0),     # 100nF in
-        "C11": (130.5, 143.6, 0.0),     # 10uF out
-        "C12": (130.5, 146.2, 0.0),     # 100nF out
-        "FB2": (136.0, 137.0, 0.0),     # 600R +1V8_ANA
-        "C13": (136.0, 139.8, 0.0),     # 10uF +1V8_ANA
-        "C14": (136.0, 142.6, 0.0),     # 100nF +1V8_ANA
+        # +3V3_ANA & +1V8_ANA filters + D2 +5V_HDMI in open bay right of U4 (X=160..169, Y=115..127)
+        "FB2": (161.5, 116.5, 0.0),     # 600R +1V8_ANA
+        "C13": (161.5, 119.5, 0.0),     # 10uF +1V8_ANA
+        "C14": (161.5, 122.5, 0.0),     # 100nF +1V8_ANA
+        "FB1": (166.5, 116.5, 0.0),     # 600R +3V3_ANA
+        "C7": (166.5, 119.5, 0.0),      # 10uF +3V3_ANA
+        "C8": (166.5, 122.5, 0.0),      # 100nF +3V3_ANA
+        "D2": (162.5, 125.6, 0.0),      # SS14 +5V_HDMI
+        "C15": (167.2, 125.6, 90.0),    # 100nF +5V_HDMI
 
-        "D2": (142.0, 137.0, 0.0),      # SS14 +5V_HDMI
-        "C15": (142.0, 140.8, 0.0),     # 100nF +5V_HDMI
-        "F2": (104.5, 150.2, 0.0),      # 500mA +5V_PS2
-        "C16": (103.5, 154.2, 0.0),     # 10uF +5V_PS2
-        "C17": (107.8, 154.2, 0.0),     # 100nF +5V_PS2
+        # ESP32 Decoupling (near pin 2 at X=139, Y=108.07)
+        "C21": (135.5, 110.5, 0.0),     # 10uF ESP32 (0805)
+        "C22": (135.5, 113.8, 0.0),     # 100nF ESP32
 
-        # ESP32 Decoupling (near pin 2 at X=139, Y=109.3)
-        "C21": (135.5, 111.0, 0.0),     # 10uF ESP32 (0805)
-        "C22": (135.5, 114.2, 0.0),     # 100nF ESP32
+        # --- CH559L HIDman Bridge & 3.3V PS/2 Coupling ---
+        "U6": (132.0, 134.7, 270.0),    # CH559L LQFP-48 (X=127..137, Y=129.7..139.7, opens bay for J6)
+        "C47": (139.8, 136.0, 90.0),    # 10uF +5V_SYS CH559 VIN5
+        "C48": (142.3, 136.0, 90.0),    # 100nF +5V_SYS CH559 VIN5
+        "C49": (144.6, 136.0, 90.0),    # 100nF CH559_V33
+        "R41": (146.9, 136.0, 90.0),    # 10k CH559_BOOT -> CH559_V33
+        "J6": (135.1, 142.3, 270.0),    # J_CH559_PROG 3-pin 2.54mm DNP header (USB0_DP/DM/GND, NO VBUS)
 
-        # --- Bottom Edge: 2x PS/2 Mini-DIN (DNP) + Level Shifters ---
-        "J3": (118.0, 156.8, 0.0),      # PS2_KB (silkscreen top Y=152.07)
-        "Q3": (112.5, 149.2, 0.0),
-        "Q4": (122.5, 149.2, 0.0),
-        "R12": (109.2, 149.2, 90.0),
-        "R16": (115.8, 149.2, 90.0),
-        "R13": (119.2, 149.2, 90.0),
-        "R17": (125.8, 149.2, 90.0),
+        # 4x 1k series + 4x 10k 3.3V pull-ups neatly stacked below C47..R41
+        "R42": (139.5, 139.8, 90.0),    # 1k KB_CLK
+        "R12": (141.8, 139.8, 90.0),    # 10k KB_CLK -> +3V3_DIG
+        "R43": (144.1, 139.8, 90.0),    # 1k KB_DATA
+        "R13": (146.4, 139.8, 90.0),    # 10k KB_DATA -> +3V3_DIG
+        "R44": (139.5, 143.0, 90.0),    # 1k MS_CLK
+        "R14": (141.8, 143.0, 90.0),    # 10k MS_CLK -> +3V3_DIG
+        "R45": (144.1, 143.0, 90.0),    # 1k MS_DATA
+        "R15": (146.4, 143.0, 90.0),    # 10k MS_DATA -> +3V3_DIG
 
-        "J4": (138.0, 156.8, 0.0),      # PS2_MS (silkscreen top Y=152.07)
-        "Q5": (133.5, 149.2, 0.0),
-        "Q6": (143.5, 149.2, 0.0),
-        "R14": (130.2, 149.2, 90.0),
-        "R18": (136.8, 149.2, 90.0),
-        "R15": (140.2, 149.2, 90.0),
-        "R19": (146.8, 149.2, 90.0),
+        # --- Bottom-Left Edge: 2x SMD USB-A Host Ports + SY6280AAC + USBLC6-2SC6 ---
+        "J3": (117.0, 152.0, 0.0),      # USB-A HOST0 (Flash) flush at Y=165.0
+        "D5": (117.0, 146.8, 0.0),      # USBLC6-2SC6 right behind J3 D+/D-
+        "U7": (106.0, 152.0, 0.0),      # SY6280AAC 567mA limiter USB0
+        "R46": (106.2, 146.5, 0.0),     # 10k EN pull-up USB0 -> +5V_SYS
+        "R39": (103.0, 154.6, 90.0),    # 12k ISET USB0
+        "C50": (103.0, 149.2, 0.0),     # 10uF IN USB0
+        "C52": (112.5, 146.8, 90.0),    # 100uF 1206 VBUS_USB0
+        "C54": (109.0, 146.8, 90.0),    # 100nF VBUS_USB0
+
+        "J4": (138.5, 152.0, 0.0),      # USB-A HOST1 flush at Y=165.0 (clear of R38 at 150.5)
+        "D6": (138.5, 147.0, 0.0),      # USBLC6-2SC6 right behind J4 D+/D-
+        "U8": (127.8, 147.2, 0.0),      # SY6280AAC 567mA limiter USB1
+        "R47": (126.2, 143.5, 90.0),    # 10k EN pull-up USB1 -> +5V_SYS
+        "R40": (127.8, 152.0, 90.0),    # 12k ISET USB1 (between J3/J4)
+        "C51": (123.2, 147.2, 90.0),    # 10uF IN USB1
+        "C53": (134.0, 147.0, 90.0),    # 100uF 1206 VBUS_USB1
+        "C55": (143.5, 147.0, 90.0),    # 100nF VBUS_USB1
 
         # --- Right Edge: MicroSD Push-Push ---
         "J2": (179.8, 120.5, 0.0),
@@ -434,21 +452,31 @@ def main() -> None:
 
     # Silkscreen reference positions (for key ICs/connectors/buttons, hide dense passive silkscreen on Fab)
     SILK_VISIBLE_REFS = {
-        "U1", "U2", "U3", "U4", "U5", "J1", "J2", "J3", "J4", "J5",
-        "D1", "D2", "D3", "D4", "F1", "F2", "SW1", "SW2", "LED1", "Y1",
+        "U1", "U2", "U3", "U4", "U5", "U6", "U7", "U8",
+        "J1", "J2", "J3", "J4", "J5", "J6",
+        "D1", "D2", "D3", "D4", "D5", "D6",
+        "F1", "SW1", "SW2", "SW3", "LED1", "Y1",
     }
     SILK_REF_OFFSETS = {
         "U4": (-10.8, 0.0),
         "U5": (-5.0, -3.5),
+        "U6": (0.0, 0.0),
+        "U7": (-3.0, 0.0),
+        "U8": (0.0, -2.5),
         "J1": (4.5, -5.0),
         "J2": (-7.2, -5.0),
-        "J3": (0.0, -5.8),
-        "J4": (0.0, -5.8),
+        "J3": (0.0, 6.0),
+        "J4": (0.0, 6.0),
         "J5": (-8.5, -5.5),
+        "J6": (-4.0, 4.0),
         "SW1": (0.0, 4.2),
         "SW2": (0.0, 4.2),
+        "SW3": (0.0, 4.2),
         "D3": (3.0, 0.0),
         "D4": (-3.0, 0.0),
+        "D2": (-1.7, 2.6),
+        "D5": (3.0, 0.0),
+        "D6": (3.0, 0.0),
         "U3": (-4.5, 0.0),
         "Y1": (0.0, -2.5),
     }
@@ -527,7 +555,11 @@ def main() -> None:
     for nname, ni in net_objs.items():
         if nname.startswith("/Video_Audio_HDMI/TMDS_") or nname.startswith("TMDS_"):
             ni.SetNetClass(nc_mgr.GetNetClassByName("HDMI_DIFF"))
-        elif nname in ("GND", "VBUS", "VBUS_FUSED", "+5V_SYS", "+5V_PS2", "+5V_HDMI", "+3V3_DIG", "+3V3_ANA", "+1V8", "+1V8_ANA"):
+        elif nname in (
+            "GND", "VBUS", "VBUS_FUSED", "+5V_SYS", "+5V_HDMI", "+3V3_DIG", "+3V3_ANA",
+            "+1V8", "+1V8_ANA", "/ESP32_SD_PS2/VBUS_USB0", "/ESP32_SD_PS2/VBUS_USB1",
+            "/ESP32_SD_PS2/CH559_V33",
+        ):
             ni.SetNetClass(nc_mgr.GetNetClassByName("POWER"))
 
     # --- Pre-Route 4x HDMI TMDS Differential Pairs with Intra-Pair Skew < 0.15 mm ---
@@ -704,14 +736,15 @@ def main() -> None:
     ], locked=True)
 
     # Clean Silkscreen labels (all >= 0.85 mm height, clear of pads and edges)
-    add_silk_text(board, "ESP32-HDMI32 V1.0", 169.5, 104.5, size=1.0, thickness=0.16)
+    add_silk_text(board, "ESP32-HDMI32 V2.0", 174.5, 104.5, size=1.0, thickness=0.16)
     add_silk_text(board, "USB-C", 105.0, 113.5, size=0.85, thickness=0.15)
     add_silk_text(board, "RESET", 122.0, 102.4, size=0.85, thickness=0.15)
     add_silk_text(board, "BOOT", 130.5, 102.4, size=0.85, thickness=0.15)
+    add_silk_text(board, "CH559 BOOT", 164.0, 106.2, size=0.85, thickness=0.15)
     add_silk_text(board, "PWR", 116.5, 104.5, size=0.85, thickness=0.15)
     add_silk_text(board, "MicroSD", 181.5, 110.5, size=0.85, thickness=0.15)
-    add_silk_text(board, "PS/2 KB", 118.0, 146.5, size=0.85, thickness=0.15)
-    add_silk_text(board, "PS/2 MS", 138.0, 146.5, size=0.85, thickness=0.15)
+    add_silk_text(board, "USB0", 117.0, 155.0, size=0.85, thickness=0.15)
+    add_silk_text(board, "USB1", 138.5, 155.0, size=0.85, thickness=0.15)
     add_silk_text(board, "HDMI", 161.5, 150.2, size=0.85, thickness=0.15)
 
     board.Save(str(PCB_PATH))
