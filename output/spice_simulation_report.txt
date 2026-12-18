@@ -1,0 +1,26 @@
+=== ESP32-HDMI32 ngspice Analog Verification Report ===
+
+1) RGB 2-bit R-2R DAC (R20=390R, R21=820R, R22=75R, C25=100nF, VDD=3.3V)
+   - Ideal GPIO (R_gpio = 0 Ohm):
+       00 -> 0.0000 V
+       01 -> 0.2351 V
+       10 -> 0.4943 V
+       11 -> 0.7294 V  (Vpp = 0.7294 V)
+   - Realistic ESP32 GPIO (R_gpio = 25 Ohm):
+       00 -> 0.0000 V
+       01 -> 0.2307 V
+       10 -> 0.4698 V
+       11 -> 0.7005 V  (Vpp = 0.7005 V)
+   - Transient AC-coupled check @ 31.5 kHz through C25=100nF into 100k load:
+       Pre-cap Vpp (v_sum)      = 0.7001 Vpp
+       Post-cap Vpp (dac_rin)   = 0.7023 Vpp (range -0.0110 V .. +0.6913 V)
+
+2) Audio RC Low-Pass & Stereo AC-Coupling Filter (R31=1k, C28=10nF, C29=C30=1uF, 20k loads)
+   - Passband gain @ 1 kHz       = -0.843 dB (0.9075 V/V, L/R matched)
+   - Lower -3 dB cutoff (HPF)    = 7.21 Hz (< 20 Hz)
+   - Upper -3 dB cutoff (LPF)    = 17565.7 Hz
+   - Response @ 20 kHz           = -4.45 dB
+   - Rejection @ 100 kHz         = -16.09 dB
+   - Rejection @ 300 kHz         = -25.52 dB
+
+ALL ANALOG SIMULATIONS PASSED!

@@ -1,0 +1,15 @@
+* ESP32-HDMI32 RGB 2-bit DAC DC check (R_gpio=25.0 Ohm, state=00)
+Vmsb n_msb_drv 0 DC 0.0
+Vlsb n_lsb_drv 0 DC 0.0
+Rg_m n_msb_drv n_msb 25.0
+Rg_l n_lsb_drv n_lsb 25.0
+R20 n_msb v_sum 390
+R21 n_lsb v_sum 820
+R22 v_sum 0 75
+.op
+.control
+run
+print v(v_sum)
+quit
+.endc
+.end
