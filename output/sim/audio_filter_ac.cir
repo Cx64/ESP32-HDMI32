@@ -1,8 +1,8 @@
 * ESP32-HDMI32 Audio RC Low-Pass & Stereo AC Coupling Filter
-* AUDIO_OUT -> R31 (1k) -> C28 (10nF to GND) -> C29 (1uF -> AUD_ALIN) & C30 (1uF -> AUD_ARIN)
+* AUDIO_OUT -> R31 (100R) -> C28 (100nF to GND) -> C29 (1uF -> AUD_ALIN) & C30 (1uF -> AUD_ARIN)
 Vin audio_out 0 DC 0 AC 1
-R31 audio_out v_filt 1k
-C28 v_filt 0 10n
+R31 audio_out v_filt 100
+C28 v_filt 0 100n
 C29 v_filt aud_alin 1u
 C30 v_filt aud_arin 1u
 R_alin aud_alin 0 20k

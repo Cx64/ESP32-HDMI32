@@ -109,36 +109,10 @@ def simulate_audio_filter() -> dict:
     SIM_DIR.mkdir(parents=True, exist_ok=True)
     audio_cir = SIM_DIR / "audio_filter_ac.cir"
     audio_cir.write_text("""* ESP32-HDMI32 Audio RC Low-Pass & Stereo AC Coupling Filter
-* AUDIO_OUT -> R31 (1k) -> C28 (10nF to GND) -> C29 (1uF -> AUD_ALIN) & C30 (1uF -> AUD_ARIN)
+* AUDIO_OUT -> R31 (100R) -> C28 (100nF to GND) -> C29 (1uF -> AUD_ALIN) & C30 (1uF -> AUD_ARIN)
 Vin audio_out 0 DC 0 AC 1
-R31 audio_out v_filt 1k
-C28 v_filt 0 10n
-C29 v_filt aud_alin 1u
-C30 v_filt aud_arin 1u
-R_alin aud_alin 0 20k
-R_arin aud_arin 0 20k
-.ac dec 100 1 1Meg
-.control
-run
-meas ac gain_1k_db find vdb(aud_alin) at=1000
-meas ac gain_1k_mag find vm(aud_alin) at=1000
-meas ac gain_20k_db find vdb(aud_alin) at=20000
-meas ac gain_100k_db find vdb(aud_alin) at=100000
-meas ac gain_300k_db find vdb(aud_alin) at=300000
-let target_db = gain_1k_db - 3.0103
-meas ac f_hp_hz when vdb(aud_alin)=target_db rise=1
-meas ac f_lp_hz when vdb(aud_alin)=target_db fall=1
-meas ac ch_diff_max MAX vmag_diff from=20 to=20k
-quit
-.endc
-.end
-""")
-    # Compute channel balance cleanly without undefined vector vmag_diff
-    audio_cir.write_text("""* ESP32-HDMI32 Audio RC Low-Pass & Stereo AC Coupling Filter
-* AUDIO_OUT -> R31 (1k) -> C28 (10nF to GND) -> C29 (1uF -> AUD_ALIN) & C30 (1uF -> AUD_ARIN)
-Vin audio_out 0 DC 0 AC 1
-R31 audio_out v_filt 1k
-C28 v_filt 0 10n
+R31 audio_out v_filt 100
+C28 v_filt 0 100n
 C29 v_filt aud_alin 1u
 C30 v_filt aud_arin 1u
 R_alin aud_alin 0 20k
@@ -199,7 +173,7 @@ def main() -> None:
         f"       Pre-cap Vpp (v_sum)      = {rgb['tran']['vpp_sum']:.4f} Vpp",
         f"       Post-cap Vpp (dac_rin)   = {rgb['tran']['vpp_ac_out']:.4f} Vpp (range {rgb['tran']['vmin_ac_out']:+.4f} V .. {rgb['tran']['vmax_ac_out']:+.4f} V)",
         "",
-        "2) Audio RC Low-Pass & Stereo AC-Coupling Filter (R31=1k, C28=10nF, C29=C30=1uF, 20k loads)",
+        "2) Audio RC Low-Pass & Stereo AC-Coupling Filter (R31=100R, C28=100nF, C29=C30=1uF, 20k loads)",
         f"   - Passband gain @ 1 kHz       = {aud['gain_1k_db']:.3f} dB ({aud['gain_1k_mag']:.4f} V/V, L/R matched)",
         f"   - Lower -3 dB cutoff (HPF)    = {aud['f_hp_hz']:.2f} Hz (< 20 Hz)",
         f"   - Upper -3 dB cutoff (LPF)    = {aud['f_lp_hz']:.1f} Hz",

@@ -693,181 +693,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:SS14"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SS14"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Diode_SMD:D_SMA"
-				(at 0 -4.445 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.vishay.com/docs/88746/ss12.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "40V 1A Schottky Diode, SMA"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode Schottky"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "D*SMA*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SS14_0_1"
-				(polyline
-					(pts
-						(xy -1.905 0.635)
-						(xy -1.905 1.27)
-						(xy -1.27 1.27)
-						(xy -1.27 -1.27)
-						(xy -0.635 -1.27)
-						(xy -0.635 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27)
-						(xy 1.27 -1.27)
-						(xy -1.27 0)
-						(xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0)
-						(xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SS14_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Diode:SS34"
 			(pin_numbers
 				(hide yes)
@@ -4974,85 +4799,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 96.52 40.64 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1f0075e8-4d7f-5553-aac3-65bef7f23056")
-		(property "Reference" "R48"
-			(at 96.52 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 96.52 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
-			(at 96.52 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 96.52 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C17888"
-			(at 96.52 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f81fd253-c063-522d-893f-12d36e40f0d8")
-		)
-		(pin "2"
-			(uuid "d361a9bb-acdf-5c64-a721-93b06d5059bd")
-		)
-		(instances
-			(project "ESP32-HDMI32"
-				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/6434834c-c374-5b8c-9620-58c32cc7ee25"
-					(reference "R48")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 88.9 40.64)
-			(xy 92.71 40.64)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "7e9adb01-5468-53b5-ade0-0e5a5d0a3be8")
-	)
-	(symbol
 		(lib_id "Diode:SS34")
 		(at 111.76 40.64 180)
 		(unit 1)
@@ -5122,25 +4868,14 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 40.64)
+			(xy 88.9 40.64)
 			(xy 107.95 40.64)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "2d34781e-dae3-5641-9703-b9c478541a48")
-	)
-	(label "VBUS_FUSED"
-		(at 104.14 40.64 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7736c9a0-62a5-5c8c-9e97-d596deeaa0fd")
+		(uuid "7e9adb01-5468-53b5-ade0-0e5a5d0a3be8")
 	)
 	(wire
 		(pts
@@ -5151,7 +4886,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "fc04b7e3-303f-5d58-9178-d1a646b9028e")
+		(uuid "2d34781e-dae3-5641-9703-b9c478541a48")
 	)
 	(symbol
 		(lib_id "v1_hdmi:+5V_SYS")
@@ -5219,7 +4954,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "cb525835-5d18-5f68-8f53-858d194d03b6")
+		(uuid "fc04b7e3-303f-5d58-9178-d1a646b9028e")
 	)
 	(junction
 		(at 127 40.64)
@@ -5361,7 +5096,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "a9fd16d9-b549-5ba8-b257-fc1f327fe22f")
+		(uuid "cb525835-5d18-5f68-8f53-858d194d03b6")
 	)
 	(wire
 		(pts
@@ -5372,7 +5107,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "626b7efd-48e6-5f39-a57c-d9b010812971")
+		(uuid "a9fd16d9-b549-5ba8-b257-fc1f327fe22f")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -5514,7 +5249,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "c8b58bf1-00f7-5321-94da-fdf03755f944")
+		(uuid "626b7efd-48e6-5f39-a57c-d9b010812971")
 	)
 	(wire
 		(pts
@@ -5525,7 +5260,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "c6a6d8f4-0c38-50f7-81c6-f845f56506e2")
+		(uuid "c8b58bf1-00f7-5321-94da-fdf03755f944")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -5682,7 +5417,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "448c65b4-ef83-511a-89ce-119db392721d")
+		(uuid "c6a6d8f4-0c38-50f7-81c6-f845f56506e2")
 	)
 	(symbol
 		(lib_id "v1_hdmi:+5V_SYS")
@@ -5807,7 +5542,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "8ca1a08e-307b-56ac-9e98-ddc5c36865b7")
+		(uuid "448c65b4-ef83-511a-89ce-119db392721d")
 	)
 	(wire
 		(pts
@@ -5818,7 +5553,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "1ede30a7-fe00-5ae7-9391-da6d5ce8fe58")
+		(uuid "8ca1a08e-307b-56ac-9e98-ddc5c36865b7")
 	)
 	(symbol
 		(lib_id "v1_hdmi:+3V3_DIG")
@@ -5954,7 +5689,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "c4657d6a-13dd-5a21-a3eb-6b794e4fb7ab")
+		(uuid "1ede30a7-fe00-5ae7-9391-da6d5ce8fe58")
 	)
 	(wire
 		(pts
@@ -5965,7 +5700,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "2f706f90-753d-55f9-abbc-266bd8fb8f8d")
+		(uuid "c4657d6a-13dd-5a21-a3eb-6b794e4fb7ab")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -6107,7 +5842,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "6e3656f2-4471-5533-988e-56a81678d944")
+		(uuid "2f706f90-753d-55f9-abbc-266bd8fb8f8d")
 	)
 	(wire
 		(pts
@@ -6118,7 +5853,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "59cfa571-f718-567c-a173-d48a3bc5ef37")
+		(uuid "6e3656f2-4471-5533-988e-56a81678d944")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -6260,7 +5995,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "cdb115d0-1052-5798-a29f-465e652935ab")
+		(uuid "59cfa571-f718-567c-a173-d48a3bc5ef37")
 	)
 	(wire
 		(pts
@@ -6271,7 +6006,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "110dde17-e01c-57bf-a1e5-6dfbedf6c869")
+		(uuid "cdb115d0-1052-5798-a29f-465e652935ab")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -6413,7 +6148,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "a53108bc-170c-54d8-82be-7a57588dbad9")
+		(uuid "110dde17-e01c-57bf-a1e5-6dfbedf6c869")
 	)
 	(wire
 		(pts
@@ -6424,7 +6159,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "c528c6ed-5d77-5d35-be18-ef10a2d5bcaf")
+		(uuid "a53108bc-170c-54d8-82be-7a57588dbad9")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -6623,7 +6358,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "7aa724a4-c856-576d-a34c-7a62e0d5e970")
+		(uuid "c528c6ed-5d77-5d35-be18-ef10a2d5bcaf")
 	)
 	(symbol
 		(lib_id "Device:LED")
@@ -6702,7 +6437,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "1284db9b-7c0a-576c-9ed5-df490f061e1a")
+		(uuid "7aa724a4-c856-576d-a34c-7a62e0d5e970")
 	)
 	(wire
 		(pts
@@ -6713,7 +6448,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "3e613b7f-e022-5d92-8ced-35f36b3bd191")
+		(uuid "1284db9b-7c0a-576c-9ed5-df490f061e1a")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -6906,7 +6641,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "8d84a42c-b3c5-529f-aea6-87dca00b0741")
+		(uuid "3e613b7f-e022-5d92-8ced-35f36b3bd191")
 	)
 	(wire
 		(pts
@@ -6917,7 +6652,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "80f295c1-6589-5766-a0ce-8c1199c98540")
+		(uuid "8d84a42c-b3c5-529f-aea6-87dca00b0741")
 	)
 	(symbol
 		(lib_id "v1_hdmi:+3V3_ANA")
@@ -6985,7 +6720,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "18c6ec5f-45c0-5ac0-bd2a-a895a1e5a000")
+		(uuid "80f295c1-6589-5766-a0ce-8c1199c98540")
 	)
 	(junction
 		(at 134.62 106.68)
@@ -7127,7 +6862,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "a6052d4f-c8f3-5fe4-a207-d8f27d863479")
+		(uuid "18c6ec5f-45c0-5ac0-bd2a-a895a1e5a000")
 	)
 	(wire
 		(pts
@@ -7138,7 +6873,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "df2a637d-f494-5a0d-b74e-c934579c5fbe")
+		(uuid "a6052d4f-c8f3-5fe4-a207-d8f27d863479")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7280,7 +7015,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "458e801d-294d-54a2-bda7-40ff999bf839")
+		(uuid "df2a637d-f494-5a0d-b74e-c934579c5fbe")
 	)
 	(wire
 		(pts
@@ -7291,7 +7026,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "fe15fb66-f821-55e0-bf62-31eaba946e33")
+		(uuid "458e801d-294d-54a2-bda7-40ff999bf839")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7436,7 +7171,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "709fb535-bb1b-5e6e-8bcb-cc51e1582cd2")
+		(uuid "fe15fb66-f821-55e0-bf62-31eaba946e33")
 	)
 	(symbol
 		(lib_id "v1_hdmi:+3V3_DIG")
@@ -7561,7 +7296,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "4797686d-464e-5c2f-89b4-2023e3c9e3f4")
+		(uuid "709fb535-bb1b-5e6e-8bcb-cc51e1582cd2")
 	)
 	(wire
 		(pts
@@ -7572,7 +7307,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "81d390af-4ede-52dd-8642-961ffb4ce257")
+		(uuid "4797686d-464e-5c2f-89b4-2023e3c9e3f4")
 	)
 	(symbol
 		(lib_id "power:+1V8")
@@ -7708,7 +7443,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "5bc2f90e-1cb5-5c42-8f75-da3bf17edfa4")
+		(uuid "81d390af-4ede-52dd-8642-961ffb4ce257")
 	)
 	(wire
 		(pts
@@ -7719,7 +7454,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "537caac4-c617-5a37-9d41-d56c84ce6d2a")
+		(uuid "5bc2f90e-1cb5-5c42-8f75-da3bf17edfa4")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7861,7 +7596,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "5e5a5cbe-ceee-5ecf-b45d-412192a9a207")
+		(uuid "537caac4-c617-5a37-9d41-d56c84ce6d2a")
 	)
 	(wire
 		(pts
@@ -7872,7 +7607,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "9cc1b60e-d16b-58f1-9ae2-d1a6018c14f0")
+		(uuid "5e5a5cbe-ceee-5ecf-b45d-412192a9a207")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -8014,7 +7749,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "9a17a2a8-05e5-5df1-8211-1fb57fa4d2ae")
+		(uuid "9cc1b60e-d16b-58f1-9ae2-d1a6018c14f0")
 	)
 	(wire
 		(pts
@@ -8025,7 +7760,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "579cd8b2-9b91-5943-852d-dc80d6a07f10")
+		(uuid "9a17a2a8-05e5-5df1-8211-1fb57fa4d2ae")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -8167,7 +7902,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "3cda940c-cc2c-586d-be13-7033e8039ac1")
+		(uuid "579cd8b2-9b91-5943-852d-dc80d6a07f10")
 	)
 	(wire
 		(pts
@@ -8178,7 +7913,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "aed2f533-1861-52bb-9724-e1abcedbbf35")
+		(uuid "3cda940c-cc2c-586d-be13-7033e8039ac1")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -8377,7 +8112,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "d65b2d76-a739-52d4-bbb4-09ebc8678445")
+		(uuid "aed2f533-1861-52bb-9724-e1abcedbbf35")
 	)
 	(wire
 		(pts
@@ -8388,7 +8123,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "240dccbc-ed13-56a0-ad44-6966b368bbbf")
+		(uuid "d65b2d76-a739-52d4-bbb4-09ebc8678445")
 	)
 	(symbol
 		(lib_id "v1_hdmi:+1V8_ANA")
@@ -8456,7 +8191,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "0ef07a45-240c-5459-97b4-642f98ab55e4")
+		(uuid "240dccbc-ed13-56a0-ad44-6966b368bbbf")
 	)
 	(junction
 		(at 134.62 144.78)
@@ -8598,7 +8333,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "4cad3282-488b-5852-81da-80f74e1b6042")
+		(uuid "0ef07a45-240c-5459-97b4-642f98ab55e4")
 	)
 	(wire
 		(pts
@@ -8609,7 +8344,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "6a628c48-60fc-5dee-bbf9-56e43760d763")
+		(uuid "4cad3282-488b-5852-81da-80f74e1b6042")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -8751,7 +8486,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "671cfc75-58e9-5f0f-b39c-52ca7602f3b1")
+		(uuid "6a628c48-60fc-5dee-bbf9-56e43760d763")
 	)
 	(wire
 		(pts
@@ -8762,7 +8497,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "0f55cccb-684e-5cb1-9082-c7543bbdfb7e")
+		(uuid "671cfc75-58e9-5f0f-b39c-52ca7602f3b1")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -8885,7 +8620,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SS14")
+		(lib_id "Diode:SS34")
 		(at 167.64 40.64 180)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8902,7 +8637,7 @@
 				)
 			)
 		)
-		(property "Value" "SS14"
+		(property "Value" "SS34"
 			(at 167.64 44.45 0)
 			(effects
 				(font
@@ -8919,7 +8654,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/88746/ss12.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/88751/ss32.pdf"
 			(at 167.64 40.64 0)
 			(effects
 				(font
@@ -8928,7 +8663,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2480"
+		(property "LCSC" "C8678"
 			(at 167.64 40.64 0)
 			(effects
 				(font
@@ -8961,7 +8696,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "2bd95b36-fa4b-53bd-abdb-9e28456a4dc8")
+		(uuid "0f55cccb-684e-5cb1-9082-c7543bbdfb7e")
 	)
 	(wire
 		(pts
@@ -8972,7 +8707,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "ad654794-b767-5015-bf0f-eb334dd45eb3")
+		(uuid "2bd95b36-fa4b-53bd-abdb-9e28456a4dc8")
 	)
 	(symbol
 		(lib_id "v1_hdmi:+5V_HDMI")
@@ -9040,7 +8775,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "32cce60a-a44d-5453-8ce4-904be63ca2ff")
+		(uuid "ad654794-b767-5015-bf0f-eb334dd45eb3")
 	)
 	(junction
 		(at 185.42 40.64)
@@ -9182,7 +8917,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "09676066-9830-55c5-ad28-73280191a85a")
+		(uuid "32cce60a-a44d-5453-8ce4-904be63ca2ff")
 	)
 	(wire
 		(pts
@@ -9193,7 +8928,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "2f252aa5-ce76-5e88-b417-1358ce00752a")
+		(uuid "09676066-9830-55c5-ad28-73280191a85a")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -9374,7 +9109,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "1d464e28-cbe3-5bcf-8d61-f941e16b6d15")
+		(uuid "2f252aa5-ce76-5e88-b417-1358ce00752a")
 	)
 	(label "USB_DP"
 		(at 237.49 49.53 180)
@@ -9396,7 +9131,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "5944674f-6de6-54ab-8cbc-d9ed9712ce9c")
+		(uuid "1d464e28-cbe3-5bcf-8d61-f941e16b6d15")
 	)
 	(label "USB_DN"
 		(at 237.49 52.07 180)
@@ -9418,7 +9153,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "48f706a9-9a1d-520a-8066-1ab9c8bd87bd")
+		(uuid "5944674f-6de6-54ab-8cbc-d9ed9712ce9c")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -9486,7 +9221,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "6eb1368b-40fc-5091-8522-3b6e1e0cc85d")
+		(uuid "48f706a9-9a1d-520a-8066-1ab9c8bd87bd")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -9558,7 +9293,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "3cb56314-82ea-54d2-b503-e74ad0a40f1e")
+		(uuid "6eb1368b-40fc-5091-8522-3b6e1e0cc85d")
 	)
 	(label "USB_DTR"
 		(at 234.95 57.15 180)
@@ -9580,7 +9315,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "6d3cc42e-e49f-5130-9997-5967651281c0")
+		(uuid "3cb56314-82ea-54d2-b503-e74ad0a40f1e")
 	)
 	(label "USB_RTS"
 		(at 270.51 59.69 0)
@@ -9602,7 +9337,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "904a14c6-3d80-53ac-b0bc-78c5f875d807")
+		(uuid "6d3cc42e-e49f-5130-9997-5967651281c0")
 	)
 	(wire
 		(pts
@@ -9613,7 +9348,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "f8b2ea07-54cf-59a6-83e2-b99ef764cb18")
+		(uuid "904a14c6-3d80-53ac-b0bc-78c5f875d807")
 	)
 	(wire
 		(pts
@@ -9624,7 +9359,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "58b7dc52-e3b1-516f-bcec-bb6d86e92e57")
+		(uuid "f8b2ea07-54cf-59a6-83e2-b99ef764cb18")
 	)
 	(wire
 		(pts
@@ -9635,7 +9370,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "e4de5cfc-d70f-5fde-a665-81f309cb94e6")
+		(uuid "58b7dc52-e3b1-516f-bcec-bb6d86e92e57")
 	)
 	(symbol
 		(lib_id "v1_hdmi:+3V3_DIG")
@@ -9771,7 +9506,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "81452250-04bc-5463-99bb-11bd40eb13b4")
+		(uuid "e4de5cfc-d70f-5fde-a665-81f309cb94e6")
 	)
 	(wire
 		(pts
@@ -9782,7 +9517,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "fa8175c6-2044-5d93-bafb-0fa14be50b72")
+		(uuid "81452250-04bc-5463-99bb-11bd40eb13b4")
 	)
 	(wire
 		(pts
@@ -9793,7 +9528,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "dcb1af93-78d4-5178-879e-e8752434c9de")
+		(uuid "fa8175c6-2044-5d93-bafb-0fa14be50b72")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -9935,7 +9670,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "22f95795-a847-51a9-add4-232bf431c833")
+		(uuid "dcb1af93-78d4-5178-879e-e8752434c9de")
 	)
 	(wire
 		(pts
@@ -9946,7 +9681,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "c9cb627b-2d7c-57d6-9cce-b0ca35fca570")
+		(uuid "22f95795-a847-51a9-add4-232bf431c833")
 	)
 	(wire
 		(pts
@@ -9957,7 +9692,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "c577a811-04a1-5897-9505-dd04219bc7a7")
+		(uuid "c9cb627b-2d7c-57d6-9cce-b0ca35fca570")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -10099,7 +9834,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "f4d9a7f5-9cab-5b28-9150-377ca614ff15")
+		(uuid "c577a811-04a1-5897-9505-dd04219bc7a7")
 	)
 	(wire
 		(pts
@@ -10110,7 +9845,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "87dd7d10-4084-5ba4-beb9-50c591d35c07")
+		(uuid "f4d9a7f5-9cab-5b28-9150-377ca614ff15")
 	)
 	(hierarchical_label "UART_RXD0"
 		(shape output)
@@ -10133,7 +9868,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "421e5816-33e5-5df9-94aa-01ca837d29e9")
+		(uuid "87dd7d10-4084-5ba4-beb9-50c591d35c07")
 	)
 	(hierarchical_label "UART_TXD0"
 		(shape input)
@@ -10295,7 +10030,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "3b8d1cb4-236e-5801-af62-9a5a61ff36ee")
+		(uuid "421e5816-33e5-5df9-94aa-01ca837d29e9")
 	)
 	(wire
 		(pts
@@ -10306,7 +10041,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "33099321-ae57-5dc1-889c-e12e5fe8f97a")
+		(uuid "3b8d1cb4-236e-5801-af62-9a5a61ff36ee")
 	)
 	(label "USB_DTR"
 		(at 232.41 106.68 180)
@@ -10328,7 +10063,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "84baf1ef-e740-51b1-a338-9c5f73dccf59")
+		(uuid "33099321-ae57-5dc1-889c-e12e5fe8f97a")
 	)
 	(label "USB_RTS"
 		(at 256.54 114.3 0)
@@ -10350,7 +10085,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "d315d7d9-edac-5aee-89f3-552fd9017560")
+		(uuid "84baf1ef-e740-51b1-a338-9c5f73dccf59")
 	)
 	(wire
 		(pts
@@ -10361,7 +10096,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "bf450e3d-3282-5ca5-b1bc-9f275e3deec1")
+		(uuid "d315d7d9-edac-5aee-89f3-552fd9017560")
 	)
 	(hierarchical_label "ESP_EN"
 		(shape output)
@@ -10509,7 +10244,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "ee32a81d-ef66-5f02-abee-ba2d071db247")
+		(uuid "bf450e3d-3282-5ca5-b1bc-9f275e3deec1")
 	)
 	(wire
 		(pts
@@ -10520,7 +10255,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "86a145ca-1462-574d-8796-bce82bb90a17")
+		(uuid "ee32a81d-ef66-5f02-abee-ba2d071db247")
 	)
 	(junction
 		(at 266.7 93.98)
@@ -10605,7 +10340,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "ed315018-25ef-55f6-ac09-625904f8470b")
+		(uuid "86a145ca-1462-574d-8796-bce82bb90a17")
 	)
 	(wire
 		(pts
@@ -10616,7 +10351,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "3a48c8b0-0b3b-5cdf-8b38-8b8b9c61c30a")
+		(uuid "ed315018-25ef-55f6-ac09-625904f8470b")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -10764,7 +10499,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "e6f591d6-fcd0-5128-b3ce-fc2929d5a6cf")
+		(uuid "3a48c8b0-0b3b-5cdf-8b38-8b8b9c61c30a")
 	)
 	(wire
 		(pts
@@ -10775,7 +10510,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "55565039-0855-527c-b9a6-4e6a5ffe422a")
+		(uuid "e6f591d6-fcd0-5128-b3ce-fc2929d5a6cf")
 	)
 	(junction
 		(at 289.56 106.68)
@@ -10798,7 +10533,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "53fd8cc0-4369-5138-b820-503d85371d76")
+		(uuid "55565039-0855-527c-b9a6-4e6a5ffe422a")
 	)
 	(wire
 		(pts
@@ -10809,7 +10544,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "9a83594c-7414-5d1a-b129-8bfb50bd24e0")
+		(uuid "53fd8cc0-4369-5138-b820-503d85371d76")
 	)
 	(junction
 		(at 292.1 114.3)
@@ -11022,7 +10757,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "305646e8-9c2e-54f5-8306-58d84407d0fa")
+		(uuid "9a83594c-7414-5d1a-b129-8bfb50bd24e0")
 	)
 	(wire
 		(pts
@@ -11033,7 +10768,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "806ff1c6-8a74-55d7-aca8-583be0652883")
+		(uuid "305646e8-9c2e-54f5-8306-58d84407d0fa")
 	)
 	(label "USB_RTS"
 		(at 232.41 152.4 180)
@@ -11055,7 +10790,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "003ceda0-a3be-5307-be87-3c2832135322")
+		(uuid "806ff1c6-8a74-55d7-aca8-583be0652883")
 	)
 	(label "USB_DTR"
 		(at 256.54 160.02 0)
@@ -11077,7 +10812,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "91662a52-6129-5b48-ac87-a941bd7c35ad")
+		(uuid "003ceda0-a3be-5307-be87-3c2832135322")
 	)
 	(wire
 		(pts
@@ -11088,7 +10823,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "ab690ad5-e396-5549-a3e2-0fb1315a07a5")
+		(uuid "91662a52-6129-5b48-ac87-a941bd7c35ad")
 	)
 	(hierarchical_label "ESP_IO0"
 		(shape output)
@@ -11236,7 +10971,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "20702b14-dcc3-5009-826d-e288caddb665")
+		(uuid "ab690ad5-e396-5549-a3e2-0fb1315a07a5")
 	)
 	(wire
 		(pts
@@ -11247,7 +10982,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "0351abc0-bc7c-5668-a489-345cb5bf786b")
+		(uuid "20702b14-dcc3-5009-826d-e288caddb665")
 	)
 	(junction
 		(at 266.7 139.7)
@@ -11338,7 +11073,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "03ba8de9-6a38-5d8b-9be5-a2cceea0ef4f")
+		(uuid "0351abc0-bc7c-5668-a489-345cb5bf786b")
 	)
 	(wire
 		(pts
@@ -11349,7 +11084,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "fb4002bc-4cc7-51d5-ad64-d08eb3be99cd")
+		(uuid "03ba8de9-6a38-5d8b-9be5-a2cceea0ef4f")
 	)
 	(junction
 		(at 289.56 152.4)
@@ -11372,7 +11107,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "b86155e7-319f-59f1-a0b8-2d1eac4a4e94")
+		(uuid "fb4002bc-4cc7-51d5-ad64-d08eb3be99cd")
 	)
 	(wire
 		(pts
@@ -11383,7 +11118,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "27b3b8b8-a9d7-50ad-8eb9-780bae020cd1")
+		(uuid "b86155e7-319f-59f1-a0b8-2d1eac4a4e94")
 	)
 	(junction
 		(at 292.1 160.02)

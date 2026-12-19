@@ -14,6 +14,8 @@ GERBER_DIR = OUT_DIR / "gerbers"
 ZIP_PATH = OUT_DIR / "ESP32-HDMI32_gerbers.zip"
 CPL_PATH = OUT_DIR / "ESP32-HDMI32_CPL.csv"
 BOM_PATH = OUT_DIR / "ESP32-HDMI32_BOM_JLCPCB.csv"
+CPL_STD_PATH = OUT_DIR / "ESP32-HDMI32_CPL_Standard.csv"
+BOM_STD_PATH = OUT_DIR / "ESP32-HDMI32_BOM_JLCPCB_Standard.csv"
 
 REQUIRED_LAYERS = [
     "F_Cu",
@@ -30,6 +32,7 @@ REQUIRED_LAYERS = [
 ]
 EXCLUDED_MECH_REFS = {"H1", "H2", "H3", "H4"}
 DNP_REFS: set[str] = {"J6", "D3", "D4", "D5", "D6"}
+ECONOMIC_EXCLUDED_REFS: set[str] = {"U4"}
 
 
 def expand_designators(spec: str) -> list[str]:
@@ -108,7 +111,7 @@ def export_gerbers_and_zip(env: dict[str, str]) -> None:
     print(f"Created {ZIP_PATH} ({ZIP_PATH.stat().st_size} bytes, {len(names)} files inside).")
 
 
-def export_cpl(env: dict[str, str]) -> set[str]:
+def export_cpl(env: dict[str, str], out_path: Path, extra_exclude: set[str]) -> set[str]:
     raw_front = OUT_DIR / "_raw_pos_front.csv"
     raw_back = OUT_DIR / "_raw_pos_back.csv"
 
@@ -159,7 +162,7 @@ def export_cpl(env: dict[str, str]) -> set[str]:
     with raw_front.open(newline="", encoding="utf-8") as fh:
         for row in csv.DictReader(fh):
             ref = row["Ref"].strip()
-            if ref in EXCLUDED_MECH_REFS:
+            if ref in EXCLUDED_MECH_REFS or ref in extra_exclude:
                 continue
             if ref in DNP_REFS:
                 raise RuntimeError(f"DNP component {ref} unexpectedly included in front pos export")
@@ -169,18 +172,18 @@ def export_cpl(env: dict[str, str]) -> set[str]:
             cpl_rows.append([ref, mid_x, mid_y, "Top", rot])
             cpl_refs.add(ref)
 
-    with CPL_PATH.open("w", newline="", encoding="utf-8") as fh:
+    with out_path.open("w", newline="", encoding="utf-8") as fh:
         writer = csv.writer(fh)
         writer.writerow(["Designator", "Mid X", "Mid Y", "Layer", "Rotation"])
         writer.writerows(cpl_rows)
 
     raw_front.unlink(missing_ok=True)
     raw_back.unlink(missing_ok=True)
-    print(f"Created {CPL_PATH} ({len(cpl_rows)} top-side SMD parts).")
+    print(f"Created {out_path} ({len(cpl_rows)} top-side SMD parts).")
     return cpl_refs
 
 
-def export_bom() -> set[str]:
+def export_bom(out_path: Path, extra_exclude: set[str]) -> set[str]:
     grouped: dict[tuple[str, str, str], list[str]] = defaultdict(list)
     bom_refs: set[str] = set()
 
@@ -195,19 +198,24 @@ def export_bom() -> set[str]:
             lcsc = row["LCSC"].strip()
             if not lcsc:
                 raise RuntimeError(f"Missing LCSC Part # for {refs} ({comment})")
+            kept_refs: list[str] = []
             for r in refs:
                 if r in EXCLUDED_MECH_REFS or r in DNP_REFS:
                     raise RuntimeError(f"Excluded part {r} leaked into active BOM")
+                if r in extra_exclude:
+                    continue
+                kept_refs.append(r)
                 bom_refs.add(r)
-            grouped[(comment, footprint, lcsc)].extend(refs)
+            if kept_refs:
+                grouped[(comment, footprint, lcsc)].extend(kept_refs)
 
-    with BOM_PATH.open("w", newline="", encoding="utf-8") as fh:
+    with out_path.open("w", newline="", encoding="utf-8") as fh:
         writer = csv.writer(fh)
         writer.writerow(["Comment", "Designator", "Footprint", "LCSC Part #"])
         for (comment, footprint, lcsc), refs in grouped.items():
             writer.writerow([comment, ",".join(refs), footprint, lcsc])
 
-    print(f"Created {BOM_PATH} ({len(grouped)} unique BOM lines, {len(bom_refs)} total assembled parts).")
+    print(f"Created {out_path} ({len(grouped)} unique BOM lines, {len(bom_refs)} total assembled parts).")
     return bom_refs
 
 
@@ -218,19 +226,30 @@ def main() -> None:
     env.setdefault("XDG_DATA_HOME", "/tmp/kd")
 
     export_gerbers_and_zip(env)
-    cpl_refs = export_cpl(env)
-    bom_refs = export_bom()
 
+    # 1. Default Economic PCBA package (U4 excluded -> zero Standard PCBA popup on JLCPCB)
+    eco_cpl = export_cpl(env, CPL_PATH, ECONOMIC_EXCLUDED_REFS)
+    eco_bom = export_bom(BOM_PATH, ECONOMIC_EXCLUDED_REFS)
+    for forbidden in DNP_REFS | EXCLUDED_MECH_REFS | ECONOMIC_EXCLUDED_REFS:
+        if forbidden in eco_cpl or forbidden in eco_bom:
+            raise RuntimeError(f"Forbidden Economic ref {forbidden} found in Economic JLCPCB outputs")
+    if eco_cpl != eco_bom:
+        raise RuntimeError(
+            f"Economic BOM/CPL mismatch! only_bom={sorted(eco_bom - eco_cpl)}, only_cpl={sorted(eco_cpl - eco_bom)}"
+        )
+    print(f"VERIFIED (Economic): BOM and CPL match 1:1 across {len(eco_bom)} assembled top-side SMD parts (H1..H4, J6/D3..D6 DNP, U4 excluded).")
+
+    # 2. Optional Turnkey Standard PCBA package (includes U4 ESP32-WROVER-E-N8R8)
+    std_cpl = export_cpl(env, CPL_STD_PATH, set())
+    std_bom = export_bom(BOM_STD_PATH, set())
     for forbidden in DNP_REFS | EXCLUDED_MECH_REFS:
-        if forbidden in cpl_refs or forbidden in bom_refs:
-            raise RuntimeError(f"Forbidden ref {forbidden} found in JLCPCB outputs")
-
-    if cpl_refs != bom_refs:
-        only_bom = sorted(bom_refs - cpl_refs)
-        only_cpl = sorted(cpl_refs - bom_refs)
-        raise RuntimeError(f"BOM/CPL mismatch! only_bom={only_bom}, only_cpl={only_cpl}")
-
-    print(f"VERIFIED: BOM and CPL match 1:1 across {len(bom_refs)} assembled top-side SMD parts (H1..H4, J6/D3..D6 DNP excluded).")
+        if forbidden in std_cpl or forbidden in std_bom:
+            raise RuntimeError(f"Forbidden Standard ref {forbidden} found in Standard JLCPCB outputs")
+    if std_cpl != std_bom:
+        raise RuntimeError(
+            f"Standard BOM/CPL mismatch! only_bom={sorted(std_bom - std_cpl)}, only_cpl={sorted(std_cpl - std_bom)}"
+        )
+    print(f"VERIFIED (Standard): BOM and CPL match 1:1 across {len(std_bom)} assembled top-side SMD parts (H1..H4, J6/D3..D6 DNP excluded).")
 
 
 if __name__ == "__main__":

@@ -10055,7 +10055,7 @@
 	(wire
 		(pts
 			(xy 67.31 226.06)
-			(xy 91.44 226.06)
+			(xy 99.06 226.06)
 		)
 		(stroke
 			(width 0)
@@ -10064,7 +10064,7 @@
 		(uuid "8852aa1e-5edf-52f3-ad51-9f31003e4df0")
 	)
 	(label "VBUS_USB0"
-		(at 91.44 226.06 0)
+		(at 99.06 226.06 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10092,7 +10092,7 @@
 				)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "10uF"
 			(at 78.74 237.49 0)
 			(effects
 				(font
@@ -10118,7 +10118,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C15850"
 			(at 76.2 236.22 0)
 			(effects
 				(font
@@ -10236,8 +10236,8 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "794c9e55-d86c-56f4-ab5b-5a206dc2db57")
-		(property "Reference" "C54"
+		(uuid "ca1674a6-d735-5818-bb78-b0261e2949f5")
+		(property "Reference" "C56"
 			(at 86.36 234.95 0)
 			(effects
 				(font
@@ -10245,7 +10245,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "10uF"
 			(at 86.36 237.49 0)
 			(effects
 				(font
@@ -10253,7 +10253,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 83.82 236.22 0)
 			(effects
 				(font
@@ -10271,7 +10271,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "LCSC" "C15850"
 			(at 83.82 236.22 0)
 			(effects
 				(font
@@ -10281,15 +10281,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "75fa8585-c048-5978-b12a-b17758ebd9f7")
+			(uuid "7eef7e9f-2b60-5e5b-be30-75acefdc44f8")
 		)
 		(pin "2"
-			(uuid "aa54d518-f802-54ef-bf9f-187a1f6136ad")
+			(uuid "9b5fe916-c518-558e-9a0a-22c42acf8422")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "C54")
+					(reference "C56")
 					(unit 1)
 				)
 			)
@@ -10381,6 +10381,159 @@
 		(uuid "f2d202a2-5581-5857-a845-4e24c691deb0")
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 91.44 236.22 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "794c9e55-d86c-56f4-ab5b-5a206dc2db57")
+		(property "Reference" "C54"
+			(at 93.98 234.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 93.98 237.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 91.44 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 91.44 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 91.44 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "75fa8585-c048-5978-b12a-b17758ebd9f7")
+		)
+		(pin "2"
+			(uuid "aa54d518-f802-54ef-bf9f-187a1f6136ad")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "C54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 91.44 226.06)
+			(xy 91.44 232.41)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "29abfed0-1abf-5b96-8ecb-aab601c5bf10")
+	)
+	(wire
+		(pts
+			(xy 91.44 240.03)
+			(xy 91.44 242.57)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "5e70e337-07eb-560a-ab1b-3984d02be202")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 91.44 242.57 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3c080aa9-dd1e-5bcc-8877-b553b7e14a28")
+		(property "Reference" "#PWR0235"
+			(at 91.44 246.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 91.44 239.014 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 242.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 242.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5792de96-bc33-578d-9af3-2c95e34c3960")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0235")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 91.44 226.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "97d397ea-3ec0-509b-b60a-fc0a7d60379f")
+	)
+	(symbol
 		(lib_id "v1_hdmi:USBLC6-2SC6")
 		(at 129.54 226.06 0)
 		(unit 1)
@@ -10469,7 +10622,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "29abfed0-1abf-5b96-8ecb-aab601c5bf10")
+		(uuid "1fa32795-9db7-58f3-aa3b-bf90ddc89401")
 	)
 	(label "USB0_DP"
 		(at 153.67 218.44 0)
@@ -10491,7 +10644,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "5e70e337-07eb-560a-ab1b-3984d02be202")
+		(uuid "ab550448-d01d-511c-a25b-fcdfb95a6192")
 	)
 	(label "USB0_DP"
 		(at 105.41 218.44 180)
@@ -10513,7 +10666,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "1fa32795-9db7-58f3-aa3b-bf90ddc89401")
+		(uuid "8f2bc103-4141-553b-b556-fc8ddd3702aa")
 	)
 	(label "USB0_DM"
 		(at 153.67 233.68 0)
@@ -10535,7 +10688,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "ab550448-d01d-511c-a25b-fcdfb95a6192")
+		(uuid "6b3285ef-54a4-56bd-a6dd-0862ed9b6680")
 	)
 	(label "USB0_DM"
 		(at 105.41 233.68 180)
@@ -10557,7 +10710,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "8f2bc103-4141-553b-b556-fc8ddd3702aa")
+		(uuid "29fec2e5-1eab-5c34-80f9-b9d88f16c3a9")
 	)
 	(label "VBUS_USB0"
 		(at 153.67 226.06 0)
@@ -10579,7 +10732,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "6b3285ef-54a4-56bd-a6dd-0862ed9b6680")
+		(uuid "3ae0bb33-cab0-5cd4-a2fb-09122af2fcdc")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -10590,8 +10743,8 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "3c080aa9-dd1e-5bcc-8877-b553b7e14a28")
-		(property "Reference" "#PWR0235"
+		(uuid "f07c8634-9224-592f-a58b-94b82c4ba269")
+		(property "Reference" "#PWR0236"
 			(at 105.41 229.87 0)
 			(effects
 				(font
@@ -10627,12 +10780,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "5792de96-bc33-578d-9af3-2c95e34c3960")
+			(uuid "2a16e11d-b632-59d4-a079-2e61b2443ccb")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0235")
+					(reference "#PWR0236")
 					(unit 1)
 				)
 			)
@@ -10727,7 +10880,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "29fec2e5-1eab-5c34-80f9-b9d88f16c3a9")
+		(uuid "2ceed596-19b8-5690-999b-212de4470e31")
 	)
 	(label "VBUS_USB0"
 		(at 181.61 222.25 180)
@@ -10749,7 +10902,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "3ae0bb33-cab0-5cd4-a2fb-09122af2fcdc")
+		(uuid "f35849f5-2efd-5a55-87dd-91c1b0970a62")
 	)
 	(label "USB0_DM"
 		(at 181.61 224.79 180)
@@ -10771,7 +10924,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "2ceed596-19b8-5690-999b-212de4470e31")
+		(uuid "77f36d47-bb67-5ec8-baa1-8446c267dc2d")
 	)
 	(label "USB0_DP"
 		(at 181.61 227.33 180)
@@ -10793,7 +10946,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "f35849f5-2efd-5a55-87dd-91c1b0970a62")
+		(uuid "6e6e4b0b-ead0-566a-b765-fcae37566aa3")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -10804,8 +10957,8 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "f07c8634-9224-592f-a58b-94b82c4ba269")
-		(property "Reference" "#PWR0236"
+		(uuid "fb2cb000-846b-5a39-827e-c91225c61e31")
+		(property "Reference" "#PWR0237"
 			(at 181.61 233.68 0)
 			(effects
 				(font
@@ -10841,12 +10994,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "2a16e11d-b632-59d4-a079-2e61b2443ccb")
+			(uuid "8468dcc8-0313-5a4e-8877-c3e9786f2898")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0236")
+					(reference "#PWR0237")
 					(unit 1)
 				)
 			)
@@ -10861,7 +11014,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "77f36d47-bb67-5ec8-baa1-8446c267dc2d")
+		(uuid "ea3ac5e1-396f-53f9-bc94-c811b40207d3")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -10872,8 +11025,8 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "fb2cb000-846b-5a39-827e-c91225c61e31")
-		(property "Reference" "#PWR0237"
+		(uuid "10552bbf-06e7-589c-be11-9d2aa508c5d3")
+		(property "Reference" "#PWR0238"
 			(at 179.07 215.9 0)
 			(effects
 				(font
@@ -10909,12 +11062,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "8468dcc8-0313-5a4e-8877-c3e9786f2898")
+			(uuid "d38f474d-2c36-5c6c-b08e-a7a6e12251aa")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0237")
+					(reference "#PWR0238")
 					(unit 1)
 				)
 			)
@@ -10929,7 +11082,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "6e6e4b0b-ead0-566a-b765-fcae37566aa3")
+		(uuid "388f6986-13e0-5356-a653-1c4958ff502a")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -10940,8 +11093,8 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "10552bbf-06e7-589c-be11-9d2aa508c5d3")
-		(property "Reference" "#PWR0238"
+		(uuid "32aa947c-602c-5d9a-90cb-23c823621b15")
+		(property "Reference" "#PWR0239"
 			(at 179.07 243.84 0)
 			(effects
 				(font
@@ -10977,12 +11130,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "d38f474d-2c36-5c6c-b08e-a7a6e12251aa")
+			(uuid "bd921916-ea3b-5140-91f6-8fc91c4232ae")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0238")
+					(reference "#PWR0239")
 					(unit 1)
 				)
 			)
@@ -10997,8 +11150,8 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "32aa947c-602c-5d9a-90cb-23c823621b15")
-		(property "Reference" "#PWR0239"
+		(uuid "adc4d2f6-8ad0-52ad-942e-45f067d8d9b4")
+		(property "Reference" "#PWR0240"
 			(at 243.84 229.87 0)
 			(effects
 				(font
@@ -11034,12 +11187,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "bd921916-ea3b-5140-91f6-8fc91c4232ae")
+			(uuid "b43ae3fe-9951-5ce4-96a6-308ecd33e426")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0239")
+					(reference "#PWR0240")
 					(unit 1)
 				)
 			)
@@ -11122,21 +11275,21 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "ea3ac5e1-396f-53f9-bc94-c811b40207d3")
+		(uuid "37bbc6e8-a39e-545a-aba6-e6680bc37726")
 	)
 	(wire
 		(pts
 			(xy 257.81 226.06)
-			(xy 281.94 226.06)
+			(xy 289.56 226.06)
 		)
 		(stroke
 			(width 0)
 			(type solid)
 		)
-		(uuid "388f6986-13e0-5356-a653-1c4958ff502a")
+		(uuid "44ddd38f-4243-5d38-8bb0-0c6db44a6988")
 	)
 	(label "VBUS_USB1"
-		(at 281.94 226.06 0)
+		(at 289.56 226.06 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11164,7 +11317,7 @@
 				)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "10uF"
 			(at 269.24 237.49 0)
 			(effects
 				(font
@@ -11190,7 +11343,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C15850"
 			(at 266.7 236.22 0)
 			(effects
 				(font
@@ -11223,7 +11376,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "37bbc6e8-a39e-545a-aba6-e6680bc37726")
+		(uuid "545599fe-ec1f-51b2-b423-133abef3ae53")
 	)
 	(wire
 		(pts
@@ -11234,7 +11387,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "44ddd38f-4243-5d38-8bb0-0c6db44a6988")
+		(uuid "1b0c34f5-d7b7-5a11-8d2f-6d841ef93305")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -11245,8 +11398,8 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "adc4d2f6-8ad0-52ad-942e-45f067d8d9b4")
-		(property "Reference" "#PWR0240"
+		(uuid "e9f0f9ef-aac0-54ff-9bb6-37c69d1f3f52")
+		(property "Reference" "#PWR0241"
 			(at 266.7 246.38 0)
 			(effects
 				(font
@@ -11282,12 +11435,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "b43ae3fe-9951-5ce4-96a6-308ecd33e426")
+			(uuid "7ba85c17-ca5c-5c51-a3c5-d8ce7e999b5b")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0240")
+					(reference "#PWR0241")
 					(unit 1)
 				)
 			)
@@ -11297,7 +11450,7 @@
 		(at 266.7 226.06)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "97d397ea-3ec0-509b-b60a-fc0a7d60379f")
+		(uuid "62ecf690-14d8-5578-9a33-64c7a79961d2")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -11308,8 +11461,8 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "2ab950e2-333b-559b-baaa-4ef5d362a914")
-		(property "Reference" "C55"
+		(uuid "c6220868-765c-571b-905b-425d26883ddc")
+		(property "Reference" "C57"
 			(at 276.86 234.95 0)
 			(effects
 				(font
@@ -11317,7 +11470,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "10uF"
 			(at 276.86 237.49 0)
 			(effects
 				(font
@@ -11325,7 +11478,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 274.32 236.22 0)
 			(effects
 				(font
@@ -11343,7 +11496,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "LCSC" "C15850"
 			(at 274.32 236.22 0)
 			(effects
 				(font
@@ -11353,15 +11506,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "1622e48f-3d90-5ab2-bc19-c0a53fd82903")
+			(uuid "c2bbebfd-3441-5fa5-a748-556b757224f4")
 		)
 		(pin "2"
-			(uuid "8cb61981-3ee2-526b-8024-0b42d0f441bb")
+			(uuid "8c0c60e0-90a9-56d5-b501-05ec8e228bf4")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "C55")
+					(reference "C57")
 					(unit 1)
 				)
 			)
@@ -11376,7 +11529,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "545599fe-ec1f-51b2-b423-133abef3ae53")
+		(uuid "1964f142-965b-5e71-88c7-4f6be9347445")
 	)
 	(wire
 		(pts
@@ -11387,7 +11540,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "1b0c34f5-d7b7-5a11-8d2f-6d841ef93305")
+		(uuid "a2476ed9-b8c7-5e39-9ac6-fe7c33c3aba2")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -11398,8 +11551,8 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "e9f0f9ef-aac0-54ff-9bb6-37c69d1f3f52")
-		(property "Reference" "#PWR0241"
+		(uuid "7cccba46-0781-5c5b-b39a-d24b51cb26c7")
+		(property "Reference" "#PWR0242"
 			(at 274.32 246.38 0)
 			(effects
 				(font
@@ -11435,12 +11588,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "7ba85c17-ca5c-5c51-a3c5-d8ce7e999b5b")
+			(uuid "3f8c38af-2863-5130-9b25-e1fb547c25f3")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0241")
+					(reference "#PWR0242")
 					(unit 1)
 				)
 			)
@@ -11450,7 +11603,160 @@
 		(at 274.32 226.06)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "62ecf690-14d8-5578-9a33-64c7a79961d2")
+		(uuid "7983c1ae-d3c5-563b-a6ae-ddf85fc32a27")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 281.94 236.22 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2ab950e2-333b-559b-baaa-4ef5d362a914")
+		(property "Reference" "C55"
+			(at 284.48 234.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 284.48 237.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 281.94 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 281.94 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 281.94 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1622e48f-3d90-5ab2-bc19-c0a53fd82903")
+		)
+		(pin "2"
+			(uuid "8cb61981-3ee2-526b-8024-0b42d0f441bb")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "C55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 281.94 226.06)
+			(xy 281.94 232.41)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "f10d08b9-037b-53a4-84c7-82226e8704cd")
+	)
+	(wire
+		(pts
+			(xy 281.94 240.03)
+			(xy 281.94 242.57)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "b3ab1190-8253-59ec-b596-f6353e0bd14e")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 281.94 242.57 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e009ce25-fc33-515e-a5f5-6c36ecae14c4")
+		(property "Reference" "#PWR0243"
+			(at 281.94 246.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 281.94 239.014 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 281.94 242.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 281.94 242.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0f191d23-9119-5362-a830-0d59c03480a6")
+		)
+		(instances
+			(project "ESP32-HDMI32"
+				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
+					(reference "#PWR0243")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 281.94 226.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "344bb404-231a-5881-a432-e06e1f1c2c7f")
 	)
 	(symbol
 		(lib_id "v1_hdmi:USBLC6-2SC6")
@@ -11541,7 +11847,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "1964f142-965b-5e71-88c7-4f6be9347445")
+		(uuid "3568a501-c34e-558e-8625-08e5bd6da005")
 	)
 	(label "USB1_DP"
 		(at 344.17 218.44 0)
@@ -11563,7 +11869,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "a2476ed9-b8c7-5e39-9ac6-fe7c33c3aba2")
+		(uuid "9f0c385c-e437-5863-96f1-4ca098ce4dc2")
 	)
 	(label "USB1_DP"
 		(at 295.91 218.44 180)
@@ -11585,7 +11891,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "f10d08b9-037b-53a4-84c7-82226e8704cd")
+		(uuid "c9a78033-7a77-5ad4-8846-7e83207917d5")
 	)
 	(label "USB1_DM"
 		(at 344.17 233.68 0)
@@ -11607,7 +11913,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "b3ab1190-8253-59ec-b596-f6353e0bd14e")
+		(uuid "cde44c63-deba-5ee1-b9da-7aed3490bafd")
 	)
 	(label "USB1_DM"
 		(at 295.91 233.68 180)
@@ -11629,7 +11935,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "3568a501-c34e-558e-8625-08e5bd6da005")
+		(uuid "2a6352f2-6e9b-5c82-89c9-ac4cd179e971")
 	)
 	(label "VBUS_USB1"
 		(at 344.17 226.06 0)
@@ -11651,7 +11957,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "9f0c385c-e437-5863-96f1-4ca098ce4dc2")
+		(uuid "2629db49-8ea1-57ac-baf5-67660eb8a036")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -11662,8 +11968,8 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "7cccba46-0781-5c5b-b39a-d24b51cb26c7")
-		(property "Reference" "#PWR0242"
+		(uuid "1b518289-d615-55ad-8fba-100615a068b1")
+		(property "Reference" "#PWR0244"
 			(at 295.91 229.87 0)
 			(effects
 				(font
@@ -11699,12 +12005,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "3f8c38af-2863-5130-9b25-e1fb547c25f3")
+			(uuid "5a6ebae9-29c5-5faf-a669-edc8444dec26")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0242")
+					(reference "#PWR0244")
 					(unit 1)
 				)
 			)
@@ -11799,7 +12105,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "c9a78033-7a77-5ad4-8846-7e83207917d5")
+		(uuid "8dd86eb4-2aec-5db3-aa59-fae531b028f4")
 	)
 	(label "VBUS_USB1"
 		(at 372.11 222.25 180)
@@ -11821,7 +12127,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "cde44c63-deba-5ee1-b9da-7aed3490bafd")
+		(uuid "65e06b4c-861f-5be0-8b9d-f666fa627285")
 	)
 	(label "USB1_DM"
 		(at 372.11 224.79 180)
@@ -11843,7 +12149,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "2a6352f2-6e9b-5c82-89c9-ac4cd179e971")
+		(uuid "70c1a669-c0a1-5779-98e5-cad1d9aa5bed")
 	)
 	(label "USB1_DP"
 		(at 372.11 227.33 180)
@@ -11865,7 +12171,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "2629db49-8ea1-57ac-baf5-67660eb8a036")
+		(uuid "4416a2df-06b3-515f-afa3-1c2281478006")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -11876,8 +12182,8 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "e009ce25-fc33-515e-a5f5-6c36ecae14c4")
-		(property "Reference" "#PWR0243"
+		(uuid "99afc294-a910-56a5-9d5f-2d4c82f988db")
+		(property "Reference" "#PWR0245"
 			(at 372.11 233.68 0)
 			(effects
 				(font
@@ -11913,12 +12219,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "0f191d23-9119-5362-a830-0d59c03480a6")
+			(uuid "1b3e0405-f994-5a08-a9cf-5f78af1702cb")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0243")
+					(reference "#PWR0245")
 					(unit 1)
 				)
 			)
@@ -11933,7 +12239,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "8dd86eb4-2aec-5db3-aa59-fae531b028f4")
+		(uuid "9bc71a32-3a58-5af7-a17f-eb425d2ff5c9")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -11944,8 +12250,8 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "1b518289-d615-55ad-8fba-100615a068b1")
-		(property "Reference" "#PWR0244"
+		(uuid "872c284b-bb3a-53b6-ac46-266ecd0037cb")
+		(property "Reference" "#PWR0246"
 			(at 369.57 215.9 0)
 			(effects
 				(font
@@ -11981,12 +12287,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "5a6ebae9-29c5-5faf-a669-edc8444dec26")
+			(uuid "9d961c13-ac27-541c-b3de-773c72891d83")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0244")
+					(reference "#PWR0246")
 					(unit 1)
 				)
 			)
@@ -12001,7 +12307,7 @@
 			(width 0)
 			(type solid)
 		)
-		(uuid "65e06b4c-861f-5be0-8b9d-f666fa627285")
+		(uuid "77935e50-7030-5b58-9202-1e5c7c8b48db")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -12012,8 +12318,8 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "99afc294-a910-56a5-9d5f-2d4c82f988db")
-		(property "Reference" "#PWR0245"
+		(uuid "0b2c7c59-956f-5bbf-a8a7-c023293075ab")
+		(property "Reference" "#PWR0247"
 			(at 369.57 243.84 0)
 			(effects
 				(font
@@ -12049,12 +12355,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "1b3e0405-f994-5a08-a9cf-5f78af1702cb")
+			(uuid "a775cb55-3d77-593e-bc39-32163409f6ae")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/d060c80e-4417-5168-bd32-2f139565e215"
-					(reference "#PWR0245")
+					(reference "#PWR0247")
 					(unit 1)
 				)
 			)

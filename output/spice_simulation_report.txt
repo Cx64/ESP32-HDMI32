@@ -15,12 +15,12 @@
        Pre-cap Vpp (v_sum)      = 0.7001 Vpp
        Post-cap Vpp (dac_rin)   = 0.7023 Vpp (range -0.0110 V .. +0.6913 V)
 
-2) Audio RC Low-Pass & Stereo AC-Coupling Filter (R31=1k, C28=10nF, C29=C30=1uF, 20k loads)
-   - Passband gain @ 1 kHz       = -0.843 dB (0.9075 V/V, L/R matched)
-   - Lower -3 dB cutoff (HPF)    = 7.21 Hz (< 20 Hz)
-   - Upper -3 dB cutoff (LPF)    = 17565.7 Hz
-   - Response @ 20 kHz           = -4.45 dB
-   - Rejection @ 100 kHz         = -16.09 dB
+2) Audio RC Low-Pass & Stereo AC-Coupling Filter (R31=100R, C28=100nF, C29=C30=1uF, 20k loads)
+   - Passband gain @ 1 kHz       = -0.104 dB (0.9882 V/V, L/R matched)
+   - Lower -3 dB cutoff (HPF)    = 7.85 Hz (< 20 Hz)
+   - Upper -3 dB cutoff (LPF)    = 16137.8 Hz
+   - Response @ 20 kHz           = -4.15 dB
+   - Rejection @ 100 kHz         = -16.07 dB
    - Rejection @ 300 kHz         = -25.52 dB
 
 ALL ANALOG SIMULATIONS PASSED!

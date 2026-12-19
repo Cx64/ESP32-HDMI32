@@ -737,13 +737,10 @@ def build_power_usb(lib_idx: SymbolLibraryIndex) -> SchBuilder:
     b.add_nc(*j1["A8"])
     b.add_nc(*j1["B8"])
 
-    # VBUS -> R48 (0R 1206 Basic jumper / optional 1.5A polyfuse) -> D1 (SS34, K=1, A=2; rot=180 puts A left, K right!) -> +5V_SYS
+    # VBUS -> D1 (SS34, K=1, A=2; rot=180 puts A left, K right!) -> +5V_SYS
     pwr_at(b, "VBUS", 88.9, 40.64)
-    r48 = b.add_component("Device:R", "R48", "0R", 96.52, 40.64, rot=90, footprint="Resistor_SMD:R_1206_3216Metric", lcsc="C17888", ref_offset=(0, -3.81), val_offset=(0, 3.81))
-    b.add_wire(88.9, 40.64, r48["1"][0], r48["1"][1])
     d1 = b.add_component("Diode:SS34", "D1", "SS34", 111.76, 40.64, rot=180, footprint="Diode_SMD:D_SMA", lcsc="C8678", ref_offset=(0, -3.81), val_offset=(0, 3.81))
-    b.add_wire(r48["2"][0], r48["2"][1], d1["2"][0], d1["2"][1])
-    b.add_label("VBUS_FUSED", snap((r48["2"][0] + d1["2"][0]) / 2), 40.64, angle=0)
+    b.add_wire(88.9, 40.64, d1["2"][0], d1["2"][1])
     sys5v_x = 127.0
     b.add_wire(d1["1"][0], d1["1"][1], sys5v_x, 40.64)
     pwr_at(b, "+5V_SYS", sys5v_x, 40.64)
@@ -829,9 +826,9 @@ def build_power_usb(lib_idx: SymbolLibraryIndex) -> SchBuilder:
     place_shunt_to_gnd(b, "Device:C", "C14", "100nF", "Capacitor_SMD:C_0603_1608Metric", "C14663", (129.54, 144.78), 129.54, 152.4)
     b.add_junction(129.54, 144.78)
 
-    # D2: +5V_SYS -> SS14 -> +5V_HDMI
+    # D2: +5V_SYS -> SS34 (consolidated with D1 Basic C8678) -> +5V_HDMI
     pwr_at(b, "+5V_SYS", 160.02, 40.64)
-    d2 = b.add_component("Diode:SS14", "D2", "SS14", 167.64, 40.64, rot=180, footprint="Diode_SMD:D_SMA", lcsc="C2480", ref_offset=(0, -3.81), val_offset=(0, 3.81))
+    d2 = b.add_component("Diode:SS34", "D2", "SS34", 167.64, 40.64, rot=180, footprint="Diode_SMD:D_SMA", lcsc="C8678", ref_offset=(0, -3.81), val_offset=(0, 3.81))
     b.add_wire(160.02, 40.64, d2["2"][0], d2["2"][1])
     b.add_wire(d2["1"][0], d2["1"][1], 185.42, 40.64)
     pwr_at(b, "+5V_HDMI", 185.42, 40.64)
@@ -1136,25 +1133,27 @@ def build_esp32_sd_ps2(lib_idx: SymbolLibraryIndex) -> SchBuilder:
     # --- Section 4: Dual USB-A Host Ports (2x 500mA Ferrite VBUS + 2x USBLC6-2SC6 DNP + 2x AF180QT1.0 SMD) ---
     b.add_text("4. Dual USB-A Host Ports (2x 500mA Ferrite VBUS + 2x USBLC6-2SC6 DNP + 2x AF180QT1.0 SMD)", 25.4, 185.42)
     usb_ports = [
-        ("0", "USB-A_HOST0", "FB3", "C52", "C54", "D5", "J3", 38.1),
-        ("1", "USB-A_HOST1", "FB4", "C53", "C55", "D6", "J4", 228.6),
+        ("0", "USB-A_HOST0", "FB3", "C52", "C56", "C54", "D5", "J3", 38.1),
+        ("1", "USB-A_HOST1", "FB4", "C53", "C57", "C55", "D6", "J4", 228.6),
     ]
-    for idx, jval, fbref, cbulk, cbyp, dref, jref, ox in usb_ports:
+    for idx, jval, fbref, cbulk, cbulk2, cbyp, dref, jref, ox in usb_ports:
         oy = 226.06
         vbus_net = f"VBUS_USB{idx}"
         dp_net = f"USB{idx}_DP"
         dm_net = f"USB{idx}_DM"
 
-        # 500mA Ferrite bead (0805 Basic C1017) + 22uF Basic (C45783) + 100nF Basic (C14663)
+        # 500mA Ferrite bead (0805 Basic C1017) + 2x 10uF Basic (C15850 = 20uF) + 100nF Basic (C14663)
         pwr_at(b, "+5V_SYS", snap(ox + 15.24), oy)
         fb = b.add_component("Device:FerriteBead", fbref, "600R@100MHz", snap(ox + 25.4), oy, rot=90, footprint="Inductor_SMD:L_0805_2012Metric", lcsc="C1017", ref_offset=(0, -3.81), val_offset=(0, 3.81))
         b.add_wire(snap(ox + 15.24), oy, fb["1"][0], fb["1"][1])
-        b.add_wire(fb["2"][0], fb["2"][1], snap(ox + 53.34), oy)
-        b.add_label(vbus_net, snap(ox + 53.34), oy, angle=0)
-        place_shunt_to_gnd(b, "Device:C", cbulk, "22uF", "Capacitor_SMD:C_0805_2012Metric", "C45783", (snap(ox + 38.1), oy), snap(ox + 38.1), snap(oy + 10.16))
+        b.add_wire(fb["2"][0], fb["2"][1], snap(ox + 60.96), oy)
+        b.add_label(vbus_net, snap(ox + 60.96), oy, angle=0)
+        place_shunt_to_gnd(b, "Device:C", cbulk, "10uF", "Capacitor_SMD:C_0805_2012Metric", "C15850", (snap(ox + 38.1), oy), snap(ox + 38.1), snap(oy + 10.16))
         b.add_junction(snap(ox + 38.1), oy)
-        place_shunt_to_gnd(b, "Device:C", cbyp, "100nF", "Capacitor_SMD:C_0603_1608Metric", "C14663", (snap(ox + 45.72), oy), snap(ox + 45.72), snap(oy + 10.16))
+        place_shunt_to_gnd(b, "Device:C", cbulk2, "10uF", "Capacitor_SMD:C_0805_2012Metric", "C15850", (snap(ox + 45.72), oy), snap(ox + 45.72), snap(oy + 10.16))
         b.add_junction(snap(ox + 45.72), oy)
+        place_shunt_to_gnd(b, "Device:C", cbyp, "100nF", "Capacitor_SMD:C_0603_1608Metric", "C14663", (snap(ox + 53.34), oy), snap(ox + 53.34), snap(oy + 10.16))
+        b.add_junction(snap(ox + 53.34), oy)
 
         # ESD Protection USBLC6-2SC6 (D5 / D6, DNP for prototype cost optimization; flow-through pads preserved)
         esd = b.add_component("v1_hdmi:USBLC6-2SC6", dref, "USBLC6-2SC6", snap(ox + 91.44), oy, lcsc="C7519", dnp=True, ref_offset=(0, -15.24), val_offset=(0, 15.24))
@@ -1220,13 +1219,14 @@ def build_video_audio_hdmi(lib_idx: SymbolLibraryIndex) -> SchBuilder:
         stub_hlabel(b, rs["1"], snet, "input", dx=-7.62, angle=180)
         stub_label(b, rs["2"], out_net, dx=7.62, angle=0)
 
-    # Audio filter: AUDIO_OUT -> 1k (R31) -> (10nF C28 to GND) -> 1uF (C29) ALIN + 1uF (C30) ARIN
+    # Audio filter: AUDIO_OUT -> 100R (R31) -> (100nF C28 to GND) -> 1uF (C29) ALIN + 1uF (C30) ARIN
+    # Consolidated with existing Basic parts C22775/C14663 (identical tau = 10us, fc ~ 15.9kHz)
     ay = 213.36
-    r31 = b.add_component("Device:R", "R31", "1k", 53.34, ay, rot=90, footprint="Resistor_SMD:R_0603_1608Metric", lcsc="C21190", ref_offset=(0, -3.81), val_offset=(0, 3.81))
+    r31 = b.add_component("Device:R", "R31", "100R", 53.34, ay, rot=90, footprint="Resistor_SMD:R_0603_1608Metric", lcsc="C22775", ref_offset=(0, -3.81), val_offset=(0, 3.81))
     stub_hlabel(b, r31["1"], "AUDIO_OUT", "input", dx=-7.62, angle=180)
     af_x = 68.58
     b.add_wire(r31["2"][0], r31["2"][1], af_x, ay)
-    place_shunt_to_gnd(b, "Device:C", "C28", "10nF", "Capacitor_SMD:C_0603_1608Metric", "C57112", (af_x, ay), af_x, snap(ay + 10.16))
+    place_shunt_to_gnd(b, "Device:C", "C28", "100nF", "Capacitor_SMD:C_0603_1608Metric", "C14663", (af_x, ay), af_x, snap(ay + 10.16))
     b.add_junction(af_x, ay)
     c29 = b.add_component("Device:C", "C29", "1uF", 83.82, snap(ay - 5.08), rot=90, footprint="Capacitor_SMD:C_0603_1608Metric", lcsc="C15849", ref_offset=(0, -3.81), val_offset=(0, 3.81))
     c30 = b.add_component("Device:C", "C30", "1uF", 83.82, snap(ay + 7.62), rot=90, footprint="Capacitor_SMD:C_0603_1608Metric", lcsc="C15849", ref_offset=(0, -3.81), val_offset=(0, 3.81))
@@ -1373,11 +1373,11 @@ def build_video_audio_hdmi(lib_idx: SymbolLibraryIndex) -> SchBuilder:
     # +5VPower (18)
     stub_pwr(b, j5["18"], "+5V_HDMI", dx=5.08, dy=-2.54)
 
-    # DDC SCL (15) & SDA (16) + 4.7k pull-ups to +5V_HDMI
+    # DDC SCL (15) & SDA (16) + 5.1k pull-ups to +5V_HDMI (consolidated with R1/R2 Basic C23186)
     scl_x, scl_y = j5["15"]
     b.add_wire(scl_x, scl_y, snap(scl_x - 10.16), scl_y)
     b.add_label("HDMI_DDC_SCL", snap(scl_x - 10.16), scl_y, angle=0)
-    r35 = b.add_component("Device:R", "R35", "4.7k", snap(scl_x - 5.08), snap(scl_y - 7.62), footprint="Resistor_SMD:R_0603_1608Metric", lcsc="C23162", ref_offset=(-3.81, -1.27), val_offset=(-3.81, 1.27))
+    r35 = b.add_component("Device:R", "R35", "5.1k", snap(scl_x - 5.08), snap(scl_y - 7.62), footprint="Resistor_SMD:R_0603_1608Metric", lcsc="C23186", ref_offset=(-3.81, -1.27), val_offset=(-3.81, 1.27))
     b.add_wire(snap(scl_x - 5.08), scl_y, r35["2"][0], r35["2"][1])
     b.add_junction(snap(scl_x - 5.08), scl_y)
     b.add_wire(r35["1"][0], r35["1"][1], snap(scl_x - 5.08), snap(r35["1"][1] - 2.54))
@@ -1386,18 +1386,18 @@ def build_video_audio_hdmi(lib_idx: SymbolLibraryIndex) -> SchBuilder:
     sda_x, sda_y = j5["16"]
     b.add_wire(sda_x, sda_y, snap(sda_x + 12.7), sda_y)
     b.add_label("HDMI_DDC_SDA", snap(sda_x + 12.7), sda_y, angle=180)
-    r36 = b.add_component("Device:R", "R36", "4.7k", snap(sda_x + 7.62), snap(sda_y - 7.62), footprint="Resistor_SMD:R_0603_1608Metric", lcsc="C23162", ref_offset=(2.54, -1.27), val_offset=(2.54, 1.27))
+    r36 = b.add_component("Device:R", "R36", "5.1k", snap(sda_x + 7.62), snap(sda_y - 7.62), footprint="Resistor_SMD:R_0603_1608Metric", lcsc="C23186", ref_offset=(2.54, -1.27), val_offset=(2.54, 1.27))
     b.add_wire(snap(sda_x + 7.62), sda_y, r36["2"][0], r36["2"][1])
     b.add_junction(snap(sda_x + 7.62), sda_y)
     b.add_wire(r36["1"][0], r36["1"][1], snap(sda_x + 7.62), snap(r36["1"][1] - 2.54))
     pwr_at(b, "+5V_HDMI", snap(sda_x + 7.62), snap(r36["1"][1] - 2.54))
 
-    # HPD (19): J5:19 -> R38 (100k to GND) & -> R37 (1k) -> MS_HPD
+    # HPD (19): J5:19 -> R38 (10k to GND, consolidated with Basic C25804) & -> R37 (1k) -> MS_HPD
     hpd_x, hpd_y = j5["19"]
     r37 = b.add_component("Device:R", "R37", "1k", snap(hpd_x - 12.7), hpd_y, rot=90, footprint="Resistor_SMD:R_0603_1608Metric", lcsc="C21190", ref_offset=(0, -3.81), val_offset=(0, 3.81))
     b.add_wire(hpd_x, hpd_y, r37["2"][0], r37["2"][1])
     stub_label(b, r37["1"], "MS_HPD", dx=-5.08, angle=180)
-    place_shunt_to_gnd(b, "Device:R", "R38", "100k", "Resistor_SMD:R_0603_1608Metric", "C25803", (snap(hpd_x - 5.08), hpd_y), snap(hpd_x - 5.08), snap(hpd_y + 10.16))
+    place_shunt_to_gnd(b, "Device:R", "R38", "10k", "Resistor_SMD:R_0603_1608Metric", "C25804", (snap(hpd_x - 5.08), hpd_y), snap(hpd_x - 5.08), snap(hpd_y + 10.16))
     b.add_junction(snap(hpd_x - 5.08), hpd_y)
 
     return b

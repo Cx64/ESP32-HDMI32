@@ -297,8 +297,7 @@ def main() -> None:
         "J1": (104.8, 121.0, 270.0),    # USB-C opening faces LEFT (X=99.6)
         "R1": (112.2, 116.5, 90.0),     # CC1 5.1k
         "R2": (112.2, 120.5, 90.0),     # CC2 5.1k
-        "R48": (114.5, 124.8, 0.0),     # 0R 1206 Basic jumper / optional 1.5A Polyfuse
-        "D1": (114.5, 129.8, 90.0),     # SS34
+        "D1": (114.5, 129.8, 90.0),     # SS34 (direct from USB-C VBUS)
         "C1": (119.8, 128.8, 90.0),     # 10uF +5V_SYS (0805)
         "C2": (119.8, 132.0, 90.0),     # 100nF +5V_SYS
 
@@ -333,7 +332,7 @@ def main() -> None:
         "FB1": (166.5, 116.5, 0.0),     # 600R +3V3_ANA
         "C7": (166.5, 119.5, 0.0),      # 10uF +3V3_ANA
         "C8": (166.5, 122.5, 0.0),      # 100nF +3V3_ANA
-        "D2": (162.5, 125.6, 0.0),      # SS14 +5V_HDMI
+        "D2": (162.5, 125.6, 0.0),      # SS34 +5V_HDMI (consolidated with D1 Basic C8678)
         "C15": (167.2, 125.6, 90.0),    # 100nF +5V_HDMI
 
         # ESP32 Decoupling (near pin 2 at X=139, Y=108.07)
@@ -362,13 +361,15 @@ def main() -> None:
         "J3": (117.0, 152.0, 0.0),      # USB-A HOST0 (Flash) flush at Y=165.0
         "D5": (117.0, 146.8, 0.0),      # USBLC6-2SC6 DNP right behind J3 D+/D-
         "FB3": (106.0, 149.5, 0.0),     # 600R@100MHz 500mA 0805 Basic ferrite bead USB0
-        "C52": (112.5, 146.8, 90.0),    # 22uF 0805 Basic VBUS_USB0
+        "C56": (104.0, 153.2, 0.0),     # 10uF 0805 Basic VBUS_USB0 (parallel w/ C52 = 20uF, clear of FB3 & H3)
+        "C52": (112.5, 146.8, 90.0),    # 10uF 0805 Basic VBUS_USB0
         "C54": (109.0, 146.8, 90.0),    # 100nF VBUS_USB0
 
         "J4": (138.5, 152.0, 0.0),      # USB-A HOST1 flush at Y=165.0 (clear of R38 at 150.5)
         "D6": (138.5, 147.0, 0.0),      # USBLC6-2SC6 DNP right behind J4 D+/D-
         "FB4": (127.8, 147.2, 0.0),     # 600R@100MHz 500mA 0805 Basic ferrite bead USB1
-        "C53": (134.0, 147.0, 90.0),    # 22uF 0805 Basic VBUS_USB1
+        "C57": (123.2, 147.2, 90.0),    # 10uF 0805 Basic VBUS_USB1 (parallel w/ C53 = 20uF)
+        "C53": (134.0, 147.0, 90.0),    # 10uF 0805 Basic VBUS_USB1
         "C55": (143.5, 147.0, 90.0),    # 100nF VBUS_USB1
 
         # --- Right Edge: MicroSD Push-Push ---
@@ -405,8 +406,8 @@ def main() -> None:
         "R30": (159.5, 134.0, 0.0),
 
         # Audio filter & Crystal (non-crossing XTALI/XTALO)
-        "R31": (176.5, 130.5, 0.0),
-        "C28": (180.5, 130.5, 90.0),
+        "R31": (176.5, 130.5, 0.0),     # 100R (Basic C22775)
+        "C28": (180.5, 130.5, 90.0),    # 100nF (Basic C14663)
         "C29": (176.5, 133.2, 0.0),
         "C30": (180.5, 133.2, 0.0),
 
@@ -419,10 +420,10 @@ def main() -> None:
         "C44": (162.8, 136.8, 90.0),    # VREF 100nF
         "R32": (184.5, 130.5, 0.0),     # SCL 10k
         "R33": (184.5, 133.2, 0.0),     # SDA 10k
-        "R38": (150.5, 152.2, 90.0),    # HPD 100k
+        "R38": (150.5, 152.2, 90.0),    # HPD 10k (Basic C25804)
         "R37": (152.7, 152.2, 90.0),    # HPD 1k
-        "R35": (154.9, 152.2, 90.0),    # DDC SCL 4.7k
-        "R36": (157.1, 152.2, 90.0),    # DDC SDA 4.7k
+        "R35": (154.9, 152.2, 90.0),    # DDC SCL 5.1k (Basic C23186)
+        "R36": (157.1, 152.2, 90.0),    # DDC SDA 5.1k (Basic C23186)
 
         # MS9288C decoupling caps
         "C31": (164.0, 129.2, 90.0),
