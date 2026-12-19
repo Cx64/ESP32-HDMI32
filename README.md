@@ -6,8 +6,6 @@ Custom 4-layer **KiCad 10** PCB that is **100% binary- and pinout-compatible** w
 
 ![ESP32-HDMI32 V2.0 — Assembled PCBA Preview](docs/images/ESP32-HDMI32_PCBA_top.jpg)
 
-![ESP32-HDMI32 V2.0 — 3D Bare PCB Preview](docs/images/ESP32-HDMI32_PCB_bare_3D.png)
-
 ---
 
 ## Key Features
