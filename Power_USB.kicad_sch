@@ -553,175 +553,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:Polyfuse"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "F"
-				(at -2.54 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Polyfuse"
-				(at 2.54 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 1.27 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "resettable fuse PTC PPTC polyfuse polyswitch"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*polyfuse* *PTC*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Polyfuse_0_1"
-				(polyline
-					(pts
-						(xy -1.524 2.54)
-						(xy -1.524 1.524)
-						(xy 1.524 -1.524)
-						(xy 1.524 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -0.762 2.54)
-					(end 0.762 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54)
-						(xy 0 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Polyfuse_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -5143,7 +4974,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Polyfuse")
+		(lib_id "Device:R")
 		(at 96.52 40.64 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5151,8 +4982,8 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d8cfa434-a211-5429-99d7-d80729378bed")
-		(property "Reference" "F1"
+		(uuid "1f0075e8-4d7f-5553-aac3-65bef7f23056")
+		(property "Reference" "R48"
 			(at 96.52 36.83 0)
 			(effects
 				(font
@@ -5160,7 +4991,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5A"
+		(property "Value" "0R"
 			(at 96.52 44.45 0)
 			(effects
 				(font
@@ -5168,7 +4999,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 96.52 40.64 0)
 			(effects
 				(font
@@ -5186,7 +5017,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C20802"
+		(property "LCSC" "C17888"
 			(at 96.52 40.64 0)
 			(effects
 				(font
@@ -5196,15 +5027,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "05557204-f205-5ac3-9b25-2cf206299775")
+			(uuid "f81fd253-c063-522d-893f-12d36e40f0d8")
 		)
 		(pin "2"
-			(uuid "134f21b5-59de-5c81-a09c-9ec9ae9f7cc2")
+			(uuid "d361a9bb-acdf-5c64-a721-93b06d5059bd")
 		)
 		(instances
 			(project "ESP32-HDMI32"
 				(path "/4a8643a9-9dac-5159-bea4-9b23292c44d2/6434834c-c374-5b8c-9620-58c32cc7ee25"
-					(reference "F1")
+					(reference "R48")
 					(unit 1)
 				)
 			)
@@ -5299,6 +5130,17 @@
 			(type solid)
 		)
 		(uuid "2d34781e-dae3-5641-9703-b9c478541a48")
+	)
+	(label "VBUS_FUSED"
+		(at 104.14 40.64 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7736c9a0-62a5-5c8c-9e97-d596deeaa0fd")
 	)
 	(wire
 		(pts
@@ -5748,7 +5590,7 @@
 		(color 0 0 0 0)
 		(uuid "cad60045-4681-5f59-94cf-5481c8208b68")
 	)
-	(text "2. Power Rails (+3V3_DIG, +3V3_ANA, +1V8, +1V8_ANA, +5V_HDMI, +5V_PS2)"
+	(text "2. Power Rails (+3V3_DIG, +3V3_ANA, +1V8, +1V8_ANA, +5V_HDMI)"
 		(exclude_from_sim no)
 		(at 25.4 86.36 0)
 		(effects
@@ -5758,7 +5600,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c76bfee7-e5f8-5386-8343-ed15cad69765")
+		(uuid "d8541c72-5c40-5563-adfb-2e48afac5196")
 	)
 	(symbol
 		(lib_id "Regulator_Linear:AMS1117-3.3")
@@ -7013,7 +6855,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
 			(at 111.76 106.68 0)
 			(effects
 				(font
@@ -7031,7 +6873,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C1002"
+		(property "LCSC" "C1017"
 			(at 111.76 106.68 0)
 			(effects
 				(font
@@ -8484,7 +8326,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
 			(at 111.76 144.78 0)
 			(effects
 				(font
@@ -8502,7 +8344,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C1002"
+		(property "LCSC" "C1017"
 			(at 111.76 144.78 0)
 			(effects
 				(font
@@ -9472,7 +9314,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C968586"
+		(property "LCSC" "C18208922"
 			(at 254 53.34 0)
 			(effects
 				(font

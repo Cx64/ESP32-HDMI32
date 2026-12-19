@@ -297,7 +297,7 @@ def main() -> None:
         "J1": (104.8, 121.0, 270.0),    # USB-C opening faces LEFT (X=99.6)
         "R1": (112.2, 116.5, 90.0),     # CC1 5.1k
         "R2": (112.2, 120.5, 90.0),     # CC2 5.1k
-        "F1": (114.5, 124.8, 0.0),      # 1.5A Polyfuse
+        "R48": (114.5, 124.8, 0.0),     # 0R 1206 Basic jumper / optional 1.5A Polyfuse
         "D1": (114.5, 129.8, 90.0),     # SS34
         "C1": (119.8, 128.8, 90.0),     # 10uF +5V_SYS (0805)
         "C2": (119.8, 132.0, 90.0),     # 100nF +5V_SYS
@@ -358,23 +358,17 @@ def main() -> None:
         "R45": (144.1, 143.0, 90.0),    # 1k MS_DATA
         "R15": (146.4, 143.0, 90.0),    # 10k MS_DATA -> +3V3_DIG
 
-        # --- Bottom-Left Edge: 2x SMD USB-A Host Ports + SY6280AAC + USBLC6-2SC6 ---
+        # --- Bottom-Left Edge: 2x SMD USB-A Host Ports + 500mA Ferrite VBUS + USBLC6-2SC6 (DNP) ---
         "J3": (117.0, 152.0, 0.0),      # USB-A HOST0 (Flash) flush at Y=165.0
-        "D5": (117.0, 146.8, 0.0),      # USBLC6-2SC6 right behind J3 D+/D-
-        "U7": (106.0, 152.0, 0.0),      # SY6280AAC 567mA limiter USB0
-        "R46": (106.2, 146.5, 0.0),     # 10k EN pull-up USB0 -> +5V_SYS
-        "R39": (103.0, 154.6, 90.0),    # 12k ISET USB0
-        "C50": (103.0, 149.2, 0.0),     # 10uF IN USB0
-        "C52": (112.5, 146.8, 90.0),    # 100uF 1206 VBUS_USB0
+        "D5": (117.0, 146.8, 0.0),      # USBLC6-2SC6 DNP right behind J3 D+/D-
+        "FB3": (106.0, 149.5, 0.0),     # 600R@100MHz 500mA 0805 Basic ferrite bead USB0
+        "C52": (112.5, 146.8, 90.0),    # 22uF 0805 Basic VBUS_USB0
         "C54": (109.0, 146.8, 90.0),    # 100nF VBUS_USB0
 
         "J4": (138.5, 152.0, 0.0),      # USB-A HOST1 flush at Y=165.0 (clear of R38 at 150.5)
-        "D6": (138.5, 147.0, 0.0),      # USBLC6-2SC6 right behind J4 D+/D-
-        "U8": (127.8, 147.2, 0.0),      # SY6280AAC 567mA limiter USB1
-        "R47": (126.2, 143.5, 90.0),    # 10k EN pull-up USB1 -> +5V_SYS
-        "R40": (127.8, 152.0, 90.0),    # 12k ISET USB1 (between J3/J4)
-        "C51": (123.2, 147.2, 90.0),    # 10uF IN USB1
-        "C53": (134.0, 147.0, 90.0),    # 100uF 1206 VBUS_USB1
+        "D6": (138.5, 147.0, 0.0),      # USBLC6-2SC6 DNP right behind J4 D+/D-
+        "FB4": (127.8, 147.2, 0.0),     # 600R@100MHz 500mA 0805 Basic ferrite bead USB1
+        "C53": (134.0, 147.0, 90.0),    # 22uF 0805 Basic VBUS_USB1
         "C55": (143.5, 147.0, 90.0),    # 100nF VBUS_USB1
 
         # --- Right Edge: MicroSD Push-Push ---
@@ -452,17 +446,15 @@ def main() -> None:
 
     # Silkscreen reference positions (for key ICs/connectors/buttons, hide dense passive silkscreen on Fab)
     SILK_VISIBLE_REFS = {
-        "U1", "U2", "U3", "U4", "U5", "U6", "U7", "U8",
+        "U1", "U2", "U3", "U4", "U5", "U6",
         "J1", "J2", "J3", "J4", "J5", "J6",
         "D1", "D2", "D3", "D4", "D5", "D6",
-        "F1", "SW1", "SW2", "SW3", "LED1", "Y1",
+        "SW1", "SW2", "SW3", "LED1", "Y1",
     }
     SILK_REF_OFFSETS = {
         "U4": (-10.8, 0.0),
         "U5": (-5.0, -3.5),
         "U6": (0.0, 0.0),
-        "U7": (-3.0, 0.0),
-        "U8": (0.0, -2.5),
         "J1": (4.5, -5.0),
         "J2": (-7.2, -5.0),
         "J3": (0.0, 6.0),
@@ -556,7 +548,7 @@ def main() -> None:
         if nname.startswith("/Video_Audio_HDMI/TMDS_") or nname.startswith("TMDS_"):
             ni.SetNetClass(nc_mgr.GetNetClassByName("HDMI_DIFF"))
         elif nname in (
-            "GND", "VBUS", "VBUS_FUSED", "+5V_SYS", "+5V_HDMI", "+3V3_DIG", "+3V3_ANA",
+            "GND", "VBUS", "VBUS_FUSED", "/Power_USB/VBUS_FUSED", "+5V_SYS", "+5V_HDMI", "+3V3_DIG", "+3V3_ANA",
             "+1V8", "+1V8_ANA", "/ESP32_SD_PS2/VBUS_USB0", "/ESP32_SD_PS2/VBUS_USB1",
             "/ESP32_SD_PS2/CH559_V33",
         ):

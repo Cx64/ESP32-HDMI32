@@ -122,15 +122,17 @@ def main() -> int:
     assert ("U3", "7") in v33_nodes and ("U3", "10") in v33_nodes, "FAIL CH340K VCC/V3 not on +3V3_DIG"
     print(f"OK   CH340K VCC (U3:7) & V3 (U3:10) on +3V3_DIG [{v33_name}]")
 
-    # 7. Verify CH559L (U6) Power, RST, Bootloader (P4.6), PS/2 3.3V Pull-ups, J_CH559_PROG, and Dual USB-A Host Ports
+    # 7. Verify R48 (0R 1206), CH559L (U6) Power/RST/Bootloader, PS/2 3.3V Pull-ups, J_CH559_PROG, and Dual USB-A Host Ports
+    vbus_name, vbus_nodes = net_of(nets, "J1", "A4B9")
+    assert ("R48", "1") in vbus_nodes, f"FAIL R48:1 not on VBUS ({vbus_name})"
+    vf_name, vf_nodes = net_of(nets, "R48", "2")
+    assert vf_nodes == {("R48", "2"), ("D1", "2")}, f"FAIL VBUS_FUSED nodes: {vf_nodes}"
+    print(f"OK   USB-C VBUS -> R48 (0R 1206 Basic, optional 1.5A polyfuse) -> D1 (SS34) [{vf_name}]")
+
     v5_name, v5_nodes = net_of(nets, "D1", "1")
     assert ("U6", "41") in v5_nodes, f"FAIL U6:41 (VIN5) not on +5V_SYS ({v5_name})"
-    assert ("U7", "5") in v5_nodes and ("U8", "5") in v5_nodes, "FAIL U7/U8 IN not on +5V_SYS"
-    u7_en_n, u7_en_nodes = net_of(nets, "U7", "4")
-    assert u7_en_nodes == {("U7", "4"), ("R46", "2")} and ("R46", "1") in v5_nodes, f"FAIL U7:4 EN pull-up: {u7_en_nodes}"
-    u8_en_n, u8_en_nodes = net_of(nets, "U8", "4")
-    assert u8_en_nodes == {("U8", "4"), ("R47", "2")} and ("R47", "1") in v5_nodes, f"FAIL U8:4 EN pull-up: {u8_en_nodes}"
-    print("OK   U7 & U8 IN on +5V_SYS and EN pulled up to +5V_SYS via R46/R47 (10k)")
+    assert ("FB3", "1") in v5_nodes and ("FB4", "1") in v5_nodes, "FAIL FB3/FB4 input not on +5V_SYS"
+    print("OK   FB3 & FB4 (500mA 0805 Basic C1017) fed from +5V_SYS")
 
     rst_name, rst_nodes = net_of(nets, "U6", "3")
     assert rst_nodes == {("U6", "3")}, f"FAIL U6:3 RST should be NC/floating, got {rst_nodes}"
@@ -162,14 +164,12 @@ def main() -> int:
     assert ("U6", "16") not in v5_nodes, "FAIL P4.6 connected to 5V!"
     print(f"OK   CH559L VIN5=+5V_SYS, VDD33->C49(100nF), P4.6 boot pull-up to CH559_V33 via R41 + SW3")
 
-    for idx, uref, rset, cbulk, dref, jref, dp_pin, dm_pin in [
-        ("0", "U7", "R39", "C52", "D5", "J3", "31", "32"),
-        ("1", "U8", "R40", "C53", "D6", "J4", "29", "30"),
+    for idx, fbref, cbulk, cbyp, dref, jref, dp_pin, dm_pin in [
+        ("0", "FB3", "C52", "C54", "D5", "J3", "31", "32"),
+        ("1", "FB4", "C53", "C55", "D6", "J4", "29", "30"),
     ]:
-        iset_n, iset_nodes = net_of(nets, uref, "3")
-        assert iset_nodes == {(uref, "3"), (rset, "1")} and (rset, "2") in gnd_nodes
-        vb_n, vb_nodes = net_of(nets, uref, "1")
-        assert {(cbulk, "1"), (dref, "5"), (jref, "1")}.issubset(vb_nodes), f"FAIL VBUS_USB{idx}: {vb_nodes}"
+        vb_n, vb_nodes = net_of(nets, fbref, "2")
+        assert {(fbref, "2"), (cbulk, "1"), (cbyp, "1"), (dref, "5"), (jref, "1")}.issubset(vb_nodes), f"FAIL VBUS_USB{idx}: {vb_nodes}"
         dp_n, dp_nodes = net_of(nets, "U6", dp_pin)
         dm_n, dm_nodes = net_of(nets, "U6", dm_pin)
         if idx == "0":
@@ -183,38 +183,49 @@ def main() -> int:
             assert dp_nodes == {("U6", dp_pin), (dref, "1"), (dref, "6"), (jref, "3")}, f"FAIL USB{idx}_DP: {dp_nodes}"
             assert dm_nodes == {("U6", dm_pin), (dref, "3"), (dref, "4"), (jref, "2")}, f"FAIL USB{idx}_DM: {dm_nodes}"
         assert (dref, "2") in gnd_nodes and (jref, "4") in gnd_nodes
-        print(f"OK   USB{idx} ({jref}): {uref} SY6280AAC ({rset}=12k, {cbulk}=100uF) + {dref} USBLC6-2SC6 -> U6:{dp_pin}/{dm_pin}")
+        print(f"OK   USB{idx} ({jref}): {fbref} 500mA Ferrite ({cbulk}=22uF, {cbyp}=100nF) + {dref} USBLC6-2SC6 [DNP] -> U6:{dp_pin}/{dm_pin}")
     print("OK   J_CH559_PROG (J6, 3-pin DNP): 1=USB0_DP, 2=USB0_DM, 3=GND (NO VBUS)")
 
-    # 8. Verify V2 BOM has J6 as only DNP part, updated resistor values, and zero V1 PS/2 THT leftovers
+    # 8. Verify V2 Cost-Optimized BOM: DNP={D3..D6,J6}, updated Basic/in-stock parts, zero removed active LCSC IDs
     import re
     ref_map: dict[str, tuple[str, str, str]] = {}
     with BOM_PATH.open(encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
-    dnp_refs: list[str] = []
+    expanded_dnp_refs: list[str] = []
+    forbidden_active = {"C7428703", "C78284", "C69688", "C312983", "C20802", "C55136", "C22790"}
     for r in rows:
         dnp_flag = r.get("DNP", "").strip()
         des = r["Designator"].strip()
-        if dnp_flag:
-            dnp_refs.append(des)
-        assert r["LCSC"] not in ("C7428703", "C78284", "C69688"), f"FAIL removed V1 part still in BOM: {r}"
+        lcsc = r["LCSC"].strip()
+        if not dnp_flag:
+            assert lcsc not in forbidden_active, f"FAIL removed part still active in BOM: {r}"
         for tok in des.split(","):
             tok = tok.strip()
             m = re.match(r"^([A-Za-z_]+)(\d+)-([A-Za-z_]+)(\d+)$", tok)
             if m and m.group(1) == m.group(3):
                 for idx_num in range(int(m.group(2)), int(m.group(4)) + 1):
-                    ref_map[f"{m.group(1)}{idx_num}"] = (r["Value"].strip(), r["LCSC"].strip(), dnp_flag)
+                    rname = f"{m.group(1)}{idx_num}"
+                    ref_map[rname] = (r["Value"].strip(), lcsc, dnp_flag)
+                    if dnp_flag:
+                        expanded_dnp_refs.append(rname)
             elif tok:
-                ref_map[tok] = (r["Value"].strip(), r["LCSC"].strip(), dnp_flag)
+                ref_map[tok] = (r["Value"].strip(), lcsc, dnp_flag)
+                if dnp_flag:
+                    expanded_dnp_refs.append(tok)
 
-    assert dnp_refs == ["J6"], f"FAIL expected only J6 as DNP in BOM, got {dnp_refs}"
+    assert set(expanded_dnp_refs) == {"D3", "D4", "D5", "D6", "J6"}, f"FAIL unexpected DNP set: {sorted(expanded_dnp_refs)}"
+    assert ref_map["R48"] == ("0R", "C17888", ""), f"FAIL R48 BOM entry: {ref_map.get('R48')}"
+    assert ref_map["U3"] == ("CH340K", "C18208922", ""), f"FAIL U3 BOM entry: {ref_map.get('U3')}"
+    for fb_name in ("FB1", "FB2", "FB3", "FB4"):
+        assert ref_map[fb_name] == ("600R@100MHz", "C1017", ""), f"FAIL {fb_name} BOM entry: {ref_map.get(fb_name)}"
+    for cname in ("C52", "C53"):
+        assert ref_map[cname] == ("22uF", "C45783", ""), f"FAIL {cname} BOM entry: {ref_map.get(cname)}"
     for rname in ("R42", "R43", "R44", "R45"):
         assert ref_map[rname] == ("1k", "C21190", ""), f"FAIL {rname} BOM entry: {ref_map.get(rname)}"
-    for rname in ("R46", "R47"):
-        assert ref_map[rname] == ("10k", "C25804", ""), f"FAIL {rname} BOM entry: {ref_map.get(rname)}"
-    for rname in ("R39", "R40"):
-        assert ref_map[rname] == ("12k", "C22790", ""), f"FAIL {rname} BOM entry: {ref_map.get(rname)}"
-    print(f"OK   V2 BOM verified: {len(rows)} rows, DNP={dnp_refs}, R42..R45=1k(C21190), R46..R47=10k(C25804), R39..R40=12k(C22790)")
+    print(
+        f"OK   V2 Cost-Optimized BOM verified: {len(rows)} rows, DNP={sorted(expanded_dnp_refs)}, "
+        "R48=0R(C17888), U3=C18208922, FB1..FB4=C1017, C52..C53=22uF(C45783), R42..R45=1k(C21190)"
+    )
 
     print("\nALL NETLIST & BOM ASSERTIONS PASSED!")
     return 0

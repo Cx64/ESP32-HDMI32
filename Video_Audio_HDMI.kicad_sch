@@ -11443,7 +11443,7 @@
 		)
 		(uuid "b6e5590b-84c4-56c2-bfcc-716a714c16d5")
 	)
-	(text "4. HDMI ESD Protection (2x ESD0524P) & HDMI Type-A"
+	(text "4. HDMI ESD Protection (2x ESD0524P DNP) & HDMI Type-A"
 		(exclude_from_sim no)
 		(at 254 22.86 0)
 		(effects
@@ -11453,7 +11453,7 @@
 			)
 			(justify left)
 		)
-		(uuid "660b96b6-c09c-5d55-a86e-bdda602f00c2")
+		(uuid "8a6ae9ae-0dbb-5593-923c-7879af804792")
 	)
 	(symbol
 		(lib_id "v1_hdmi:ESD0524P")
@@ -11462,7 +11462,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "7e7e461b-2e1e-5606-894b-5f02d26f351e")
 		(property "Reference" "D3"
@@ -11554,7 +11554,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "c9756ffc-b527-535e-9ee7-d4414aa257d4")
 		(property "Reference" "D4"

@@ -76,10 +76,6 @@
     (component "CRYSTAL-SMD_4P-L3.2-W2.5-BL"
       (place Y1 180000 -140000 front 0 (PN 24.576MHz))
     )
-    (component "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL"
-      (place U8 127800 -147200 front 0 (PN SY6280AAC))
-      (place U7 106000 -152000 front 0 (PN SY6280AAC))
-    )
     (component "LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL"
       (place U6 132000 -134700 front -90 (PN CH559L))
     )
@@ -107,7 +103,6 @@
       (place R7 134800 -124200 front 0 (PN 10k))
       (place R6 134800 -121000 front 0 (PN 10k))
       (place R5 134800 -117800 front 0 (PN 10k))
-      (place R46 106200 -146500 front 0 (PN 10k))
       (place R34 176500 -145500 front 0 (PN 1k))
       (place R33 184500 -133199.999 front 0 (PN 10k))
       (place R32 184500 -130500 front 0 (PN 10k))
@@ -124,16 +119,16 @@
       (place R11 171000 -119600 front 0 (PN 10k))
       (place R10 171000 -116800 front 0 (PN 10k))
     )
+    (component R_1206_3216Metric
+      (place R48 114500 -124800 front 0 (PN 0R))
+    )
     (component R_0603_1608Metric::1
-      (place R47 126200 -143500 front 90 (PN 10k))
       (place R45 144100 -143000 front 90 (PN 1k))
       (place R44 139500 -143000 front 90 (PN 1k))
       (place R43 144100 -139800 front 90 (PN 1k))
       (place R42 139500 -139800 front 90 (PN 1k))
       (place R41 146900 -136000 front 90 (PN 10k))
-      (place R40 127800 -152000 front 90 (PN 12k))
       (place R4 130000 -113000 front 90 (PN 100R))
-      (place R39 103000 -154600 front 90 (PN 12k))
       (place R38 150500 -152200 front 90 (PN 100k))
       (place R37 152700 -152200 front 90 (PN 1k))
       (place R36 157100 -152200 front 90 (PN 4.7k))
@@ -171,12 +166,11 @@
     (component "USB-C_SMD-TYPE-C-31-M-12_1"
       (place J1 104800 -121000 front -90 (PN "TYPE-C-31-M-12"))
     )
-    (component L_0603_1608Metric
+    (component L_0805_2012Metric
+      (place FB4 127800 -147200 front 0 (PN 600R@100MHz))
+      (place FB3 106000 -149500 front 0 (PN 600R@100MHz))
       (place FB2 161500 -116500 front 0 (PN 600R@100MHz))
       (place FB1 166500 -116500 front 0 (PN 600R@100MHz))
-    )
-    (component Fuse_1206_3216Metric
-      (place F1 114500 -124800 front 0 (PN 1.5A))
     )
     (component "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
       (place D6 138500 -147000 front 0 (PN "USBLC6-2SC6"))
@@ -195,7 +189,6 @@
     (component C_0805_2012Metric
       (place C9 118800 -143500 front 0 (PN 10uF))
       (place C7 166500 -119500 front 0 (PN 10uF))
-      (place C50 103000 -149200 front 0 (PN 10uF))
       (place C5 103400 -140200 front 0 (PN 10uF))
       (place C3 103400 -134600 front 0 (PN 10uF))
       (place C23 171000 -123000 front 0 (PN 10uF))
@@ -246,12 +239,9 @@
       (place C2 119800 -132000 front 90 (PN 100nF))
       (place C15 167200 -125600 front 90 (PN 100nF))
     )
-    (component C_1206_3216Metric
-      (place C53 134000 -147000 front 90 (PN 100uF))
-      (place C52 112500 -146800 front 90 (PN 100uF))
-    )
     (component C_0805_2012Metric::1
-      (place C51 123200 -147200 front 90 (PN 10uF))
+      (place C53 134000 -147000 front 90 (PN 22uF))
+      (place C52 112500 -146800 front 90 (PN 22uF))
       (place C47 139800 -136000 front 90 (PN 10uF))
       (place C1 119800 -128800 front 90 (PN 10uF))
     )
@@ -309,27 +299,6 @@
       (pin Rect[T]Pad_1400.000000x1200.000000_um 2 1100 -850)
       (pin Rect[T]Pad_1400.000000x1200.000000_um 3 1100 850)
       (pin Rect[T]Pad_1400.000000x1200.000000_um 4 -1100 850)
-    )
-    (image "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL"
-      (outline (polygon signal 0  1445 -775  -1445 -775  -1445 775  1445 775))
-      (outline (path signal 150  -1530 -850  -1530 850))
-      (outline (path signal 150  1530 -850  1530 850))
-      (outline (path signal 150  480 850  -480 850))
-      (outline (path signal 300  -1500 -1140  -1517.18 -1209.71  -1564.79 -1263.45  -1631.92 -1288.91
-            -1703.19 -1280.25  -1762.28 -1239.47  -1795.64 -1175.9  -1795.64 -1104.1
-            -1762.28 -1040.53  -1703.19 -999.748  -1631.92 -991.094  -1564.79 -1016.55
-            -1517.18 -1070.29  -1500 -1140))
-      (outline (path signal 200  -850 -1760  -865.875 -1814.06  -908.458 -1850.96  -964.231 -1858.98
-            -1015.49 -1835.58  -1045.95 -1788.17  -1045.95 -1731.83  -1015.49 -1684.42
-            -964.231 -1661.02  -908.458 -1669.04  -865.875 -1705.94  -850 -1760))
-      (outline (path signal 60  -1390 -1370  -1397.02 -1389.28  -1414.79 -1399.54  -1435 -1395.98
-            -1448.19 -1380.26  -1448.19 -1359.74  -1435 -1344.02  -1414.79 -1340.46
-            -1397.02 -1350.72  -1390 -1370))
-      (pin Rect[T]Pad_490.000000x1157.000000_um 1 -950 -1150)
-      (pin Rect[T]Pad_490.000000x1157.000000_um 2 0 -1150)
-      (pin Rect[T]Pad_490.000000x1157.000000_um 3 950 -1150)
-      (pin Rect[T]Pad_490.000000x1175.000000_um 4 950 1150)
-      (pin Rect[T]Pad_490.000000x1175.000000_um 5 -950 1150)
     )
     (image "LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL"
       (outline (polygon signal 0  3495 3495  3495 -3495  -3495 -3495  -3495 3495))
@@ -665,6 +634,14 @@
       (pin RoundRect[T]Pad_800.000000x950.000000_200.000000_um_0.000000_0 1 -825 0)
       (pin RoundRect[T]Pad_800.000000x950.000000_200.000000_um_0.000000_0 2 825 0)
     )
+    (image R_1206_3216Metric
+      (outline (polygon signal 0  2275 -1125  -2275 -1125  -2275 1125  2275 1125))
+      (outline (path signal 120  -727.064 910  727.064 910))
+      (outline (path signal 120  -727.064 -910  727.064 -910))
+      (outline (path signal 100  -1600 800  1600 800  1600 -800  -1600 -800  -1600 800))
+      (pin RoundRect[T]Pad_1125.000000x1750.000000_250.000000_um_0.000000_0 1 -1462.5 0)
+      (pin RoundRect[T]Pad_1125.000000x1750.000000_250.000000_um_0.000000_0 2 1462.5 0)
+    )
     (image R_0603_1608Metric::1
       (outline (polygon signal 0  -1475 -725  -1475 725  1475 725  1475 -725))
       (outline (path signal 120  -237.258 522.5  237.258 522.5))
@@ -967,21 +944,13 @@
       (keepout "" (circle In2.Cu 1100 2900 1210))
       (keepout "" (circle B.Cu 1100 2900 1210))
     )
-    (image L_0603_1608Metric
-      (outline (polygon signal 0  1475 -725  -1475 -725  -1475 725  1475 725))
-      (outline (path signal 120  -162.779 510  162.779 510))
-      (outline (path signal 120  -162.779 -510  162.779 -510))
-      (outline (path signal 100  -800 400  800 400  800 -400  -800 -400  -800 400))
-      (pin RoundRect[T]Pad_875.000000x950.000000_218.750000_um_0.000000_0 1 -787.5 0)
-      (pin RoundRect[T]Pad_875.000000x950.000000_218.750000_um_0.000000_0 2 787.5 0)
-    )
-    (image Fuse_1206_3216Metric
-      (outline (polygon signal 0  2275 -1125  -2275 -1125  -2275 1125  2275 1125))
-      (outline (path signal 120  -602.064 910  602.064 910))
-      (outline (path signal 120  -602.064 -910  602.064 -910))
-      (outline (path signal 100  -1600 800  1600 800  1600 -800  -1600 -800  -1600 800))
-      (pin RoundRect[T]Pad_1250.000000x1750.000000_250.000000_um_0.000000_0 1 -1400 0)
-      (pin RoundRect[T]Pad_1250.000000x1750.000000_250.000000_um_0.000000_0 2 1400 0)
+    (image L_0805_2012Metric
+      (outline (polygon signal 0  1745 -845  -1745 -845  -1745 845  1745 845))
+      (outline (path signal 120  -399.622 560  399.622 560))
+      (outline (path signal 120  -399.622 -560  399.622 -560))
+      (outline (path signal 100  -1000 450  1000 450  1000 -450  -1000 -450  -1000 450))
+      (pin RoundRect[T]Pad_875.000000x1200.000000_218.750000_um_0.000000_0 1 -1062.5 0)
+      (pin RoundRect[T]Pad_875.000000x1200.000000_218.750000_um_0.000000_0 2 1062.5 0)
     )
     (image "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
       (outline (polygon signal 0  1455 -805  -1455 -805  -1455 805  1455 805))
@@ -1090,14 +1059,6 @@
       (pin RoundRect[T]Pad_900.000000x950.000000_225.000000_um_0.000000_0 1 -775 0)
       (pin RoundRect[T]Pad_900.000000x950.000000_225.000000_um_0.000000_0 2 775 0)
     )
-    (image C_1206_3216Metric
-      (outline (polygon signal 0  -2295 -1145  -2295 1145  2295 1145  2295 -1145))
-      (outline (path signal 120  -711.252 910  711.252 910))
-      (outline (path signal 120  -711.252 -910  711.252 -910))
-      (outline (path signal 100  -1600 800  -1600 -800  1600 -800  1600 800  -1600 800))
-      (pin RoundRect[T]Pad_1150.000000x1800.000000_250.000000_um_0.000000_0 1 -1475 0)
-      (pin RoundRect[T]Pad_1150.000000x1800.000000_250.000000_um_0.000000_0 2 1475 0)
-    )
     (image C_0805_2012Metric::1
       (outline (polygon signal 0  -1695 -975  -1695 975  1695 975  1695 -975))
       (outline (path signal 120  -261.252 735  261.252 735))
@@ -1199,6 +1160,15 @@
             -437.5 277.797))
       (attach off)
     )
+    (padstack RoundRect[T]Pad_875.000000x1200.000000_218.750000_um_0.000000_0
+      (shape (polygon F.Cu 0  -437.5 402.797  -424.808 466.602  -376.46 538.96  -304.102 587.308
+            -240.296 599.999  240.297 600  304.102 587.308  376.46 538.96
+            424.808 466.602  437.499 402.796  437.5 -402.797  424.808 -466.602
+            376.46 -538.96  304.102 -587.308  240.296 -599.999  -240.297 -600
+            -304.102 -587.308  -376.46 -538.96  -424.808 -466.602  -437.499 -402.796
+            -437.5 402.797))
+      (attach off)
+    )
     (padstack RoundRect[T]Pad_900.000000x950.000000_225.000000_um_0.000000_0
       (shape (polygon F.Cu 0  -450 272.16  -436.945 337.791  -387.216 412.216  -312.791 461.945
             -247.16 475  247.16 475  312.791 461.945  387.216 412.216  436.945 337.791
@@ -1215,20 +1185,12 @@
             -430.24 -655.24  -485.495 -572.545  -500 -499.624  -500 499.624))
       (attach off)
     )
-    (padstack RoundRect[T]Pad_1150.000000x1800.000000_250.000000_um_0.000000_0
-      (shape (polygon F.Cu 0  -575 674.624  -560.495 747.545  -505.24 830.24  -422.545 885.495
-            -349.624 900  349.624 900  422.545 885.495  505.24 830.24  560.495 747.545
-            575 674.624  575 -674.624  560.495 -747.545  505.24 -830.24
-            422.545 -885.495  349.624 -900  -349.624 -900  -422.545 -885.495
-            -505.24 -830.24  -560.495 -747.545  -575 -674.624  -575 674.624))
-      (attach off)
-    )
-    (padstack RoundRect[T]Pad_1250.000000x1750.000000_250.000000_um_0.000000_0
-      (shape (polygon F.Cu 0  -625 649.624  -610.495 722.545  -555.24 805.24  -472.545 860.495
-            -399.624 875  399.624 875  472.545 860.495  555.24 805.24  610.495 722.545
-            625 649.624  625 -649.624  610.495 -722.545  555.24 -805.24
-            472.545 -860.495  399.624 -875  -399.624 -875  -472.545 -860.495
-            -555.24 -805.24  -610.495 -722.545  -625 -649.624  -625 649.624))
+    (padstack RoundRect[T]Pad_1125.000000x1750.000000_250.000000_um_0.000000_0
+      (shape (polygon F.Cu 0  -562.5 649.624  -547.995 722.545  -492.74 805.24  -410.045 860.495
+            -337.124 875  337.124 875  410.045 860.495  492.74 805.24  547.995 722.545
+            562.5 649.624  562.5 -649.624  547.995 -722.545  492.74 -805.24
+            410.045 -860.495  337.124 -875  -337.124 -875  -410.045 -860.495
+            -492.74 -805.24  -547.995 -722.545  -562.5 -649.624  -562.5 649.624))
       (attach off)
     )
     (padstack RoundRect[T]Pad_1475.000000x600.000000_150.000000_um_0.000000_0
@@ -1270,14 +1232,6 @@
     )
     (padstack Rect[T]Pad_4200.000000x4200.000000_um
       (shape (rect F.Cu -2100 -2100 2100 2100))
-      (attach off)
-    )
-    (padstack Rect[T]Pad_490.000000x1157.000000_um
-      (shape (rect F.Cu -245 -578.5 245 578.5))
-      (attach off)
-    )
-    (padstack Rect[T]Pad_490.000000x1175.000000_um
-      (shape (rect F.Cu -245 -587.5 245 587.5))
       (attach off)
     )
     (padstack Rect[T]Pad_532.000000x1072.000000_um
@@ -1340,6 +1294,254 @@
     )
   )
   (network
+    (net /ESP32_SD_PS2/VGA_G0
+      (pins U4-30 R24-1)
+    )
+    (net "Net-(C26-Pad1)"
+      (pins R25-1 R24-2 R23-2 C26-1)
+    )
+    (net "Net-(C28-Pad1)"
+      (pins R31-2 C30-1 C29-1 C28-1)
+    )
+    (net /Video_Audio_HDMI/AUD_ALIN
+      (pins U5-30 C29-2)
+    )
+    (net +3V3_DIG
+      (pins U5-36 U5-11 U5-5 U5-24 U4-2 U3-7 U3-10 U2-3 U1-2 U1-2@1 R9-1 R8-1 R7-1
+        R33-1 R32-1 R3-1 R15-1 R14-1 R13-1 R12-1 R11-1 R10-1 J2-4 FB1-1 C9-1 C6-1
+        C5-1 C34-1 C33-1 C32-1 C31-1 C24-1 C23-1 C22-1 C21-1 C19-1 C18-1 C10-1)
+    )
+    (net /ESP32_SD_PS2/ESP_IO0
+      (pins U4-25 SW2-1 SW2-2 R8-2 Q2-3)
+    )
+    (net +1V8_ANA
+      (pins U5-42 U5-46 U5-1 U5-16 U5-21 FB2-2 C43-1 C42-1 C41-1 C40-1 C14-1 C13-1)
+    )
+    (net GND
+      (pins Y1-2 Y1-4 U6-18 U5-49 U5-41 U5-45 U5-27 U5-6 U5-2 U4-1 U4-15 U4-38 U4-39
+        U4-39@1 U4-39@2 U4-39@3 U4-39@4 U4-39@5 U4-39@6 U4-39@7 U4-39@8 U3-3 U3-11
+        U2-1 U1-1 SW3-3 SW3-4 SW2-3 SW2-4 SW1-3 SW1-4 R38-2 R34-2 R28-2 R25-2 R22-2
+        R2-2 R1-2 LED1-1 J6-3 J5-8 J5-5 J5-2 J5-11 J5-17 J5-20 J5-21 J5-22 J5-23 J4-4
+        J4-5 J4-6 J3-4 J3-5 J3-6 J2-6 J2-10 J2-11 J2-13 J2-12 J1-A1B12 J1-B1A12 J1-2
+        J1-1 J1-4 J1-3 D6-2 D5-2 D4-8 D4-3 D3-8 D3-3 C9-2 C8-2 C7-2 C6-2 C55-2 C54-2
+        C53-2 C52-2 C5-2 C49-2 C48-2 C47-2 C46-2 C45-2 C44-2 C43-2 C42-2 C41-2 C40-2
+        C4-2 C39-2 C38-2 C37-2 C36-2 C35-2 C34-2 C33-2 C32-2 C31-2 C3-2 C28-2 C24-2
+        C23-2 C22-2 C21-2 C20-2 C2-2 C19-2 C18-2 C15-2 C14-2 C13-2 C12-2 C11-2 C10-2
+        C1-2)
+    )
+    (net /ESP32_SD_PS2/USB0_DP
+      (pins U6-31 J6-1 J3-3 D5-1 D5-6)
+    )
+    (net /ESP32_SD_PS2/USB0_DM
+      (pins U6-32 J6-2 J3-2 D5-3 D5-4)
+    )
+    (net /ESP32_SD_PS2/VBUS_USB0
+      (pins J3-1 FB3-2 D5-5 C54-1 C52-1)
+    )
+    (net /ESP32_SD_PS2/CH559_KB_DATA
+      (pins U6-37 R43-1)
+    )
+    (net /ESP32_SD_PS2/KB_DATA_3V3
+      (pins U4-8 R43-2 R13-2)
+    )
+    (net /ESP32_SD_PS2/VGA_B0
+      (pins U4-26 R27-1)
+    )
+    (net "Net-(C27-Pad1)"
+      (pins R28-1 R27-2 R26-2 C27-1)
+    )
+    (net /ESP32_SD_PS2/VBUS_USB1
+      (pins J4-1 FB4-2 D6-5 C55-1 C53-1)
+    )
+    (net +5V_SYS
+      (pins U6-41 U1-3 FB4-1 FB3-1 D2-2 D1-1 C48-1 C47-1 C4-1 C3-1 C2-1 C1-1)
+    )
+    (net +1V8
+      (pins U5-7 U2-2 U2-2@1 FB2-1 C39-1 C12-1 C11-1)
+    )
+    (net /Video_Audio_HDMI/XTALI
+      (pins Y1-1 U5-25 C45-1)
+    )
+    (net /ESP32_SD_PS2/VGA_R1
+      (pins U4-36 R20-1)
+    )
+    (net "Net-(C25-Pad1)"
+      (pins R22-1 R21-2 R20-2 C25-1)
+    )
+    (net /Video_Audio_HDMI/TMDS_D2+
+      (pins U5-23 J5-1 D3-10 D3-1)
+    )
+    (net "/Video_Audio_HDMI/TMDS_D2-"
+      (pins U5-22 J5-3 D3-9 D3-2)
+    )
+    (net /Video_Audio_HDMI/TMDS_D1+
+      (pins U5-20 J5-4 D3-7 D3-4)
+    )
+    (net "/Video_Audio_HDMI/TMDS_D1-"
+      (pins U5-19 J5-6 D3-6 D3-5)
+    )
+    (net /Video_Audio_HDMI/TMDS_D0+
+      (pins U5-18 J5-7 D4-10 D4-1)
+    )
+    (net "/Video_Audio_HDMI/TMDS_D0-"
+      (pins U5-17 J5-9 D4-9 D4-2)
+    )
+    (net /Video_Audio_HDMI/TMDS_CLK+
+      (pins U5-15 J5-10 D4-7 D4-4)
+    )
+    (net "/Video_Audio_HDMI/TMDS_CLK-"
+      (pins U5-14 J5-12 D4-6 D4-5)
+    )
+    (net "unconnected-(J5-CEC-Pad13)"
+      (pins J5-13)
+    )
+    (net "unconnected-(J5-Reserved(N.C.)-Pad14)"
+      (pins J5-14)
+    )
+    (net /Video_Audio_HDMI/HDMI_DDC_SCL
+      (pins U5-10 R35-2 J5-15)
+    )
+    (net /Video_Audio_HDMI/HDMI_DDC_SDA
+      (pins U5-9 R36-2 J5-16)
+    )
+    (net +5V_HDMI
+      (pins R36-1 R35-1 J5-18 D2-1 C15-1)
+    )
+    (net "Net-(J5-HotPlugDetect)"
+      (pins R38-1 R37-2 J5-19)
+    )
+    (net +3V3_ANA
+      (pins U5-38 U5-39 U5-43 U5-47 U5-12 FB1-2 C8-1 C7-1 C38-1 C37-1 C36-1 C35-1)
+    )
+    (net "Net-(U3-TXD)"
+      (pins U3-8 R4-1)
+    )
+    (net /ESP32_SD_PS2/UART_RXD0
+      (pins U4-34 R4-2)
+    )
+    (net /ESP32_SD_PS2/MS_DATA_3V3
+      (pins U4-12 R45-2 R15-2)
+    )
+    (net /ESP32_SD_PS2/ESP_EN
+      (pins U4-3 SW1-1 SW1-2 R7-2 Q1-3 C20-1)
+    )
+    (net VBUS
+      (pins R48-1 J1-B4A9 J1-A4B9)
+    )
+    (net "Net-(J1-CC1)"
+      (pins R1-1 J1-A5)
+    )
+    (net /Power_USB/USB_DP
+      (pins U3-1 J1-A6 J1-B6)
+    )
+    (net /Power_USB/USB_DN
+      (pins U3-2 J1-B7 J1-A7)
+    )
+    (net "unconnected-(J1-SBU1-PadA8)"
+      (pins J1-A8)
+    )
+    (net "Net-(J1-CC2)"
+      (pins R2-1 J1-B5)
+    )
+    (net "unconnected-(J1-SBU2-PadB8)"
+      (pins J1-B8)
+    )
+    (net /Video_Audio_HDMI/AUD_ARIN
+      (pins U5-33 C30-2)
+    )
+    (net /ESP32_SD_PS2/CH559_MS_CLK
+      (pins U6-13 R44-1)
+    )
+    (net /ESP32_SD_PS2/MS_CLK_3V3
+      (pins U4-11 R44-2 R14-2)
+    )
+    (net /ESP32_SD_PS2/USB1_DM
+      (pins U6-30 J4-2 D6-3 D6-4)
+    )
+    (net /ESP32_SD_PS2/USB1_DP
+      (pins U6-29 J4-3 D6-1 D6-6)
+    )
+    (net /ESP32_SD_PS2/VGA_VSYNC
+      (pins U4-23 R30-1)
+    )
+    (net /Video_Audio_HDMI/HDMI_VSIN
+      (pins U5-35 R30-2)
+    )
+    (net "unconnected-(U5-NC-Pad3)"
+      (pins U5-3)
+    )
+    (net "unconnected-(U5-MCUSEL-Pad4)"
+      (pins U5-4)
+    )
+    (net /Video_Audio_HDMI/MS_HPD
+      (pins U5-8 R37-1)
+    )
+    (net "Net-(U5-SWREF)"
+      (pins U5-13 R34-1)
+    )
+    (net /Video_Audio_HDMI/XTALO
+      (pins Y1-3 U5-26 C46-1)
+    )
+    (net /Video_Audio_HDMI/MS_SCL
+      (pins U5-28 R32-2)
+    )
+    (net /Video_Audio_HDMI/MS_SDA
+      (pins U5-29 R33-2)
+    )
+    (net "unconnected-(U5-NC-Pad31)"
+      (pins U5-31)
+    )
+    (net "unconnected-(U5-NC-Pad32)"
+      (pins U5-32)
+    )
+    (net /Video_Audio_HDMI/HDMI_HSIN
+      (pins U5-34 R29-2)
+    )
+    (net "Net-(U5-VREF)"
+      (pins U5-37 C44-1)
+    )
+    (net /Video_Audio_HDMI/DAC_BIN
+      (pins U5-40 C27-2)
+    )
+    (net /Video_Audio_HDMI/DAC_GIN
+      (pins U5-44 C26-2)
+    )
+    (net /Video_Audio_HDMI/DAC_RIN
+      (pins U5-48 C25-2)
+    )
+    (net /ESP32_SD_PS2/CH559_V33
+      (pins U6-42 R41-1 C49-1)
+    )
+    (net "Net-(Q1-B)"
+      (pins R5-2 Q1-1)
+    )
+    (net /Power_USB/USB_RTS
+      (pins U3-6 R6-1 Q1-2)
+    )
+    (net "Net-(LED1-A)"
+      (pins R3-2 LED1-2)
+    )
+    (net /ESP32_SD_PS2/VGA_G1
+      (pins U4-31 R23-1)
+    )
+    (net /ESP32_SD_PS2/VGA_HSYNC
+      (pins U4-37 R29-1)
+    )
+    (net /ESP32_SD_PS2/SD_MISO
+      (pins U4-24 R11-2 J2-7)
+    )
+    (net /ESP32_SD_PS2/CH559_BOOT
+      (pins U6-16 SW3-1 SW3-2 R41-2)
+    )
+    (net /ESP32_SD_PS2/CH559_KB_CLK
+      (pins U6-35 R42-1)
+    )
+    (net /ESP32_SD_PS2/KB_CLK_3V3
+      (pins U4-9 R42-2 R12-2)
+    )
+    (net "Net-(Q2-B)"
+      (pins R6-2 Q2-1)
+    )
     (net "unconnected-(U6-P1.6{slash}AIN6{slash}MISO-Pad1)"
       (pins U6-1)
     )
@@ -1376,32 +1578,14 @@
     (net "unconnected-(U6-P3.6{slash}WR-Pad12)"
       (pins U6-12)
     )
-    (net /ESP32_SD_PS2/CH559_MS_CLK
-      (pins U6-13 R44-1)
-    )
     (net /ESP32_SD_PS2/CH559_MS_DATA
       (pins U6-14 R45-1)
     )
     (net "unconnected-(U6-P4.2{slash}PWM3_{slash}CAP3_{slash}A2-Pad15)"
       (pins U6-15)
     )
-    (net /ESP32_SD_PS2/CH559_BOOT
-      (pins U6-16 SW3-1 SW3-2 R41-2)
-    )
     (net "unconnected-(U6-P4.7{slash}XO{slash}SCK_-Pad17)"
       (pins U6-17)
-    )
-    (net GND
-      (pins Y1-2 Y1-4 U8-2 U7-2 U6-18 U5-49 U5-41 U5-45 U5-27 U5-6 U5-2 U4-1 U4-15
-        U4-38 U4-39 U4-39@1 U4-39@2 U4-39@3 U4-39@4 U4-39@5 U4-39@6 U4-39@7 U4-39@8
-        U3-3 U3-11 U2-1 U1-1 SW3-3 SW3-4 SW2-3 SW2-4 SW1-3 SW1-4 R40-2 R39-2 R38-2
-        R34-2 R28-2 R25-2 R22-2 R2-2 R1-2 LED1-1 J6-3 J5-8 J5-5 J5-2 J5-11 J5-17 J5-20
-        J5-21 J5-22 J5-23 J4-4 J4-5 J4-6 J3-4 J3-5 J3-6 J2-6 J2-10 J2-11 J2-13 J2-12
-        J1-A1B12 J1-B1A12 J1-2 J1-1 J1-4 J1-3 D6-2 D5-2 D4-8 D4-3 D3-8 D3-3 C9-2 C8-2
-        C7-2 C6-2 C55-2 C54-2 C53-2 C52-2 C51-2 C50-2 C5-2 C49-2 C48-2 C47-2 C46-2
-        C45-2 C44-2 C43-2 C42-2 C41-2 C40-2 C4-2 C39-2 C38-2 C37-2 C36-2 C35-2 C34-2
-        C33-2 C32-2 C31-2 C3-2 C28-2 C24-2 C23-2 C22-2 C21-2 C20-2 C2-2 C19-2 C18-2
-        C15-2 C14-2 C13-2 C12-2 C11-2 C10-2 C1-2)
     )
     (net "unconnected-(U6-P4.1{slash}A1-Pad19)"
       (pins U6-19)
@@ -1433,32 +1617,14 @@
     (net "unconnected-(U6-P2.7{slash}TXD1{slash}DA7{slash}A15-Pad28)"
       (pins U6-28)
     )
-    (net /ESP32_SD_PS2/USB1_DP
-      (pins U6-29 J4-3 D6-1 D6-6)
-    )
-    (net /ESP32_SD_PS2/USB1_DM
-      (pins U6-30 J4-2 D6-3 D6-4)
-    )
-    (net /ESP32_SD_PS2/USB0_DP
-      (pins U6-31 J6-1 J3-3 D5-1 D5-6)
-    )
-    (net /ESP32_SD_PS2/USB0_DM
-      (pins U6-32 J6-2 J3-2 D5-3 D5-4)
-    )
     (net "unconnected-(U6-P0.7{slash}AD7{slash}UDCD-Pad33)"
       (pins U6-33)
     )
     (net "unconnected-(U6-P0.6{slash}AD6{slash}URI-Pad34)"
       (pins U6-34)
     )
-    (net /ESP32_SD_PS2/CH559_KB_CLK
-      (pins U6-35 R42-1)
-    )
     (net "unconnected-(U6-P0.4{slash}AD4{slash}UCTS-Pad36)"
       (pins U6-36)
-    )
-    (net /ESP32_SD_PS2/CH559_KB_DATA
-      (pins U6-37 R43-1)
     )
     (net "unconnected-(U6-P0.2{slash}AD2{slash}RXD_-Pad38)"
       (pins U6-38)
@@ -1468,13 +1634,6 @@
     )
     (net "unconnected-(U6-P0.0{slash}AD0{slash}UDTR-Pad40)"
       (pins U6-40)
-    )
-    (net +5V_SYS
-      (pins U8-5 U7-5 U6-41 U1-3 R47-1 R46-1 D2-2 D1-1 C51-1 C50-1 C48-1 C47-1 C4-1
-        C3-1 C2-1 C1-1)
-    )
-    (net /ESP32_SD_PS2/CH559_V33
-      (pins U6-42 R41-1 C49-1)
     )
     (net "unconnected-(U6-P1.0{slash}AIN0{slash}T2{slash}CAP1-Pad43)"
       (pins U6-43)
@@ -1494,257 +1653,6 @@
     (net "unconnected-(U6-P1.5{slash}AIN5{slash}MOSI-Pad48)"
       (pins U6-48)
     )
-    (net "Net-(U7-ISET)"
-      (pins U7-3 R39-1)
-    )
-    (net "Net-(C27-Pad1)"
-      (pins R28-1 R27-2 R26-2 C27-1)
-    )
-    (net +3V3_DIG
-      (pins U5-36 U5-11 U5-5 U5-24 U4-2 U3-7 U3-10 U2-3 U1-2 U1-2@1 R9-1 R8-1 R7-1
-        R33-1 R32-1 R3-1 R15-1 R14-1 R13-1 R12-1 R11-1 R10-1 J2-4 FB1-1 C9-1 C6-1
-        C5-1 C34-1 C33-1 C32-1 C31-1 C24-1 C23-1 C22-1 C21-1 C19-1 C18-1 C10-1)
-    )
-    (net +3V3_ANA
-      (pins U5-38 U5-39 U5-43 U5-47 U5-12 FB1-2 C8-1 C7-1 C38-1 C37-1 C36-1 C35-1)
-    )
-    (net /Video_Audio_HDMI/XTALO
-      (pins Y1-3 U5-26 C46-1)
-    )
-    (net /ESP32_SD_PS2/VBUS_USB0
-      (pins U7-1 J3-1 D5-5 C54-1 C52-1)
-    )
-    (net +1V8_ANA
-      (pins U5-42 U5-46 U5-1 U5-16 U5-21 FB2-2 C43-1 C42-1 C41-1 C40-1 C14-1 C13-1)
-    )
-    (net "Net-(C25-Pad1)"
-      (pins R22-1 R21-2 R20-2 C25-1)
-    )
-    (net /ESP32_SD_PS2/SD_CS
-      (pins U4-16 R9-2 J2-2)
-    )
-    (net +1V8
-      (pins U5-7 U2-2 U2-2@1 FB2-1 C39-1 C12-1 C11-1)
-    )
-    (net "Net-(U5-VREF)"
-      (pins U5-37 C44-1)
-    )
-    (net +5V_HDMI
-      (pins R36-1 R35-1 J5-18 D2-1 C15-1)
-    )
-    (net /Video_Audio_HDMI/HDMI_DDC_SCL
-      (pins U5-10 R35-2 J5-15)
-    )
-    (net "Net-(LED1-A)"
-      (pins R3-2 LED1-2)
-    )
-    (net "Net-(U5-SWREF)"
-      (pins U5-13 R34-1)
-    )
-    (net /Video_Audio_HDMI/MS_HPD
-      (pins U5-8 R37-1)
-    )
-    (net "Net-(J5-HotPlugDetect)"
-      (pins R38-1 R37-2 J5-19)
-    )
-    (net /ESP32_SD_PS2/VGA_B0
-      (pins U4-26 R27-1)
-    )
-    (net /ESP32_SD_PS2/VBUS_USB1
-      (pins U8-1 J4-1 D6-5 C55-1 C53-1)
-    )
-    (net "Net-(C28-Pad1)"
-      (pins R31-2 C30-1 C29-1 C28-1)
-    )
-    (net /Video_Audio_HDMI/HDMI_DDC_SDA
-      (pins U5-9 R36-2 J5-16)
-    )
-    (net /Video_Audio_HDMI/AUD_ARIN
-      (pins U5-33 C30-2)
-    )
-    (net /ESP32_SD_PS2/VGA_VSYNC
-      (pins U4-23 R30-1)
-    )
-    (net /Video_Audio_HDMI/HDMI_VSIN
-      (pins U5-35 R30-2)
-    )
-    (net /Power_USB/USB_RTS
-      (pins U3-6 R6-1 Q1-2)
-    )
-    (net "Net-(Q2-B)"
-      (pins R6-2 Q2-1)
-    )
-    (net /ESP32_SD_PS2/MS_DATA_3V3
-      (pins U4-12 R45-2 R15-2)
-    )
-    (net "Net-(C26-Pad1)"
-      (pins R25-1 R24-2 R23-2 C26-1)
-    )
-    (net "Net-(U3-TXD)"
-      (pins U3-8 R4-1)
-    )
-    (net /ESP32_SD_PS2/UART_RXD0
-      (pins U4-34 R4-2)
-    )
-    (net /ESP32_SD_PS2/SD_CLK
-      (pins U4-13 R10-2 J2-5)
-    )
-    (net /Video_Audio_HDMI/XTALI
-      (pins Y1-1 U5-25 C45-1)
-    )
-    (net /Video_Audio_HDMI/DAC_RIN
-      (pins U5-48 C25-2)
-    )
-    (net /ESP32_SD_PS2/SD_MISO
-      (pins U4-24 R11-2 J2-7)
-    )
-    (net /ESP32_SD_PS2/ESP_IO0
-      (pins U4-25 SW2-1 SW2-2 R8-2 Q2-3)
-    )
-    (net /ESP32_SD_PS2/VGA_HSYNC
-      (pins U4-37 R29-1)
-    )
-    (net /Video_Audio_HDMI/HDMI_HSIN
-      (pins U5-34 R29-2)
-    )
-    (net /Power_USB/USB_DTR
-      (pins U3-4 R5-1 Q2-2)
-    )
-    (net "Net-(Q1-B)"
-      (pins R5-2 Q1-1)
-    )
-    (net /Power_USB/USB_DP
-      (pins U3-1 J1-A6 J1-B6)
-    )
-    (net /Power_USB/USB_DN
-      (pins U3-2 J1-B7 J1-A7)
-    )
-    (net "unconnected-(U3-~{CTS}-Pad5)"
-      (pins U3-5)
-    )
-    (net /ESP32_SD_PS2/UART_TXD0
-      (pins U4-35 U3-9)
-    )
-    (net /ESP32_SD_PS2/VGA_G0
-      (pins U4-30 R24-1)
-    )
-    (net /ESP32_SD_PS2/MS_CLK_3V3
-      (pins U4-11 R44-2 R14-2)
-    )
-    (net /ESP32_SD_PS2/ESP_EN
-      (pins U4-3 SW1-1 SW1-2 R7-2 Q1-3 C20-1)
-    )
-    (net /ESP32_SD_PS2/VGA_R1
-      (pins U4-36 R20-1)
-    )
-    (net /Video_Audio_HDMI/TMDS_D2+
-      (pins U5-23 J5-1 D3-10 D3-1)
-    )
-    (net "/Video_Audio_HDMI/TMDS_D2-"
-      (pins U5-22 J5-3 D3-9 D3-2)
-    )
-    (net /Video_Audio_HDMI/TMDS_D1+
-      (pins U5-20 J5-4 D3-7 D3-4)
-    )
-    (net "/Video_Audio_HDMI/TMDS_D1-"
-      (pins U5-19 J5-6 D3-6 D3-5)
-    )
-    (net "Net-(U8-ISET)"
-      (pins U8-3 R40-1)
-    )
-    (net /ESP32_SD_PS2/VGA_G1
-      (pins U4-31 R23-1)
-    )
-    (net "Net-(J1-CC1)"
-      (pins R1-1 J1-A5)
-    )
-    (net VBUS
-      (pins J1-B4A9 J1-A4B9 F1-1)
-    )
-    (net "Net-(D1-A)"
-      (pins F1-2 D1-2)
-    )
-    (net /ESP32_SD_PS2/KB_CLK_3V3
-      (pins U4-9 R42-2 R12-2)
-    )
-    (net /ESP32_SD_PS2/VGA_B1
-      (pins U4-29 R26-1)
-    )
-    (net /Video_Audio_HDMI/TMDS_D0+
-      (pins U5-18 J5-7 D4-10 D4-1)
-    )
-    (net "/Video_Audio_HDMI/TMDS_D0-"
-      (pins U5-17 J5-9 D4-9 D4-2)
-    )
-    (net /Video_Audio_HDMI/TMDS_CLK+
-      (pins U5-15 J5-10 D4-7 D4-4)
-    )
-    (net "/Video_Audio_HDMI/TMDS_CLK-"
-      (pins U5-14 J5-12 D4-6 D4-5)
-    )
-    (net /ESP32_SD_PS2/KB_DATA_3V3
-      (pins U4-8 R43-2 R13-2)
-    )
-    (net /ESP32_SD_PS2/AUDIO_OUT
-      (pins U4-10 R31-1)
-    )
-    (net /Video_Audio_HDMI/MS_SCL
-      (pins U5-28 R32-2)
-    )
-    (net "unconnected-(J2-DAT2-Pad1)"
-      (pins J2-1)
-    )
-    (net /ESP32_SD_PS2/SD_MOSI
-      (pins U4-14 J2-3)
-    )
-    (net "unconnected-(J2-DAT1-Pad8)"
-      (pins J2-8)
-    )
-    (net "unconnected-(J2-CD-Pad9)"
-      (pins J2-9)
-    )
-    (net "unconnected-(U5-NC-Pad3)"
-      (pins U5-3)
-    )
-    (net "unconnected-(U5-MCUSEL-Pad4)"
-      (pins U5-4)
-    )
-    (net /Video_Audio_HDMI/MS_SDA
-      (pins U5-29 R33-2)
-    )
-    (net /Video_Audio_HDMI/AUD_ALIN
-      (pins U5-30 C29-2)
-    )
-    (net "unconnected-(U5-NC-Pad31)"
-      (pins U5-31)
-    )
-    (net "unconnected-(U5-NC-Pad32)"
-      (pins U5-32)
-    )
-    (net /Video_Audio_HDMI/DAC_BIN
-      (pins U5-40 C27-2)
-    )
-    (net /Video_Audio_HDMI/DAC_GIN
-      (pins U5-44 C26-2)
-    )
-    (net "unconnected-(J5-CEC-Pad13)"
-      (pins J5-13)
-    )
-    (net "unconnected-(J5-Reserved(N.C.)-Pad14)"
-      (pins J5-14)
-    )
-    (net /ESP32_SD_PS2/VGA_R0
-      (pins U4-33 R21-1)
-    )
-    (net "unconnected-(J1-SBU1-PadA8)"
-      (pins J1-A8)
-    )
-    (net "Net-(J1-CC2)"
-      (pins R2-1 J1-B5)
-    )
-    (net "unconnected-(J1-SBU2-PadB8)"
-      (pins J1-B8)
-    )
     (net "unconnected-(U4-SENSOR_VP-Pad4)"
       (pins U4-4)
     )
@@ -1756,6 +1664,18 @@
     )
     (net "unconnected-(U4-IO35-Pad7)"
       (pins U4-7)
+    )
+    (net /ESP32_SD_PS2/AUDIO_OUT
+      (pins U4-10 R31-1)
+    )
+    (net /ESP32_SD_PS2/SD_CLK
+      (pins U4-13 R10-2 J2-5)
+    )
+    (net /ESP32_SD_PS2/SD_MOSI
+      (pins U4-14 J2-3)
+    )
+    (net /ESP32_SD_PS2/SD_CS
+      (pins U4-16 R9-2 J2-2)
     )
     (net "unconnected-(U4-NC-Pad17)"
       (pins U4-17)
@@ -1781,14 +1701,35 @@
     (net "unconnected-(U4-NC-Pad28)"
       (pins U4-28)
     )
+    (net /ESP32_SD_PS2/VGA_B1
+      (pins U4-29 R26-1)
+    )
     (net "unconnected-(U4-NC-Pad32)"
       (pins U4-32)
     )
-    (net "Net-(U7-EN)"
-      (pins U7-4 R46-2)
+    (net /ESP32_SD_PS2/VGA_R0
+      (pins U4-33 R21-1)
     )
-    (net "Net-(U8-EN)"
-      (pins U8-4 R47-2)
+    (net /ESP32_SD_PS2/UART_TXD0
+      (pins U4-35 U3-9)
+    )
+    (net /Power_USB/USB_DTR
+      (pins U3-4 R5-1 Q2-2)
+    )
+    (net "unconnected-(U3-~{CTS}-Pad5)"
+      (pins U3-5)
+    )
+    (net "unconnected-(J2-DAT2-Pad1)"
+      (pins J2-1)
+    )
+    (net "unconnected-(J2-DAT1-Pad8)"
+      (pins J2-8)
+    )
+    (net "unconnected-(J2-CD-Pad9)"
+      (pins J2-9)
+    )
+    (net /Power_USB/VBUS_FUSED
+      (pins R48-2 D1-2)
     )
     (class kicad_default /ESP32_SD_PS2/AUDIO_OUT /ESP32_SD_PS2/CH559_BOOT
       /ESP32_SD_PS2/CH559_KB_CLK /ESP32_SD_PS2/CH559_KB_DATA /ESP32_SD_PS2/CH559_MS_CLK
@@ -1801,27 +1742,27 @@
       /ESP32_SD_PS2/VBUS_USB1 /ESP32_SD_PS2/VGA_B0 /ESP32_SD_PS2/VGA_B1 /ESP32_SD_PS2/VGA_G0
       /ESP32_SD_PS2/VGA_G1 /ESP32_SD_PS2/VGA_HSYNC /ESP32_SD_PS2/VGA_R0 /ESP32_SD_PS2/VGA_R1
       /ESP32_SD_PS2/VGA_VSYNC /Power_USB/USB_DN /Power_USB/USB_DP /Power_USB/USB_DTR
-      /Power_USB/USB_RTS /Video_Audio_HDMI/AUD_ALIN /Video_Audio_HDMI/AUD_ARIN
-      /Video_Audio_HDMI/DAC_BIN /Video_Audio_HDMI/DAC_GIN /Video_Audio_HDMI/DAC_RIN
-      /Video_Audio_HDMI/HDMI_DDC_SCL /Video_Audio_HDMI/HDMI_DDC_SDA /Video_Audio_HDMI/HDMI_HSIN
-      /Video_Audio_HDMI/HDMI_VSIN /Video_Audio_HDMI/MS_HPD /Video_Audio_HDMI/MS_SCL
-      /Video_Audio_HDMI/MS_SDA /Video_Audio_HDMI/TMDS_CLK+ "/Video_Audio_HDMI/TMDS_CLK-"
-      /Video_Audio_HDMI/TMDS_D0+ "/Video_Audio_HDMI/TMDS_D0-" /Video_Audio_HDMI/TMDS_D1+
-      "/Video_Audio_HDMI/TMDS_D1-" /Video_Audio_HDMI/TMDS_D2+ "/Video_Audio_HDMI/TMDS_D2-"
-      /Video_Audio_HDMI/XTALI /Video_Audio_HDMI/XTALO "Net-(C25-Pad1)" "Net-(C26-Pad1)"
-      "Net-(C27-Pad1)" "Net-(C28-Pad1)" "Net-(D1-A)" "Net-(J1-CC1)" "Net-(J1-CC2)"
-      "Net-(J5-HotPlugDetect)" "Net-(LED1-A)" "Net-(Q1-B)" "Net-(Q2-B)" "Net-(U3-TXD)"
-      "Net-(U5-SWREF)" "Net-(U5-VREF)" "Net-(U7-EN)" "Net-(U7-ISET)" "Net-(U8-EN)"
-      "Net-(U8-ISET)" "unconnected-(J1-SBU1-PadA8)" "unconnected-(J1-SBU2-PadB8)"
-      "unconnected-(J2-CD-Pad9)" "unconnected-(J2-DAT1-Pad8)" "unconnected-(J2-DAT2-Pad1)"
-      "unconnected-(J5-CEC-Pad13)" "unconnected-(J5-Reserved(N.C.)-Pad14)"
-      "unconnected-(U3-~{CTS}-Pad5)" "unconnected-(U4-IO34-Pad6)" "unconnected-(U4-IO35-Pad7)"
-      "unconnected-(U4-NC-Pad17)" "unconnected-(U4-NC-Pad18)" "unconnected-(U4-NC-Pad19)"
-      "unconnected-(U4-NC-Pad20)" "unconnected-(U4-NC-Pad21)" "unconnected-(U4-NC-Pad22)"
-      "unconnected-(U4-NC-Pad27)" "unconnected-(U4-NC-Pad28)" "unconnected-(U4-NC-Pad32)"
-      "unconnected-(U4-SENSOR_VN-Pad5)" "unconnected-(U4-SENSOR_VP-Pad4)"
-      "unconnected-(U5-MCUSEL-Pad4)" "unconnected-(U5-NC-Pad3)" "unconnected-(U5-NC-Pad31)"
-      "unconnected-(U5-NC-Pad32)" "unconnected-(U6-P0.0{slash}AD0{slash}UDTR-Pad40)"
+      /Power_USB/USB_RTS /Power_USB/VBUS_FUSED /Video_Audio_HDMI/AUD_ALIN
+      /Video_Audio_HDMI/AUD_ARIN /Video_Audio_HDMI/DAC_BIN /Video_Audio_HDMI/DAC_GIN
+      /Video_Audio_HDMI/DAC_RIN /Video_Audio_HDMI/HDMI_DDC_SCL /Video_Audio_HDMI/HDMI_DDC_SDA
+      /Video_Audio_HDMI/HDMI_HSIN /Video_Audio_HDMI/HDMI_VSIN /Video_Audio_HDMI/MS_HPD
+      /Video_Audio_HDMI/MS_SCL /Video_Audio_HDMI/MS_SDA /Video_Audio_HDMI/TMDS_CLK+
+      "/Video_Audio_HDMI/TMDS_CLK-" /Video_Audio_HDMI/TMDS_D0+ "/Video_Audio_HDMI/TMDS_D0-"
+      /Video_Audio_HDMI/TMDS_D1+ "/Video_Audio_HDMI/TMDS_D1-" /Video_Audio_HDMI/TMDS_D2+
+      "/Video_Audio_HDMI/TMDS_D2-" /Video_Audio_HDMI/XTALI /Video_Audio_HDMI/XTALO
+      "Net-(C25-Pad1)" "Net-(C26-Pad1)" "Net-(C27-Pad1)" "Net-(C28-Pad1)"
+      "Net-(D1-A)" "Net-(J1-CC1)" "Net-(J1-CC2)" "Net-(J5-HotPlugDetect)"
+      "Net-(LED1-A)" "Net-(Q1-B)" "Net-(Q2-B)" "Net-(U3-TXD)" "Net-(U5-SWREF)"
+      "Net-(U5-VREF)" "Net-(U7-EN)" "Net-(U7-ISET)" "Net-(U8-EN)" "Net-(U8-ISET)"
+      "unconnected-(J1-SBU1-PadA8)" "unconnected-(J1-SBU2-PadB8)" "unconnected-(J2-CD-Pad9)"
+      "unconnected-(J2-DAT1-Pad8)" "unconnected-(J2-DAT2-Pad1)" "unconnected-(J5-CEC-Pad13)"
+      "unconnected-(J5-Reserved(N.C.)-Pad14)" "unconnected-(U3-~{CTS}-Pad5)"
+      "unconnected-(U4-IO34-Pad6)" "unconnected-(U4-IO35-Pad7)" "unconnected-(U4-NC-Pad17)"
+      "unconnected-(U4-NC-Pad18)" "unconnected-(U4-NC-Pad19)" "unconnected-(U4-NC-Pad20)"
+      "unconnected-(U4-NC-Pad21)" "unconnected-(U4-NC-Pad22)" "unconnected-(U4-NC-Pad27)"
+      "unconnected-(U4-NC-Pad28)" "unconnected-(U4-NC-Pad32)" "unconnected-(U4-SENSOR_VN-Pad5)"
+      "unconnected-(U4-SENSOR_VP-Pad4)" "unconnected-(U5-MCUSEL-Pad4)" "unconnected-(U5-NC-Pad3)"
+      "unconnected-(U5-NC-Pad31)" "unconnected-(U5-NC-Pad32)" "unconnected-(U6-P0.0{slash}AD0{slash}UDTR-Pad40)"
       "unconnected-(U6-P0.1{slash}AD1{slash}URTS-Pad39)" "unconnected-(U6-P0.2{slash}AD2{slash}RXD_-Pad38)"
       "unconnected-(U6-P0.4{slash}AD4{slash}UCTS-Pad36)" "unconnected-(U6-P0.6{slash}AD6{slash}URI-Pad34)"
       "unconnected-(U6-P0.7{slash}AD7{slash}UDCD-Pad33)" "unconnected-(U6-P1.0{slash}AIN0{slash}T2{slash}CAP1-Pad43)"

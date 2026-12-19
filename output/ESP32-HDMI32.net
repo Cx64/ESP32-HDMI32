@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/home/user/Projects/ESP32-HDMI32/ESP32-HDMI32.kicad_sch")
-		(date "2026-12-18T12:39:49")
+		(date "2026-12-19T13:22:45")
 		(tool "Eeschema 10.0.9")
 		(sheet
 			(number "1")
@@ -1399,74 +1399,14 @@
 			)
 		)
 		(comp
-			(ref "F1")
-			(value "1.5A")
-			(footprint "Fuse:Fuse_1206_3216Metric")
-			(fields
-				(field
-					(name "LCSC") "C20802")
-				(field
-					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "Polyfuse")
-				(description "Resettable fuse, polymeric positive temperature coefficient")
-			)
-			(property
-				(name "LCSC")
-				(value "C20802")
-			)
-			(property
-				(name "Sheetname")
-				(value "Power_USB")
-			)
-			(property
-				(name "Sheetfile")
-				(value "Power_USB.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "resettable fuse PTC PPTC polyfuse polyswitch")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "*polyfuse* *PTC*")
-			)
-			(sheetpath
-				(names "/Power_USB/")
-				(tstamps "/6434834c-c374-5b8c-9620-58c32cc7ee25/")
-			)
-			(tstamps "d8cfa434-a211-5429-99d7-d80729378bed")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "FB1")
 			(value "600R@100MHz")
-			(footprint "Inductor_SMD:L_0603_1608Metric")
+			(footprint "Inductor_SMD:L_0805_2012Metric")
 			(fields
 				(field
-					(name "LCSC") "C1002")
+					(name "LCSC") "C1017")
 				(field
-					(name "Footprint") "Inductor_SMD:L_0603_1608Metric")
+					(name "Footprint") "Inductor_SMD:L_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1481,7 +1421,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1002")
+				(value "C1017")
 			)
 			(property
 				(name "Sheetname")
@@ -1521,12 +1461,12 @@
 		(comp
 			(ref "FB2")
 			(value "600R@100MHz")
-			(footprint "Inductor_SMD:L_0603_1608Metric")
+			(footprint "Inductor_SMD:L_0805_2012Metric")
 			(fields
 				(field
-					(name "LCSC") "C1002")
+					(name "LCSC") "C1017")
 				(field
-					(name "Footprint") "Inductor_SMD:L_0603_1608Metric")
+					(name "Footprint") "Inductor_SMD:L_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1541,7 +1481,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1002")
+				(value "C1017")
 			)
 			(property
 				(name "Sheetname")
@@ -2343,6 +2283,66 @@
 			)
 		)
 		(comp
+			(ref "R48")
+			(value "0R")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(fields
+				(field
+					(name "LCSC") "C17888")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C17888")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power_USB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power_USB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Power_USB/")
+				(tstamps "/6434834c-c374-5b8c-9620-58c32cc7ee25/")
+			)
+			(tstamps "1f0075e8-4d7f-5553-aac3-65bef7f23056")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
 			(ref "SW1")
 			(value "RESET")
 			(footprint "v1_hdmi:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5")
@@ -2599,7 +2599,7 @@
 			(datasheet "https://lcsc.com/product-detail/USB-ICs_WCH-Jiangsu-Qin-Heng-CH340K_C968586.html")
 			(fields
 				(field
-					(name "LCSC") "C968586")
+					(name "LCSC") "C18208922")
 				(field
 					(name "Footprint") "v1_hdmi:ESOP-10_L4.9-W3.9-P1.00-LS6.2-BL-EP")
 				(field
@@ -2615,7 +2615,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C968586")
+				(value "C18208922")
 			)
 			(property
 				(name "Sheetname")
@@ -3096,134 +3096,14 @@
 			)
 		)
 		(comp
-			(ref "C50")
-			(value "10uF")
-			(footprint "Capacitor_SMD:C_0805_2012Metric")
-			(fields
-				(field
-					(name "LCSC") "C15850")
-				(field
-					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "LCSC")
-				(value "C15850")
-			)
-			(property
-				(name "Sheetname")
-				(value "ESP32_SD_PS2")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ESP32_SD_PS2.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/ESP32_SD_PS2/")
-				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
-			)
-			(tstamps "0275398e-49b4-51d4-98cb-143226e6e716")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C51")
-			(value "10uF")
-			(footprint "Capacitor_SMD:C_0805_2012Metric")
-			(fields
-				(field
-					(name "LCSC") "C15850")
-				(field
-					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "LCSC")
-				(value "C15850")
-			)
-			(property
-				(name "Sheetname")
-				(value "ESP32_SD_PS2")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ESP32_SD_PS2.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/ESP32_SD_PS2/")
-				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
-			)
-			(tstamps "72b3500b-eb58-5000-8baf-0859624779be")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "C52")
-			(value "100uF")
-			(footprint "Capacitor_SMD:C_1206_3216Metric")
+			(value "22uF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
 			(fields
 				(field
-					(name "LCSC") "C312983")
+					(name "LCSC") "C45783")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric")
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -3238,7 +3118,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C312983")
+				(value "C45783")
 			)
 			(property
 				(name "Sheetname")
@@ -3277,13 +3157,13 @@
 		)
 		(comp
 			(ref "C53")
-			(value "100uF")
-			(footprint "Capacitor_SMD:C_1206_3216Metric")
+			(value "22uF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
 			(fields
 				(field
-					(name "LCSC") "C312983")
+					(name "LCSC") "C45783")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric")
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -3298,7 +3178,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C312983")
+				(value "C45783")
 			)
 			(property
 				(name "Sheetname")
@@ -3489,6 +3369,9 @@
 				(value "ESP32_SD_PS2.kicad_sch")
 			)
 			(property
+				(name "dnp")
+			)
+			(property
 				(name "ki_keywords")
 				(value "ESD Protection Devices")
 			)
@@ -3557,6 +3440,9 @@
 				(value "ESP32_SD_PS2.kicad_sch")
 			)
 			(property
+				(name "dnp")
+			)
+			(property
 				(name "ki_keywords")
 				(value "ESD Protection Devices")
 			)
@@ -3586,6 +3472,126 @@
 						)
 						(pin
 							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "FB3")
+			(value "600R@100MHz")
+			(footprint "Inductor_SMD:L_0805_2012Metric")
+			(fields
+				(field
+					(name "LCSC") "C1017")
+				(field
+					(name "Footprint") "Inductor_SMD:L_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "FerriteBead")
+				(description "Ferrite bead")
+			)
+			(property
+				(name "LCSC")
+				(value "C1017")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_SD_PS2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_SD_PS2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "L ferrite bead inductor filter")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Inductor_* L_* *Ferrite*")
+			)
+			(sheetpath
+				(names "/ESP32_SD_PS2/")
+				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
+			)
+			(tstamps "452cd41c-ceb3-55a3-8698-06b8f61d0421")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "FB4")
+			(value "600R@100MHz")
+			(footprint "Inductor_SMD:L_0805_2012Metric")
+			(fields
+				(field
+					(name "LCSC") "C1017")
+				(field
+					(name "Footprint") "Inductor_SMD:L_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "FerriteBead")
+				(description "Ferrite bead")
+			)
+			(property
+				(name "LCSC")
+				(value "C1017")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_SD_PS2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_SD_PS2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "L ferrite bead inductor filter")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Inductor_* L_* *Ferrite*")
+			)
+			(sheetpath
+				(names "/ESP32_SD_PS2/")
+				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
+			)
+			(tstamps "789abf58-d50c-59df-8934-45d738e320c2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
 						)
 					)
 				)
@@ -4304,126 +4310,6 @@
 			)
 		)
 		(comp
-			(ref "R39")
-			(value "12k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(fields
-				(field
-					(name "LCSC") "C22790")
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "LCSC")
-				(value "C22790")
-			)
-			(property
-				(name "Sheetname")
-				(value "ESP32_SD_PS2")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ESP32_SD_PS2.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/ESP32_SD_PS2/")
-				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
-			)
-			(tstamps "602bf9f0-9e29-5684-85b8-9e086afadd1b")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R40")
-			(value "12k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(fields
-				(field
-					(name "LCSC") "C22790")
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "LCSC")
-				(value "C22790")
-			)
-			(property
-				(name "Sheetname")
-				(value "ESP32_SD_PS2")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ESP32_SD_PS2.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/ESP32_SD_PS2/")
-				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
-			)
-			(tstamps "c40161f6-74eb-5180-b3a5-9c113b986c9a")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "R41")
 			(value "10k")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
@@ -4709,126 +4595,6 @@
 				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
 			)
 			(tstamps "2e7f4692-5b5e-5c2c-94e1-38fde372e214")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R46")
-			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(fields
-				(field
-					(name "LCSC") "C25804")
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "LCSC")
-				(value "C25804")
-			)
-			(property
-				(name "Sheetname")
-				(value "ESP32_SD_PS2")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ESP32_SD_PS2.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/ESP32_SD_PS2/")
-				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
-			)
-			(tstamps "3b3b1815-c3ba-5259-ad50-ad6087a0c009")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R47")
-			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(fields
-				(field
-					(name "LCSC") "C25804")
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "LCSC")
-				(value "C25804")
-			)
-			(property
-				(name "Sheetname")
-				(value "ESP32_SD_PS2")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ESP32_SD_PS2.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/ESP32_SD_PS2/")
-				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
-			)
-			(tstamps "c9df78f1-d54a-54ab-8b35-f37649887b57")
 			(units
 				(unit
 					(name "A")
@@ -5257,136 +5023,6 @@
 						)
 						(pin
 							(num "25")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "U7")
-			(value "SY6280AAC")
-			(footprint "v1_hdmi:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL")
-			(datasheet "https://lcsc.com/product-detail/PMIC-Power-Distribution-Switches_Silergy_SY6280AAC_SY6280AAC_C55136.html")
-			(fields
-				(field
-					(name "LCSC") "C55136")
-				(field
-					(name "Footprint") "v1_hdmi:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL")
-				(field
-					(name "Datasheet") "https://lcsc.com/product-detail/PMIC-Power-Distribution-Switches_Silergy_SY6280AAC_SY6280AAC_C55136.html")
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "v1_hdmi")
-				(part "SY6280AAC")
-				(description "")
-			)
-			(property
-				(name "LCSC")
-				(value "C55136")
-			)
-			(property
-				(name "Sheetname")
-				(value "ESP32_SD_PS2")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ESP32_SD_PS2.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "PMIC - Power Distribution Switches")
-			)
-			(sheetpath
-				(names "/ESP32_SD_PS2/")
-				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
-			)
-			(tstamps "3b6f671d-d136-5b29-a31a-df88f5698684")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "5")
-						)
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "4")
-						)
-						(pin
-							(num "3")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "U8")
-			(value "SY6280AAC")
-			(footprint "v1_hdmi:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL")
-			(datasheet "https://lcsc.com/product-detail/PMIC-Power-Distribution-Switches_Silergy_SY6280AAC_SY6280AAC_C55136.html")
-			(fields
-				(field
-					(name "LCSC") "C55136")
-				(field
-					(name "Footprint") "v1_hdmi:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL")
-				(field
-					(name "Datasheet") "https://lcsc.com/product-detail/PMIC-Power-Distribution-Switches_Silergy_SY6280AAC_SY6280AAC_C55136.html")
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "v1_hdmi")
-				(part "SY6280AAC")
-				(description "")
-			)
-			(property
-				(name "LCSC")
-				(value "C55136")
-			)
-			(property
-				(name "Sheetname")
-				(value "ESP32_SD_PS2")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ESP32_SD_PS2.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "PMIC - Power Distribution Switches")
-			)
-			(sheetpath
-				(names "/ESP32_SD_PS2/")
-				(tstamps "/d060c80e-4417-5168-bd32-2f139565e215/")
-			)
-			(tstamps "e2753b59-acdf-5756-8703-9cce56982286")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "5")
-						)
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "4")
-						)
-						(pin
-							(num "3")
 						)
 					)
 				)
@@ -6746,6 +6382,9 @@
 				(value "Video_Audio_HDMI.kicad_sch")
 			)
 			(property
+				(name "dnp")
+			)
+			(property
 				(name "ki_keywords")
 				(value "ESD Protection Devices")
 			)
@@ -6824,6 +6463,9 @@
 			(property
 				(name "Sheetfile")
 				(value "Video_Audio_HDMI.kicad_sch")
+			)
+			(property
+				(name "dnp")
 			)
 			(property
 				(name "ki_keywords")
@@ -8539,41 +8181,6 @@
 		)
 		(libpart
 			(lib "Device")
-			(part "Polyfuse")
-			(description "Resettable fuse, polymeric positive temperature coefficient")
-			(footprints
-				(fp "*polyfuse*")
-				(fp "*PTC*")
-			)
-			(fields
-				(field
-					(name "Reference") "F")
-				(field
-					(name "Value") "Polyfuse")
-				(field
-					(name "Footprint")
-				)
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resettable fuse, polymeric positive temperature coefficient")
-			)
-			(pins
-				(pin
-					(num "1")
-					(name "")
-					(type "passive")
-				)
-				(pin
-					(num "2")
-					(name "")
-					(type "passive")
-				)
-			)
-		)
-		(libpart
-			(lib "Device")
 			(part "R")
 			(description "Resistor")
 			(footprints
@@ -9904,57 +9511,6 @@
 		)
 		(libpart
 			(lib "v1_hdmi")
-			(part "SY6280AAC")
-			(docs "https://lcsc.com/product-detail/PMIC-Power-Distribution-Switches_Silergy_SY6280AAC_SY6280AAC_C55136.html")
-			(fields
-				(field
-					(name "Reference") "U")
-				(field
-					(name "Value") "SY6280AAC")
-				(field
-					(name "Footprint") "v1_hdmi:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL")
-				(field
-					(name "Datasheet") "https://lcsc.com/product-detail/PMIC-Power-Distribution-Switches_Silergy_SY6280AAC_SY6280AAC_C55136.html")
-				(field
-					(name "Description")
-				)
-				(field
-					(name "Manufacturer") "Silergy(矽力杰)")
-				(field
-					(name "MPN") "SY6280AAC")
-				(field
-					(name "LCSC Part") "C55136")
-			)
-			(pins
-				(pin
-					(num "1")
-					(name "OUT")
-					(type "passive")
-				)
-				(pin
-					(num "2")
-					(name "GND")
-					(type "passive")
-				)
-				(pin
-					(num "3")
-					(name "ISET")
-					(type "passive")
-				)
-				(pin
-					(num "4")
-					(name "EN")
-					(type "passive")
-				)
-				(pin
-					(num "5")
-					(name "IN")
-					(type "passive")
-				)
-			)
-		)
-		(libpart
-			(lib "v1_hdmi")
 			(part "TF-15×15")
 			(docs "https://lcsc.com/product-detail/Card-Sockets_TF-15-15_C111196.html")
 			(fields
@@ -10770,16 +10326,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "C50")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C51")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
 				(ref "D1")
 				(pin "1")
 				(pinfunction "K_1")
@@ -10792,12 +10338,12 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R46")
+				(ref "FB3")
 				(pin "1")
 				(pintype "passive")
 			)
 			(node
-				(ref "R47")
+				(ref "FB4")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -10811,18 +10357,6 @@
 				(ref "U6")
 				(pin "41")
 				(pinfunction "VIN5_41")
-				(pintype "passive")
-			)
-			(node
-				(ref "U7")
-				(pin "5")
-				(pinfunction "IN_5")
-				(pintype "passive")
-			)
-			(node
-				(ref "U8")
-				(pin "5")
-				(pinfunction "IN_5")
 				(pintype "passive")
 			)
 		)
@@ -11377,15 +10911,14 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J3")
-				(pin "1")
-				(pinfunction "VCC_1")
+				(ref "FB3")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
-				(ref "U7")
+				(ref "J3")
 				(pin "1")
-				(pinfunction "OUT_1")
+				(pinfunction "VCC_1")
 				(pintype "passive")
 			)
 		)
@@ -11410,15 +10943,14 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J4")
-				(pin "1")
-				(pinfunction "VCC_1")
+				(ref "FB4")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
-				(ref "U8")
+				(ref "J4")
 				(pin "1")
-				(pinfunction "OUT_1")
+				(pinfunction "VCC_1")
 				(pintype "passive")
 			)
 		)
@@ -11642,6 +11174,22 @@
 		)
 		(net
 			(code "44")
+			(name "/Power_USB/VBUS_FUSED")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R48")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "45")
 			(name "/Video_Audio_HDMI/AUD_ALIN")
 			(class "Default")
 			(node
@@ -11657,7 +11205,7 @@
 			)
 		)
 		(net
-			(code "45")
+			(code "46")
 			(name "/Video_Audio_HDMI/AUD_ARIN")
 			(class "Default")
 			(node
@@ -11673,7 +11221,7 @@
 			)
 		)
 		(net
-			(code "46")
+			(code "47")
 			(name "/Video_Audio_HDMI/DAC_BIN")
 			(class "Default")
 			(node
@@ -11689,7 +11237,7 @@
 			)
 		)
 		(net
-			(code "47")
+			(code "48")
 			(name "/Video_Audio_HDMI/DAC_GIN")
 			(class "Default")
 			(node
@@ -11705,7 +11253,7 @@
 			)
 		)
 		(net
-			(code "48")
+			(code "49")
 			(name "/Video_Audio_HDMI/DAC_RIN")
 			(class "Default")
 			(node
@@ -11721,7 +11269,7 @@
 			)
 		)
 		(net
-			(code "49")
+			(code "50")
 			(name "/Video_Audio_HDMI/HDMI_DDC_SCL")
 			(class "Default")
 			(node
@@ -11743,7 +11291,7 @@
 			)
 		)
 		(net
-			(code "50")
+			(code "51")
 			(name "/Video_Audio_HDMI/HDMI_DDC_SDA")
 			(class "Default")
 			(node
@@ -11765,7 +11313,7 @@
 			)
 		)
 		(net
-			(code "51")
+			(code "52")
 			(name "/Video_Audio_HDMI/HDMI_HSIN")
 			(class "Default")
 			(node
@@ -11781,7 +11329,7 @@
 			)
 		)
 		(net
-			(code "52")
+			(code "53")
 			(name "/Video_Audio_HDMI/HDMI_VSIN")
 			(class "Default")
 			(node
@@ -11797,7 +11345,7 @@
 			)
 		)
 		(net
-			(code "53")
+			(code "54")
 			(name "/Video_Audio_HDMI/MS_HPD")
 			(class "Default")
 			(node
@@ -11813,7 +11361,7 @@
 			)
 		)
 		(net
-			(code "54")
+			(code "55")
 			(name "/Video_Audio_HDMI/MS_SCL")
 			(class "Default")
 			(node
@@ -11829,7 +11377,7 @@
 			)
 		)
 		(net
-			(code "55")
+			(code "56")
 			(name "/Video_Audio_HDMI/MS_SDA")
 			(class "Default")
 			(node
@@ -11845,7 +11393,7 @@
 			)
 		)
 		(net
-			(code "56")
+			(code "57")
 			(name "/Video_Audio_HDMI/TMDS_CLK+")
 			(class "Default")
 			(node
@@ -11874,7 +11422,7 @@
 			)
 		)
 		(net
-			(code "57")
+			(code "58")
 			(name "/Video_Audio_HDMI/TMDS_CLK-")
 			(class "Default")
 			(node
@@ -11903,7 +11451,7 @@
 			)
 		)
 		(net
-			(code "58")
+			(code "59")
 			(name "/Video_Audio_HDMI/TMDS_D0+")
 			(class "Default")
 			(node
@@ -11932,7 +11480,7 @@
 			)
 		)
 		(net
-			(code "59")
+			(code "60")
 			(name "/Video_Audio_HDMI/TMDS_D0-")
 			(class "Default")
 			(node
@@ -11961,7 +11509,7 @@
 			)
 		)
 		(net
-			(code "60")
+			(code "61")
 			(name "/Video_Audio_HDMI/TMDS_D1+")
 			(class "Default")
 			(node
@@ -11990,7 +11538,7 @@
 			)
 		)
 		(net
-			(code "61")
+			(code "62")
 			(name "/Video_Audio_HDMI/TMDS_D1-")
 			(class "Default")
 			(node
@@ -12019,7 +11567,7 @@
 			)
 		)
 		(net
-			(code "62")
+			(code "63")
 			(name "/Video_Audio_HDMI/TMDS_D2+")
 			(class "Default")
 			(node
@@ -12048,7 +11596,7 @@
 			)
 		)
 		(net
-			(code "63")
+			(code "64")
 			(name "/Video_Audio_HDMI/TMDS_D2-")
 			(class "Default")
 			(node
@@ -12077,7 +11625,7 @@
 			)
 		)
 		(net
-			(code "64")
+			(code "65")
 			(name "/Video_Audio_HDMI/XTALI")
 			(class "Default")
 			(node
@@ -12099,7 +11647,7 @@
 			)
 		)
 		(net
-			(code "65")
+			(code "66")
 			(name "/Video_Audio_HDMI/XTALO")
 			(class "Default")
 			(node
@@ -12121,7 +11669,7 @@
 			)
 		)
 		(net
-			(code "66")
+			(code "67")
 			(name "GND")
 			(class "POWER")
 			(node
@@ -12311,16 +11859,6 @@
 			)
 			(node
 				(ref "C5")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C50")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C51")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -12604,16 +12142,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R39")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R40")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
 				(ref "SW1")
 				(pin "3")
 				(pinfunction "C_3")
@@ -12740,18 +12268,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "U7")
-				(pin "2")
-				(pinfunction "GND_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U8")
-				(pin "2")
-				(pinfunction "GND_2")
-				(pintype "passive")
-			)
-			(node
 				(ref "Y1")
 				(pin "2")
 				(pinfunction "GND_2")
@@ -12765,7 +12281,7 @@
 			)
 		)
 		(net
-			(code "67")
+			(code "68")
 			(name "Net-(C25-Pad1)")
 			(class "Default")
 			(node
@@ -12790,7 +12306,7 @@
 			)
 		)
 		(net
-			(code "68")
+			(code "69")
 			(name "Net-(C26-Pad1)")
 			(class "Default")
 			(node
@@ -12815,7 +12331,7 @@
 			)
 		)
 		(net
-			(code "69")
+			(code "70")
 			(name "Net-(C27-Pad1)")
 			(class "Default")
 			(node
@@ -12840,7 +12356,7 @@
 			)
 		)
 		(net
-			(code "70")
+			(code "71")
 			(name "Net-(C28-Pad1)")
 			(class "Default")
 			(node
@@ -12860,22 +12376,6 @@
 			)
 			(node
 				(ref "R31")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "71")
-			(name "Net-(D1-A)")
-			(class "Default")
-			(node
-				(ref "D1")
-				(pin "2")
-				(pinfunction "A_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "F1")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -13031,77 +12531,8 @@
 		)
 		(net
 			(code "81")
-			(name "Net-(U7-EN)")
-			(class "Default")
-			(node
-				(ref "R46")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U7")
-				(pin "4")
-				(pinfunction "EN_4")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "82")
-			(name "Net-(U7-ISET)")
-			(class "Default")
-			(node
-				(ref "R39")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U7")
-				(pin "3")
-				(pinfunction "ISET_3")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "83")
-			(name "Net-(U8-EN)")
-			(class "Default")
-			(node
-				(ref "R47")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U8")
-				(pin "4")
-				(pinfunction "EN_4")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "84")
-			(name "Net-(U8-ISET)")
-			(class "Default")
-			(node
-				(ref "R40")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U8")
-				(pin "3")
-				(pinfunction "ISET_3")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "85")
 			(name "VBUS")
 			(class "POWER")
-			(node
-				(ref "F1")
-				(pin "1")
-				(pintype "passive")
-			)
 			(node
 				(ref "J1")
 				(pin "A4B9")
@@ -13114,9 +12545,14 @@
 				(pinfunction "VBUS_B4A9")
 				(pintype "passive")
 			)
+			(node
+				(ref "R48")
+				(pin "1")
+				(pintype "passive")
+			)
 		)
 		(net
-			(code "86")
+			(code "82")
 			(name "unconnected-(J1-SBU1-PadA8)")
 			(class "Default")
 			(node
@@ -13127,7 +12563,7 @@
 			)
 		)
 		(net
-			(code "87")
+			(code "83")
 			(name "unconnected-(J1-SBU2-PadB8)")
 			(class "Default")
 			(node
@@ -13138,7 +12574,7 @@
 			)
 		)
 		(net
-			(code "88")
+			(code "84")
 			(name "unconnected-(J2-CD-Pad9)")
 			(class "Default")
 			(node
@@ -13149,7 +12585,7 @@
 			)
 		)
 		(net
-			(code "89")
+			(code "85")
 			(name "unconnected-(J2-DAT1-Pad8)")
 			(class "Default")
 			(node
@@ -13160,7 +12596,7 @@
 			)
 		)
 		(net
-			(code "90")
+			(code "86")
 			(name "unconnected-(J2-DAT2-Pad1)")
 			(class "Default")
 			(node
@@ -13171,7 +12607,7 @@
 			)
 		)
 		(net
-			(code "91")
+			(code "87")
 			(name "unconnected-(J5-CEC-Pad13)")
 			(class "Default")
 			(node
@@ -13182,7 +12618,7 @@
 			)
 		)
 		(net
-			(code "92")
+			(code "88")
 			(name "unconnected-(J5-Reserved(N.C.)-Pad14)")
 			(class "Default")
 			(node
@@ -13193,7 +12629,7 @@
 			)
 		)
 		(net
-			(code "93")
+			(code "89")
 			(name "unconnected-(U3-~{CTS}-Pad5)")
 			(class "Default")
 			(node
@@ -13204,7 +12640,7 @@
 			)
 		)
 		(net
-			(code "94")
+			(code "90")
 			(name "unconnected-(U4-IO34-Pad6)")
 			(class "Default")
 			(node
@@ -13215,7 +12651,7 @@
 			)
 		)
 		(net
-			(code "95")
+			(code "91")
 			(name "unconnected-(U4-IO35-Pad7)")
 			(class "Default")
 			(node
@@ -13226,7 +12662,7 @@
 			)
 		)
 		(net
-			(code "96")
+			(code "92")
 			(name "unconnected-(U4-NC-Pad17)")
 			(class "Default")
 			(node
@@ -13237,7 +12673,7 @@
 			)
 		)
 		(net
-			(code "97")
+			(code "93")
 			(name "unconnected-(U4-NC-Pad18)")
 			(class "Default")
 			(node
@@ -13248,7 +12684,7 @@
 			)
 		)
 		(net
-			(code "98")
+			(code "94")
 			(name "unconnected-(U4-NC-Pad19)")
 			(class "Default")
 			(node
@@ -13259,7 +12695,7 @@
 			)
 		)
 		(net
-			(code "99")
+			(code "95")
 			(name "unconnected-(U4-NC-Pad20)")
 			(class "Default")
 			(node
@@ -13270,7 +12706,7 @@
 			)
 		)
 		(net
-			(code "100")
+			(code "96")
 			(name "unconnected-(U4-NC-Pad21)")
 			(class "Default")
 			(node
@@ -13281,7 +12717,7 @@
 			)
 		)
 		(net
-			(code "101")
+			(code "97")
 			(name "unconnected-(U4-NC-Pad22)")
 			(class "Default")
 			(node
@@ -13292,7 +12728,7 @@
 			)
 		)
 		(net
-			(code "102")
+			(code "98")
 			(name "unconnected-(U4-NC-Pad27)")
 			(class "Default")
 			(node
@@ -13303,7 +12739,7 @@
 			)
 		)
 		(net
-			(code "103")
+			(code "99")
 			(name "unconnected-(U4-NC-Pad28)")
 			(class "Default")
 			(node
@@ -13314,7 +12750,7 @@
 			)
 		)
 		(net
-			(code "104")
+			(code "100")
 			(name "unconnected-(U4-NC-Pad32)")
 			(class "Default")
 			(node
@@ -13325,7 +12761,7 @@
 			)
 		)
 		(net
-			(code "105")
+			(code "101")
 			(name "unconnected-(U4-SENSOR_VN-Pad5)")
 			(class "Default")
 			(node
@@ -13336,7 +12772,7 @@
 			)
 		)
 		(net
-			(code "106")
+			(code "102")
 			(name "unconnected-(U4-SENSOR_VP-Pad4)")
 			(class "Default")
 			(node
@@ -13347,7 +12783,7 @@
 			)
 		)
 		(net
-			(code "107")
+			(code "103")
 			(name "unconnected-(U5-MCUSEL-Pad4)")
 			(class "Default")
 			(node
@@ -13358,7 +12794,7 @@
 			)
 		)
 		(net
-			(code "108")
+			(code "104")
 			(name "unconnected-(U5-NC-Pad3)")
 			(class "Default")
 			(node
@@ -13369,7 +12805,7 @@
 			)
 		)
 		(net
-			(code "109")
+			(code "105")
 			(name "unconnected-(U5-NC-Pad31)")
 			(class "Default")
 			(node
@@ -13380,7 +12816,7 @@
 			)
 		)
 		(net
-			(code "110")
+			(code "106")
 			(name "unconnected-(U5-NC-Pad32)")
 			(class "Default")
 			(node
@@ -13391,7 +12827,7 @@
 			)
 		)
 		(net
-			(code "111")
+			(code "107")
 			(name "unconnected-(U6-P0.0{slash}AD0{slash}UDTR-Pad40)")
 			(class "Default")
 			(node
@@ -13402,7 +12838,7 @@
 			)
 		)
 		(net
-			(code "112")
+			(code "108")
 			(name "unconnected-(U6-P0.1{slash}AD1{slash}URTS-Pad39)")
 			(class "Default")
 			(node
@@ -13413,7 +12849,7 @@
 			)
 		)
 		(net
-			(code "113")
+			(code "109")
 			(name "unconnected-(U6-P0.2{slash}AD2{slash}RXD_-Pad38)")
 			(class "Default")
 			(node
@@ -13424,7 +12860,7 @@
 			)
 		)
 		(net
-			(code "114")
+			(code "110")
 			(name "unconnected-(U6-P0.4{slash}AD4{slash}UCTS-Pad36)")
 			(class "Default")
 			(node
@@ -13435,7 +12871,7 @@
 			)
 		)
 		(net
-			(code "115")
+			(code "111")
 			(name "unconnected-(U6-P0.6{slash}AD6{slash}URI-Pad34)")
 			(class "Default")
 			(node
@@ -13446,7 +12882,7 @@
 			)
 		)
 		(net
-			(code "116")
+			(code "112")
 			(name "unconnected-(U6-P0.7{slash}AD7{slash}UDCD-Pad33)")
 			(class "Default")
 			(node
@@ -13457,7 +12893,7 @@
 			)
 		)
 		(net
-			(code "117")
+			(code "113")
 			(name "unconnected-(U6-P1.0{slash}AIN0{slash}T2{slash}CAP1-Pad43)")
 			(class "Default")
 			(node
@@ -13468,7 +12904,7 @@
 			)
 		)
 		(net
-			(code "118")
+			(code "114")
 			(name "unconnected-(U6-P1.1{slash}AIN1{slash}T2EX{slash}CAP2-Pad44)")
 			(class "Default")
 			(node
@@ -13479,7 +12915,7 @@
 			)
 		)
 		(net
-			(code "119")
+			(code "115")
 			(name "unconnected-(U6-P1.2{slash}AIN2{slash}PWM3{slash}CAP3-Pad45)")
 			(class "Default")
 			(node
@@ -13490,7 +12926,7 @@
 			)
 		)
 		(net
-			(code "120")
+			(code "116")
 			(name "unconnected-(U6-P1.3{slash}AIN3-Pad46)")
 			(class "Default")
 			(node
@@ -13501,7 +12937,7 @@
 			)
 		)
 		(net
-			(code "121")
+			(code "117")
 			(name "unconnected-(U6-P1.4{slash}AIN4{slash}SCS-Pad47)")
 			(class "Default")
 			(node
@@ -13512,7 +12948,7 @@
 			)
 		)
 		(net
-			(code "122")
+			(code "118")
 			(name "unconnected-(U6-P1.5{slash}AIN5{slash}MOSI-Pad48)")
 			(class "Default")
 			(node
@@ -13523,7 +12959,7 @@
 			)
 		)
 		(net
-			(code "123")
+			(code "119")
 			(name "unconnected-(U6-P1.6{slash}AIN6{slash}MISO-Pad1)")
 			(class "Default")
 			(node
@@ -13534,7 +12970,7 @@
 			)
 		)
 		(net
-			(code "124")
+			(code "120")
 			(name "unconnected-(U6-P1.7{slash}AIN7{slash}SCK-Pad2)")
 			(class "Default")
 			(node
@@ -13545,7 +12981,7 @@
 			)
 		)
 		(net
-			(code "125")
+			(code "121")
 			(name "unconnected-(U6-P2.0{slash}A8-Pad21)")
 			(class "Default")
 			(node
@@ -13556,7 +12992,7 @@
 			)
 		)
 		(net
-			(code "126")
+			(code "122")
 			(name "unconnected-(U6-P2.1{slash}MOSI1{slash}A9-Pad22)")
 			(class "Default")
 			(node
@@ -13567,7 +13003,7 @@
 			)
 		)
 		(net
-			(code "127")
+			(code "123")
 			(name "unconnected-(U6-P2.2{slash}MISO1{slash}A10-Pad23)")
 			(class "Default")
 			(node
@@ -13578,7 +13014,7 @@
 			)
 		)
 		(net
-			(code "128")
+			(code "124")
 			(name "unconnected-(U6-P2.3{slash}SCK1{slash}A11-Pad24)")
 			(class "Default")
 			(node
@@ -13589,7 +13025,7 @@
 			)
 		)
 		(net
-			(code "129")
+			(code "125")
 			(name "unconnected-(U6-P2.4{slash}PWM1{slash}A12-Pad25)")
 			(class "Default")
 			(node
@@ -13600,7 +13036,7 @@
 			)
 		)
 		(net
-			(code "130")
+			(code "126")
 			(name "unconnected-(U6-P2.5{slash}TNOW{slash}PWM2{slash}A13{slash}T2EX_{slash}CAP2_-Pad26)")
 			(class "Default")
 			(node
@@ -13611,7 +13047,7 @@
 			)
 		)
 		(net
-			(code "131")
+			(code "127")
 			(name "unconnected-(U6-P2.6{slash}RXD1{slash}A14-Pad27)")
 			(class "Default")
 			(node
@@ -13622,7 +13058,7 @@
 			)
 		)
 		(net
-			(code "132")
+			(code "128")
 			(name "unconnected-(U6-P2.7{slash}TXD1{slash}DA7{slash}A15-Pad28)")
 			(class "Default")
 			(node
@@ -13633,7 +13069,7 @@
 			)
 		)
 		(net
-			(code "133")
+			(code "129")
 			(name "unconnected-(U6-P3.0{slash}RXD-Pad4)")
 			(class "Default")
 			(node
@@ -13644,7 +13080,7 @@
 			)
 		)
 		(net
-			(code "134")
+			(code "130")
 			(name "unconnected-(U6-P3.1{slash}TXD-Pad7)")
 			(class "Default")
 			(node
@@ -13655,7 +13091,7 @@
 			)
 		)
 		(net
-			(code "135")
+			(code "131")
 			(name "unconnected-(U6-P3.2{slash}LED0{slash}INT0-Pad8)")
 			(class "Default")
 			(node
@@ -13666,7 +13102,7 @@
 			)
 		)
 		(net
-			(code "136")
+			(code "132")
 			(name "unconnected-(U6-P3.3{slash}LED1{slash}!A15{slash}INT1-Pad9)")
 			(class "Default")
 			(node
@@ -13677,7 +13113,7 @@
 			)
 		)
 		(net
-			(code "137")
+			(code "133")
 			(name "unconnected-(U6-P3.4{slash}LEDC{slash}XCS0{slash}T0-Pad10)")
 			(class "Default")
 			(node
@@ -13688,7 +13124,7 @@
 			)
 		)
 		(net
-			(code "138")
+			(code "134")
 			(name "unconnected-(U6-P3.5{slash}DA6{slash}T1-Pad11)")
 			(class "Default")
 			(node
@@ -13699,7 +13135,7 @@
 			)
 		)
 		(net
-			(code "139")
+			(code "135")
 			(name "unconnected-(U6-P3.6{slash}WR-Pad12)")
 			(class "Default")
 			(node
@@ -13710,7 +13146,7 @@
 			)
 		)
 		(net
-			(code "140")
+			(code "136")
 			(name "unconnected-(U6-P4.0{slash}LED2{slash}A0{slash}RXD1_-Pad20)")
 			(class "Default")
 			(node
@@ -13721,7 +13157,7 @@
 			)
 		)
 		(net
-			(code "141")
+			(code "137")
 			(name "unconnected-(U6-P4.1{slash}A1-Pad19)")
 			(class "Default")
 			(node
@@ -13732,7 +13168,7 @@
 			)
 		)
 		(net
-			(code "142")
+			(code "138")
 			(name "unconnected-(U6-P4.2{slash}PWM3_{slash}CAP3_{slash}A2-Pad15)")
 			(class "Default")
 			(node
@@ -13743,7 +13179,7 @@
 			)
 		)
 		(net
-			(code "143")
+			(code "139")
 			(name "unconnected-(U6-P4.4{slash}LED3{slash}TNOW_{slash}TXD1_{slash}A4-Pad6)")
 			(class "Default")
 			(node
@@ -13754,7 +13190,7 @@
 			)
 		)
 		(net
-			(code "144")
+			(code "140")
 			(name "unconnected-(U6-P4.5{slash}PWM2_{slash}A5-Pad5)")
 			(class "Default")
 			(node
@@ -13765,7 +13201,7 @@
 			)
 		)
 		(net
-			(code "145")
+			(code "141")
 			(name "unconnected-(U6-P4.7{slash}XO{slash}SCK_-Pad17)")
 			(class "Default")
 			(node
@@ -13776,7 +13212,7 @@
 			)
 		)
 		(net
-			(code "146")
+			(code "142")
 			(name "unconnected-(U6-P5.7{slash}RST-Pad3)")
 			(class "Default")
 			(node

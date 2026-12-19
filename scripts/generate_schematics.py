@@ -737,14 +737,13 @@ def build_power_usb(lib_idx: SymbolLibraryIndex) -> SchBuilder:
     b.add_nc(*j1["A8"])
     b.add_nc(*j1["B8"])
 
-    # VBUS -> F1 (1.5A) -> D1 (SS34, K=1, A=2; rot=180 puts A left, K right!) -> +5V_SYS
+    # VBUS -> R48 (0R 1206 Basic jumper / optional 1.5A polyfuse) -> D1 (SS34, K=1, A=2; rot=180 puts A left, K right!) -> +5V_SYS
     pwr_at(b, "VBUS", 88.9, 40.64)
-    f1 = b.add_component("Device:Polyfuse", "F1", "1.5A", 96.52, 40.64, rot=90, footprint="Fuse:Fuse_1206_3216Metric", lcsc="C20802", ref_offset=(0, -3.81), val_offset=(0, 3.81))
-    # Note: rot=90 on R/Polyfuse: pin1 (0,3.81)->(cx-3.81, cy), pin2 (0,-3.81)->(cx+3.81, cy)
-    b.add_wire(88.9, 40.64, f1["1"][0], f1["1"][1])
+    r48 = b.add_component("Device:R", "R48", "0R", 96.52, 40.64, rot=90, footprint="Resistor_SMD:R_1206_3216Metric", lcsc="C17888", ref_offset=(0, -3.81), val_offset=(0, 3.81))
+    b.add_wire(88.9, 40.64, r48["1"][0], r48["1"][1])
     d1 = b.add_component("Diode:SS34", "D1", "SS34", 111.76, 40.64, rot=180, footprint="Diode_SMD:D_SMA", lcsc="C8678", ref_offset=(0, -3.81), val_offset=(0, 3.81))
-    # With rot=180: Pin 2 (A) is left at 115.57? Wait: A is (3.81,0)->rot180->(-3.81,0)->107.95, K is (-3.81,0)->rot180->(+3.81,0)->115.57!
-    b.add_wire(f1["2"][0], f1["2"][1], d1["2"][0], d1["2"][1])
+    b.add_wire(r48["2"][0], r48["2"][1], d1["2"][0], d1["2"][1])
+    b.add_label("VBUS_FUSED", snap((r48["2"][0] + d1["2"][0]) / 2), 40.64, angle=0)
     sys5v_x = 127.0
     b.add_wire(d1["1"][0], d1["1"][1], sys5v_x, 40.64)
     pwr_at(b, "+5V_SYS", sys5v_x, 40.64)
@@ -757,7 +756,7 @@ def build_power_usb(lib_idx: SymbolLibraryIndex) -> SchBuilder:
     b.add_junction(129.54, 40.64)
 
     # --- Section 2: Voltage Regulators & Rail Filters ---
-    b.add_text("2. Power Rails (+3V3_DIG, +3V3_ANA, +1V8, +1V8_ANA, +5V_HDMI, +5V_PS2)", 25.4, 86.36)
+    b.add_text("2. Power Rails (+3V3_DIG, +3V3_ANA, +1V8, +1V8_ANA, +5V_HDMI)", 25.4, 86.36)
 
     # U1: AMS1117-3.3 (+5V_SYS -> +3V3_DIG)
     u1 = b.add_component("Regulator_Linear:AMS1117-3.3", "U1", "AMS1117-3.3", 53.34, 106.68, footprint="Package_TO_SOT_SMD:SOT-223-3_TabPin2", lcsc="C6186", ref_offset=(0, -6.35), val_offset=(0, -3.81))
@@ -785,9 +784,9 @@ def build_power_usb(lib_idx: SymbolLibraryIndex) -> SchBuilder:
     b.add_wire(led1["1"][0], led1["1"][1], 86.36, 127.0)
     gnd_at(b, 86.36, 127.0)
 
-    # FB1: +3V3_DIG -> +3V3_ANA
+    # FB1: +3V3_DIG -> +3V3_ANA (0805 500mA Basic C1017)
     pwr_at(b, "+3V3_DIG", 104.14, 106.68)
-    fb1 = b.add_component("Device:FerriteBead", "FB1", "600R@100MHz", 111.76, 106.68, rot=90, footprint="Inductor_SMD:L_0603_1608Metric", lcsc="C1002", ref_offset=(0, -3.81), val_offset=(0, 3.81))
+    fb1 = b.add_component("Device:FerriteBead", "FB1", "600R@100MHz", 111.76, 106.68, rot=90, footprint="Inductor_SMD:L_0805_2012Metric", lcsc="C1017", ref_offset=(0, -3.81), val_offset=(0, 3.81))
     b.add_wire(104.14, 106.68, fb1["1"][0], fb1["1"][1])
     b.add_wire(fb1["2"][0], fb1["2"][1], 134.62, 106.68)
     pwr_at(b, "+3V3_ANA", 134.62, 106.68)
@@ -816,9 +815,9 @@ def build_power_usb(lib_idx: SymbolLibraryIndex) -> SchBuilder:
     place_shunt_to_gnd(b, "Device:C", "C12", "100nF", "Capacitor_SMD:C_0603_1608Metric", "C14663", (71.12, 144.78), 71.12, 152.4)
     b.add_junction(71.12, 144.78)
 
-    # FB2: +1V8 -> +1V8_ANA
+    # FB2: +1V8 -> +1V8_ANA (0805 500mA Basic C1017)
     pwr_at(b, "+1V8", 104.14, 144.78)
-    fb2 = b.add_component("Device:FerriteBead", "FB2", "600R@100MHz", 111.76, 144.78, rot=90, footprint="Inductor_SMD:L_0603_1608Metric", lcsc="C1002", ref_offset=(0, -3.81), val_offset=(0, 3.81))
+    fb2 = b.add_component("Device:FerriteBead", "FB2", "600R@100MHz", 111.76, 144.78, rot=90, footprint="Inductor_SMD:L_0805_2012Metric", lcsc="C1017", ref_offset=(0, -3.81), val_offset=(0, 3.81))
     b.add_wire(104.14, 144.78, fb2["1"][0], fb2["1"][1])
     b.add_wire(fb2["2"][0], fb2["2"][1], 134.62, 144.78)
     pwr_at(b, "+1V8_ANA", 134.62, 144.78)
@@ -844,7 +843,7 @@ def build_power_usb(lib_idx: SymbolLibraryIndex) -> SchBuilder:
 
     # --- Section 3: CH340K USB-UART & Auto-Reset + Buttons ---
     b.add_text("3. CH340K USB-UART Bridge, Auto-Reset & RESET/BOOT Buttons", 226.06, 22.86)
-    u3 = b.add_component("v1_hdmi:CH340K", "U3", "CH340K", 254.0, 53.34, lcsc="C968586", ref_offset=(0, -12.7), val_offset=(0, 12.7))
+    u3 = b.add_component("v1_hdmi:CH340K", "U3", "CH340K", 254.0, 53.34, lcsc="C18208922", ref_offset=(0, -12.7), val_offset=(0, 12.7))
 
     stub_label(b, u3["1"], "USB_DP", dx=-5.08, angle=180)
     stub_label(b, u3["2"], "USB_DN", dx=-5.08, angle=180)
@@ -1134,60 +1133,31 @@ def build_esp32_sd_ps2(lib_idx: SymbolLibraryIndex) -> SchBuilder:
     stub_label(b, j6["2"], "USB0_DM", dx=-7.62, angle=180)
     stub_pwr(b, j6["3"], "GND", dx=-7.62, dy=0)
 
-    # --- Section 4: Dual USB-A Host Ports (SY6280AAC 567mA + USBLC6-2SC6 + AF180QT1.0 SMD) ---
-    b.add_text("4. Dual USB-A Host Ports (2x SY6280AAC 567mA + 2x USBLC6-2SC6 ESD + 2x AF180QT1.0 SMD)", 25.4, 185.42)
+    # --- Section 4: Dual USB-A Host Ports (2x 500mA Ferrite VBUS + 2x USBLC6-2SC6 DNP + 2x AF180QT1.0 SMD) ---
+    b.add_text("4. Dual USB-A Host Ports (2x 500mA Ferrite VBUS + 2x USBLC6-2SC6 DNP + 2x AF180QT1.0 SMD)", 25.4, 185.42)
     usb_ports = [
-        ("0", "USB-A_HOST0", "U7", "R39", "R46", "C50", "C52", "C54", "D5", "J3", 38.1),
-        ("1", "USB-A_HOST1", "U8", "R40", "R47", "C51", "C53", "C55", "D6", "J4", 228.6),
+        ("0", "USB-A_HOST0", "FB3", "C52", "C54", "D5", "J3", 38.1),
+        ("1", "USB-A_HOST1", "FB4", "C53", "C55", "D6", "J4", 228.6),
     ]
-    for idx, jval, uref, rset, ren, cin, cbulk, cbyp, dref, jref, ox in usb_ports:
+    for idx, jval, fbref, cbulk, cbyp, dref, jref, ox in usb_ports:
         oy = 226.06
         vbus_net = f"VBUS_USB{idx}"
         dp_net = f"USB{idx}_DP"
         dm_net = f"USB{idx}_DM"
 
-        # Current-limited high-side switch SY6280AAC (U7 / U8)
-        sw_ic = b.add_component("v1_hdmi:SY6280AAC", uref, "SY6280AAC", snap(ox + 30.48), oy, lcsc="C55136", ref_offset=(-7.62, -15.24), val_offset=(0, 15.24))
-        # IN (5) tied to +5V_SYS + Cin (10uF); EN (4) pulled up via 10k (R46 / R47) to +5V_SYS
-        in_x, in_y = sw_ic["5"]
-        en_x, en_y = sw_ic["4"]
-        b.add_wire(in_x, in_y, in_x, snap(in_y - 5.08))
-        b.add_wire(snap(in_x - 10.16), snap(in_y - 5.08), in_x, snap(in_y - 5.08))
-        pwr_at(b, "+5V_SYS", snap(in_x - 10.16), snap(in_y - 5.08))
-        place_shunt_to_gnd(b, "Device:C", cin, "10uF", "Capacitor_SMD:C_0805_2012Metric", "C15850", (snap(in_x - 5.08), snap(in_y - 5.08)), snap(in_x - 5.08), snap(in_y + 5.08))
-        b.add_junction(snap(in_x - 5.08), snap(in_y - 5.08))
+        # 500mA Ferrite bead (0805 Basic C1017) + 22uF Basic (C45783) + 100nF Basic (C14663)
+        pwr_at(b, "+5V_SYS", snap(ox + 15.24), oy)
+        fb = b.add_component("Device:FerriteBead", fbref, "600R@100MHz", snap(ox + 25.4), oy, rot=90, footprint="Inductor_SMD:L_0805_2012Metric", lcsc="C1017", ref_offset=(0, -3.81), val_offset=(0, 3.81))
+        b.add_wire(snap(ox + 15.24), oy, fb["1"][0], fb["1"][1])
+        b.add_wire(fb["2"][0], fb["2"][1], snap(ox + 53.34), oy)
+        b.add_label(vbus_net, snap(ox + 53.34), oy, angle=0)
+        place_shunt_to_gnd(b, "Device:C", cbulk, "22uF", "Capacitor_SMD:C_0805_2012Metric", "C45783", (snap(ox + 38.1), oy), snap(ox + 38.1), snap(oy + 10.16))
+        b.add_junction(snap(ox + 38.1), oy)
+        place_shunt_to_gnd(b, "Device:C", cbyp, "100nF", "Capacitor_SMD:C_0603_1608Metric", "C14663", (snap(ox + 45.72), oy), snap(ox + 45.72), snap(oy + 10.16))
+        b.add_junction(snap(ox + 45.72), oy)
 
-        r_en = b.add_component("Device:R", ren, "10k", snap(en_x + 7.62), snap(en_y - 7.62), footprint="Resistor_SMD:R_0603_1608Metric", lcsc="C25804", ref_offset=(2.54, -1.27), val_offset=(2.54, 1.27))
-        b.add_wire(en_x, en_y, en_x, r_en["2"][1])
-        b.add_wire(en_x, r_en["2"][1], r_en["2"][0], r_en["2"][1])
-        b.add_wire(r_en["1"][0], r_en["1"][1], r_en["1"][0], snap(r_en["1"][1] - 2.54))
-        pwr_at(b, "+5V_SYS", r_en["1"][0], snap(r_en["1"][1] - 2.54))
-
-        # GND (2) -> GND, ISET (3) -> 12k -> GND
-        g2_x, g2_y = sw_ic["2"]
-        b.add_wire(g2_x, g2_y, g2_x, snap(g2_y + 5.08))
-        gnd_at(b, g2_x, snap(g2_y + 5.08))
-
-        is_x, is_y = sw_ic["3"]
-        r_i = b.add_component("Device:R", rset, "12k", snap(is_x + 12.7), snap(is_y + 10.16), footprint="Resistor_SMD:R_0603_1608Metric", lcsc="C22790", ref_offset=(2.54, -1.27), val_offset=(2.54, 1.27))
-        b.add_wire(is_x, is_y, is_x, snap(is_y + 2.54))
-        b.add_wire(is_x, snap(is_y + 2.54), r_i["1"][0], snap(is_y + 2.54))
-        b.add_wire(r_i["1"][0], snap(is_y + 2.54), r_i["1"][0], r_i["1"][1])
-        b.add_wire(r_i["2"][0], r_i["2"][1], r_i["2"][0], snap(r_i["2"][1] + 2.54))
-        gnd_at(b, r_i["2"][0], snap(r_i["2"][1] + 2.54))
-
-        # OUT (1) -> VBUS_USBx + Cbulk (100uF) + Cbyp (100nF)
-        out_x, out_y = sw_ic["1"]
-        b.add_wire(out_x, out_y, out_x, snap(out_y + 5.08))
-        b.add_wire(out_x, snap(out_y + 5.08), snap(out_x - 20.32), snap(out_y + 5.08))
-        b.add_label(vbus_net, snap(out_x - 20.32), snap(out_y + 5.08), angle=180)
-        place_shunt_to_gnd(b, "Device:C", cbulk, "100uF", "Capacitor_SMD:C_1206_3216Metric", "C312983", (snap(out_x - 10.16), snap(out_y + 5.08)), snap(out_x - 10.16), snap(out_y + 15.24))
-        b.add_junction(snap(out_x - 10.16), snap(out_y + 5.08))
-        place_shunt_to_gnd(b, "Device:C", cbyp, "100nF", "Capacitor_SMD:C_0603_1608Metric", "C14663", (snap(out_x - 15.24), snap(out_y + 5.08)), snap(out_x - 15.24), snap(out_y + 15.24))
-        b.add_junction(snap(out_x - 15.24), snap(out_y + 5.08))
-
-        # ESD Protection USBLC6-2SC6 (D5 / D6)
-        esd = b.add_component("v1_hdmi:USBLC6-2SC6", dref, "USBLC6-2SC6", snap(ox + 91.44), oy, lcsc="C7519", ref_offset=(0, -15.24), val_offset=(0, 15.24))
+        # ESD Protection USBLC6-2SC6 (D5 / D6, DNP for prototype cost optimization; flow-through pads preserved)
+        esd = b.add_component("v1_hdmi:USBLC6-2SC6", dref, "USBLC6-2SC6", snap(ox + 91.44), oy, lcsc="C7519", dnp=True, ref_offset=(0, -15.24), val_offset=(0, 15.24))
         stub_label(b, esd["6"], dp_net, dx=7.62, angle=0)
         stub_label(b, esd["1"], dp_net, dx=-7.62, angle=180)
         stub_label(b, esd["4"], dm_net, dx=7.62, angle=0)
@@ -1361,10 +1331,10 @@ def build_video_audio_hdmi(lib_idx: SymbolLibraryIndex) -> SchBuilder:
         b.add_wire(r["2"][0], r["2"][1], rx, 193.04)
         b.add_label(net, rx, 193.04, angle=0)
 
-    # --- Section 4: ESD0524P x2 & HDMI Type-A (J5) ---
-    b.add_text("4. HDMI ESD Protection (2x ESD0524P) & HDMI Type-A", 254.0, 22.86)
-    d3 = b.add_component("v1_hdmi:ESD0524P", "D3", "ESD0524P", 279.4, 63.5, lcsc="C840786", ref_offset=(0, -8.89), val_offset=(0, 8.89))
-    d4 = b.add_component("v1_hdmi:ESD0524P", "D4", "ESD0524P", 279.4, 93.98, lcsc="C840786", ref_offset=(0, -8.89), val_offset=(0, 8.89))
+    # --- Section 4: ESD0524P x2 (DNP) & HDMI Type-A (J5) ---
+    b.add_text("4. HDMI ESD Protection (2x ESD0524P DNP) & HDMI Type-A", 254.0, 22.86)
+    d3 = b.add_component("v1_hdmi:ESD0524P", "D3", "ESD0524P", 279.4, 63.5, lcsc="C840786", dnp=True, ref_offset=(0, -8.89), val_offset=(0, 8.89))
+    d4 = b.add_component("v1_hdmi:ESD0524P", "D4", "ESD0524P", 279.4, 93.98, lcsc="C840786", dnp=True, ref_offset=(0, -8.89), val_offset=(0, 8.89))
 
     # ESD0524P flow-through: (1,10), (2,9), (4,7), (5,6); GND=(3,8)
     esd_pairs_d3 = [("1", "10", "TMDS_D2+"), ("2", "9", "TMDS_D2-"), ("4", "7", "TMDS_D1+"), ("5", "6", "TMDS_D1-")]

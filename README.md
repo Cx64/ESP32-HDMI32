@@ -1,6 +1,6 @@
-# ESP32-HDMI32 (V2.0)
+# ESP32-HDMI32 (V2.0 — Cost-Optimized)
 
-Custom 4-layer **KiCad 10** PCB that is **100% binary- and pinout-compatible** with the **LilyGO TTGO VGA32 v1.4** and **FabGL / FabGL2** (including `esp32-c64-fabgl2`). It integrates native **HDMI** video and audio output (`MacroSilicon MS9288C`), **Dual USB-A Host** (`WCH CH559L` running **HIDman**), a **push-push MicroSD** slot, and **USB-C** power/UART — engineered for **100% single-sided top SMD (`F.Cu`)** assembly on JLCPCB.
+Custom 4-layer **KiCad 10** PCB that is **100% binary- and pinout-compatible** with the **LilyGO TTGO VGA32 v1.4** and **FabGL / FabGL2** (including `esp32-c64-fabgl2`). It integrates native **HDMI** video and audio output (`MacroSilicon MS9288C`), **Dual USB-A Host** (`WCH CH559L` running **HIDman**), a **push-push MicroSD** slot, and **USB-C** power/UART — engineered for **100% single-sided top SMD (`F.Cu`)** turnkey assembly on JLCPCB.
 
 ## PCB / PCBA Preview
 
@@ -15,21 +15,21 @@ Custom 4-layer **KiCad 10** PCB that is **100% binary- and pinout-compatible** w
 - **MCU:** `ESP32-WROVER-E-N8R8` (8 MB Flash, 8 MB PSRAM) with a copper-free keep-out zone across all 4 layers beneath the PCB antenna.
 - **Native HDMI Video & Audio:**
   - 2-bit-per-channel resistive RGB DAC (`390 Ω` MSB / `820 Ω` LSB / `75 Ω` termination, `0.700 Vpp` verified with `ngspice`) + RC low-pass audio filter on `GPIO25` → **`MacroSilicon MS9288C`** bridge (standalone mode with `24.576 MHz` crystal).
-  - `2× ESD0524P` ESD protection arrays and `100 Ω` differential TMDS pairs routed on `F.Cu` (`0.000 mm` intra-pair skew, `0` vias).
+  - `100 Ω` differential TMDS pairs routed on `F.Cu` (`0.000 mm` intra-pair skew, `0` vias). Flow-through `ESD0524P` footprints (`D3`, `D4`) are routed in place and marked **`DNP`** to eliminate an Extended feeder fee on prototypes.
 - **Dual USB-A Host (`WCH CH559L` — `HIDman-mini` firmware):**
   - Hardware bridge from **2 SMD USB-A Host ports** (`AF180QT1.0`, LCSC `C404963`) to the ESP32 PS/2 interface.
-  - Dedicated **`2× SY6280AAC`** current-limiting switches (`U7`, `U8`, LCSC `C55136`) with `ISET = 12 kΩ` (`~567 mA` per port), `100 µF 10 V (1206)` bulk + `100 nF` bypass capacitors on each `VBUS`, and `10 kΩ` pull-ups (`R46`, `R47`) on `EN` to `+5V_SYS`.
-  - `2× USBLC6-2SC6` (`C7519`) ESD protection arrays placed right behind each connector.
+  - Each port's `VBUS` is fed from `+5V_SYS` through a **`500 mA` `0805` Basic ferrite bead** (`FB3`, `FB4`, `600 Ω @ 100 MHz`, `C1017` — shared with `FB1`/`FB2`) and decoupled with **`22 µF 0805` Basic** (`C52`, `C53`, `C45783`) + **`100 nF 0603` Basic** (`C54`, `C55`, `C14663`).
+  - Flow-through `USBLC6-2SC6` ESD footprints (`D5`, `D6`) are routed behind both connectors and marked **`DNP`** for prototype cost optimization.
   - ESP32 interface uses **`1 kΩ`** series protection resistors (`R42–R45`, Basic `C21190`) and **`10 kΩ`** pull-ups (`R12–R15`, Basic `C25804`) tied exclusively to **`+3V3_DIG`** (zero `+5V_SYS` pull-ups).
   - `P5.7/RST` (`U6:3`) is left floating (`NC`), relying on the internal POR monitoring `V33` (decoupled with `C49 = 100 nF`) and the internal pull-down.
 - **USB-C Power, Auto-Reset UART & MicroSD:**
-  - 16-pin USB-C connector (independent `5.1 kΩ` pull-downs on `CC1`/`CC2`), `1.5 A` resettable polyfuse, and `SS34` Schottky diode.
-  - `3.3 V` `CH340K` USB-UART bridge with `EN`/`IO0` auto-reset (`2× SS8050`).
-  - `AMS1117-3.3` and `AMS1117-1.8` regulators with dedicated ferrite-isolated `+3V3_ANA` and `+1V8_ANA` rails.
+  - 16-pin USB-C connector (independent `5.1 kΩ` pull-downs on `CC1`/`CC2`), **`R48` `0 Ω 1206` Basic jumper** (`C17888`; `1206` footprint also fits an optional `1.5 A` polyfuse), and `SS34` Schottky diode.
+  - `3.3 V` `CH340K` USB-UART bridge (`C18208922`, active JLCPCB stock) with `EN`/`IO0` auto-reset (`2× SS8050`).
+  - `AMS1117-3.3` and `AMS1117-1.8` regulators with dedicated ferrite-isolated `+3V3_ANA` and `+1V8_ANA` rails (`FB1`, `FB2`, `C1017`).
   - *Push-push* MicroSD card slot with **no pull-up on `GPIO12`** (`MOSI` strapping pin).
 - **JLCPCB DFM / PCBA Optimization:**
   - **`90 × 65 mm`** outline, 4-layer **`JLC04161H-7628`** stackup (`1.6 mm` thickness, continuous `GND` plane on `In1.Cu`).
-  - **`125` SMD parts** on the top side only (`F.Cu`), **`0` parts** on the bottom side (`B.Cu`). The only through-hole footprint is `J6` (`J_CH559_PROG`), marked **`DNP`** (excluded from PCBA BOM and CPL).
+  - **`115` assembled SMD parts** across **`33` unique BOM lines (`23` Basic, only `10` Extended)** on the top side only (`F.Cu`), **`0` parts** on the bottom side (`B.Cu`). `J6` (`J_CH559_PROG`) and `D3–D6` (optional ESD arrays) are marked **`DNP`**.
 
 ---
 
@@ -57,7 +57,7 @@ To flash the open-source **`HIDman-mini` (`OSC_INTERNAL`)** firmware from [raste
 | :---: | :--- | :--- |
 | **1** | `USB0_DP` | Tapped in parallel between `U6:31` and `D5` |
 | **2** | `USB0_DM` | Tapped in parallel between `U6:32` and `D5` |
-| **3** | `GND` | Common ground *(no `VBUS` pin — prevents `+5V` contention with `U7`)* |
+| **3** | `GND` | Common ground *(no `VBUS` pin — prevents `+5V` contention)* |
 
 **ISP Flashing Procedure:**
 1. Power the board through the main USB-C port (`J1`).
