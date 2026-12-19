@@ -34,6 +34,15 @@ EXCLUDED_MECH_REFS = {"H1", "H2", "H3", "H4"}
 DNP_REFS: set[str] = {"J6", "D3", "D4", "D5", "D6"}
 ECONOMIC_EXCLUDED_REFS: set[str] = {"U4"}
 
+# KiCad built-in footprints whose 0° orientation differs from JLCPCB's PnP library
+# (verified visually against JLCPCB 3D Pick & Place preview):
+# - SOT-223-3_TabPin2 (U1, U2): KiCad 3 pins left / Tab right vs JLCPCB Tab left / 3 pins right (+180°)
+# - SOT-23 (Q1, Q2): KiCad 2 pins left / 1 pin right vs JLCPCB 1 pin left / 2 pins right (+180°)
+JLCPCB_FOOTPRINT_ROT_OFFSET: dict[str, float] = {
+    "SOT-223-3_TabPin2": 180.0,
+    "SOT-23": 180.0,
+}
+
 
 def expand_designators(spec: str) -> list[str]:
     """Expand KiCad grouped designator specs like 'C24-C27,C31-C44' into individual refs."""
@@ -159,6 +168,7 @@ def export_cpl(env: dict[str, str], out_path: Path, extra_exclude: set[str]) -> 
 
     cpl_refs: set[str] = set()
     cpl_rows: list[list[str]] = []
+    rotated_notes: list[str] = []
     with raw_front.open(newline="", encoding="utf-8") as fh:
         for row in csv.DictReader(fh):
             ref = row["Ref"].strip()
@@ -168,7 +178,13 @@ def export_cpl(env: dict[str, str], out_path: Path, extra_exclude: set[str]) -> 
                 raise RuntimeError(f"DNP component {ref} unexpectedly included in front pos export")
             mid_x = f"{float(row['PosX']):.4f}mm"
             mid_y = f"{float(row['PosY']):.4f}mm"
-            rot = f"{float(row['Rot']):.2f}"
+            pkg = row["Package"].strip()
+            rot_offset = JLCPCB_FOOTPRINT_ROT_OFFSET.get(pkg, 0.0)
+            raw_rot = float(row["Rot"])
+            adj_rot = (raw_rot + rot_offset) % 360.0 if rot_offset != 0.0 else raw_rot
+            rot = f"{adj_rot:.2f}"
+            if rot_offset != 0.0:
+                rotated_notes.append(f"{ref} (+{rot_offset:g}°)")
             cpl_rows.append([ref, mid_x, mid_y, "Top", rot])
             cpl_refs.add(ref)
 
@@ -180,6 +196,8 @@ def export_cpl(env: dict[str, str], out_path: Path, extra_exclude: set[str]) -> 
     raw_front.unlink(missing_ok=True)
     raw_back.unlink(missing_ok=True)
     print(f"Created {out_path} ({len(cpl_rows)} top-side SMD parts).")
+    if rotated_notes:
+        print(f"Applied JLCPCB rotation offset to: {', '.join(rotated_notes)}")
     return cpl_refs
 
 
